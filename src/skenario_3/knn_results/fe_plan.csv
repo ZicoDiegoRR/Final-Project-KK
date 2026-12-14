@@ -1,0 +1,5 @@
+method,init_evals,evals_per_iter,evals_per_agent_iter,n_iters,planned_fe
+PSO,25.0,25.0,1.0,99,2500
+GWO,25.0,25.0,1.0,99,2500
+WOA,25.0,25.0,1.0,99,2500
+TDLAVOA,25.0,101.0,4.04,24,2449

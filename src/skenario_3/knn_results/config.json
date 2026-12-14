@@ -1,0 +1,54 @@
+{
+  "master_seed": 42,
+  "data_path": "california_housing_price_log_transformed.csv",
+  "target": "MedHouseVal (Target)",
+  "test_size": 0.2,
+  "train_subsample": null,
+  "n_folds": 3,
+  "cv_shuffle": true,
+  "k_min": 3,
+  "k_max": 21,
+  "k_step": 2,
+  "knn_jobs": 1,
+  "n_agents": 25,
+  "max_fe": 2500,
+  "weight_min": 0.0,
+  "weight_max": 2.0,
+  "n_seeds": 1,
+  "out_dir": "knn_results",
+  "show_plots": true,
+  "k_values": [
+    3,
+    5,
+    7,
+    9,
+    11,
+    13,
+    15,
+    17,
+    19,
+    21
+  ],
+  "methods": [
+    "PSO",
+    "GWO",
+    "WOA",
+    "TDLAVOA"
+  ],
+  "n_iters_by_method": {
+    "PSO": 99,
+    "GWO": 99,
+    "WOA": 99,
+    "TDLAVOA": 24
+  },
+  "planned_fe_by_method": {
+    "PSO": 2500,
+    "GWO": 2500,
+    "WOA": 2500,
+    "TDLAVOA": 2449
+  },
+  "derived_seeds": {
+    "split": 2684470948,
+    "cv": 4091952314
+  }
+}

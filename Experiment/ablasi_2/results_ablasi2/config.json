@@ -1,0 +1,81 @@
+{
+  "dataset": "data\\ablasi\\USA_Housing.csv",
+  "rows": 5000,
+  "features": [
+    "Avg. Area Income",
+    "Avg. Area House Age",
+    "Avg. Area Number of Rooms",
+    "Avg. Area Number of Bedrooms",
+    "Area Population"
+  ],
+  "target": "Price",
+  "dropped_columns": [
+    "Address"
+  ],
+  "scaler": "StandardScaler, fit on each training fold only",
+  "test_size": 0.2,
+  "n_folds": 3,
+  "cv_shuffle": true,
+  "n_seeds": 1,
+  "master_seed": 42,
+  "knn_k_values": [
+    3,
+    5,
+    7,
+    9,
+    11,
+    13,
+    15,
+    17,
+    19,
+    21
+  ],
+  "n_agents": 25,
+  "max_fe_per_run": 2500,
+  "weight_bounds": [
+    0.0,
+    2.0
+  ],
+  "latent_components": 3,
+  "projection_bounds": [
+    -2.0,
+    2.0
+  ],
+  "representations": [
+    "feature_weighting",
+    "latent_projection"
+  ],
+  "optimizers": [
+    "PSO",
+    "GWO",
+    "WOA",
+    "TDLAVOA"
+  ],
+  "iterations_by_method": {
+    "PSO": {
+      "initial_evals": 25,
+      "evals_per_iter": 25,
+      "n_iters": 99,
+      "planned_fe": 2500
+    },
+    "GWO": {
+      "initial_evals": 25,
+      "evals_per_iter": 25,
+      "n_iters": 99,
+      "planned_fe": 2500
+    },
+    "WOA": {
+      "initial_evals": 25,
+      "evals_per_iter": 25,
+      "n_iters": 99,
+      "planned_fe": 2500
+    },
+    "TDLAVOA": {
+      "initial_evals": 25,
+      "evals_per_iter": 101,
+      "n_iters": 24,
+      "planned_fe": 2449
+    }
+  },
+  "smoke_test": false
+}

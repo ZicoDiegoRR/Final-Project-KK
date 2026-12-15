@@ -23,6 +23,8 @@ class _BaseFeatureWeightWrapper(ABC):
         n_iters: int = 60,
         weight_bounds: tuple[float, float] = (0.0, 2.0),
         seed: int | None = 42,
+        projection_components: int | None = None,
+        position_penalty: Callable[[np.ndarray], float] | None = None,
     ) -> None:
         self.estimator = estimator
         self.metric_fn = metric_fn
@@ -30,8 +32,14 @@ class _BaseFeatureWeightWrapper(ABC):
         self.n_iters = n_iters
         self.weight_bounds = weight_bounds
         self.seed = seed
+        if projection_components is not None and projection_components < 1:
+            raise ValueError("projection_components must be positive.")
+        self.projection_components = projection_components
+        self.position_penalty = position_penalty
 
         self.best_feature_weights_: np.ndarray | None = None
+        self.best_projection_matrix_: np.ndarray | None = None
+        self.best_position_: np.ndarray | None = None
         self.best_val_score_: float = np.inf
         self.history_: list[float] = []
         self.estimator_ = None
@@ -44,13 +52,23 @@ class _BaseFeatureWeightWrapper(ABC):
     # ------------------------------------------------------------------ #
     def _eval_candidate(self, weights, X_tr, y_tr, X_va, y_va) -> float:
         est = self.estimator()
-        est.fit(X_tr * weights, y_tr)
-        preds = est.predict(X_va * weights)
+        est.fit(self._transform(X_tr, weights), y_tr)
+        preds = est.predict(self._transform(X_va, weights))
         score = float(self.metric_fn(y_va, preds))
+        if self.position_penalty is not None:
+            score += float(self.position_penalty(weights))
+        if not np.isfinite(score):
+            raise ValueError("Candidate evaluation returned a non-finite score.")
         self.eval_log_.append((self._iter, len(self.eval_log_), score))
         if self.progress_callback is not None:
             self.progress_callback(self._iter, len(self.eval_log_) - 1, score)
         return score
+
+    def _transform(self, X: np.ndarray, position: np.ndarray) -> np.ndarray:
+        if self.projection_components is None:
+            return X * position
+        projection = position.reshape(X.shape[1], self.projection_components)
+        return X @ projection
 
     @abstractmethod
     def _optimize(
@@ -83,8 +101,19 @@ class _BaseFeatureWeightWrapper(ABC):
         def evaluate(w: np.ndarray) -> float:
             return self._eval_candidate(w, X_tr, y_tr, X_va, y_va)
 
-        best_pos, best_score, history = self._optimize(evaluate, X_tr.shape[1], rng)
-        self.best_feature_weights_ = best_pos
+        solution_size = X_tr.shape[1]
+        if self.projection_components is not None:
+            solution_size *= self.projection_components
+        best_pos, best_score, history = self._optimize(evaluate, solution_size, rng)
+        self.best_position_ = best_pos
+        if self.projection_components is None:
+            self.best_feature_weights_ = best_pos
+            self.best_projection_matrix_ = None
+        else:
+            self.best_feature_weights_ = None
+            self.best_projection_matrix_ = best_pos.reshape(
+                X_tr.shape[1], self.projection_components
+            )
         self.best_val_score_ = best_score
         self.history_ = history
 
@@ -92,14 +121,14 @@ class _BaseFeatureWeightWrapper(ABC):
         X_all = np.vstack([X_tr, X_va])
         y_all = np.concatenate([y_tr, y_va])
         self.estimator_ = self.estimator()
-        self.estimator_.fit(X_all * self.best_feature_weights_, y_all)
+        self.estimator_.fit(self._transform(X_all, best_pos), y_all)
         return self
 
     def predict(self, X) -> np.ndarray:
-        if self.estimator_ is None or self.best_feature_weights_ is None:
+        if self.estimator_ is None or self.best_position_ is None:
             raise RuntimeError("Model must be fitted before calling predict.")
         X_arr = np.asarray(X, dtype=np.float64)
-        return self.estimator_.predict(X_arr * self.best_feature_weights_)
+        return self.estimator_.predict(self._transform(X_arr, self.best_position_))
 
 
 # ====================================================================== #

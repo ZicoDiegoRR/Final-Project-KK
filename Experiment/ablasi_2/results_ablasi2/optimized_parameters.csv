@@ -1,0 +1,2401 @@
+representation,method,k,fold,feature,component,value
+feature_weighting,PSO,3,0,Avg. Area Income,weight,2.0
+feature_weighting,PSO,3,0,Avg. Area House Age,weight,0.9952616486412686
+feature_weighting,PSO,3,0,Avg. Area Number of Rooms,weight,1.2752587557525126
+feature_weighting,PSO,3,0,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,PSO,3,0,Area Population,weight,1.363469597458235
+feature_weighting,PSO,3,1,Avg. Area Income,weight,1.8642389208289067
+feature_weighting,PSO,3,1,Avg. Area House Age,weight,0.8800934908259135
+feature_weighting,PSO,3,1,Avg. Area Number of Rooms,weight,0.5714108431592351
+feature_weighting,PSO,3,1,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,PSO,3,1,Area Population,weight,0.8498804256414954
+feature_weighting,PSO,3,2,Avg. Area Income,weight,1.498272622415898
+feature_weighting,PSO,3,2,Avg. Area House Age,weight,1.3640999996376315
+feature_weighting,PSO,3,2,Avg. Area Number of Rooms,weight,1.1204275765004261
+feature_weighting,PSO,3,2,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,PSO,3,2,Area Population,weight,1.1731328253906137
+feature_weighting,PSO,5,0,Avg. Area Income,weight,1.2628383347093335
+feature_weighting,PSO,5,0,Avg. Area House Age,weight,1.1741957733151254
+feature_weighting,PSO,5,0,Avg. Area Number of Rooms,weight,1.0347503416371122
+feature_weighting,PSO,5,0,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,PSO,5,0,Area Population,weight,1.2956340114884974
+feature_weighting,PSO,5,1,Avg. Area Income,weight,1.6185718092928325
+feature_weighting,PSO,5,1,Avg. Area House Age,weight,1.181731680420262
+feature_weighting,PSO,5,1,Avg. Area Number of Rooms,weight,0.9825989126593335
+feature_weighting,PSO,5,1,Avg. Area Number of Bedrooms,weight,0.12925957397534218
+feature_weighting,PSO,5,1,Area Population,weight,1.3930837331027421
+feature_weighting,PSO,5,2,Avg. Area Income,weight,1.8661653186400886
+feature_weighting,PSO,5,2,Avg. Area House Age,weight,1.342981286804372
+feature_weighting,PSO,5,2,Avg. Area Number of Rooms,weight,1.0360934623645315
+feature_weighting,PSO,5,2,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,PSO,5,2,Area Population,weight,1.1424643777061705
+feature_weighting,PSO,7,0,Avg. Area Income,weight,1.6798059338633535
+feature_weighting,PSO,7,0,Avg. Area House Age,weight,1.4460349539209185
+feature_weighting,PSO,7,0,Avg. Area Number of Rooms,weight,1.1695151645081887
+feature_weighting,PSO,7,0,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,PSO,7,0,Area Population,weight,0.9197018369206656
+feature_weighting,PSO,7,1,Avg. Area Income,weight,1.700857420697549
+feature_weighting,PSO,7,1,Avg. Area House Age,weight,1.238630001411301
+feature_weighting,PSO,7,1,Avg. Area Number of Rooms,weight,0.826056191319482
+feature_weighting,PSO,7,1,Avg. Area Number of Bedrooms,weight,0.14100940407541712
+feature_weighting,PSO,7,1,Area Population,weight,1.0694428160379077
+feature_weighting,PSO,7,2,Avg. Area Income,weight,2.0
+feature_weighting,PSO,7,2,Avg. Area House Age,weight,1.6335939826186314
+feature_weighting,PSO,7,2,Avg. Area Number of Rooms,weight,1.026242866798787
+feature_weighting,PSO,7,2,Avg. Area Number of Bedrooms,weight,0.012767989054266609
+feature_weighting,PSO,7,2,Area Population,weight,1.2450073761298686
+feature_weighting,PSO,9,0,Avg. Area Income,weight,2.0
+feature_weighting,PSO,9,0,Avg. Area House Age,weight,1.6126547500647355
+feature_weighting,PSO,9,0,Avg. Area Number of Rooms,weight,1.469876814646798
+feature_weighting,PSO,9,0,Avg. Area Number of Bedrooms,weight,8.109697545958211e-06
+feature_weighting,PSO,9,0,Area Population,weight,1.2237545754381887
+feature_weighting,PSO,9,1,Avg. Area Income,weight,1.8743629433123736
+feature_weighting,PSO,9,1,Avg. Area House Age,weight,1.2462330855391062
+feature_weighting,PSO,9,1,Avg. Area Number of Rooms,weight,1.0357117008078014
+feature_weighting,PSO,9,1,Avg. Area Number of Bedrooms,weight,0.2663736409706727
+feature_weighting,PSO,9,1,Area Population,weight,1.4139439870294956
+feature_weighting,PSO,9,2,Avg. Area Income,weight,1.4145757601435234
+feature_weighting,PSO,9,2,Avg. Area House Age,weight,1.2234346957249347
+feature_weighting,PSO,9,2,Avg. Area Number of Rooms,weight,0.8188287790740552
+feature_weighting,PSO,9,2,Avg. Area Number of Bedrooms,weight,0.15691488577502954
+feature_weighting,PSO,9,2,Area Population,weight,1.1608053179425335
+feature_weighting,PSO,11,0,Avg. Area Income,weight,1.9986281893632418
+feature_weighting,PSO,11,0,Avg. Area House Age,weight,1.7164354631278145
+feature_weighting,PSO,11,0,Avg. Area Number of Rooms,weight,1.1177713598729757
+feature_weighting,PSO,11,0,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,PSO,11,0,Area Population,weight,1.274683628223177
+feature_weighting,PSO,11,1,Avg. Area Income,weight,1.696269198202462
+feature_weighting,PSO,11,1,Avg. Area House Age,weight,1.1406641950127525
+feature_weighting,PSO,11,1,Avg. Area Number of Rooms,weight,1.117466182338531
+feature_weighting,PSO,11,1,Avg. Area Number of Bedrooms,weight,0.1774456491669581
+feature_weighting,PSO,11,1,Area Population,weight,1.301510492434686
+feature_weighting,PSO,11,2,Avg. Area Income,weight,1.5118785132497536
+feature_weighting,PSO,11,2,Avg. Area House Age,weight,1.1680314560338183
+feature_weighting,PSO,11,2,Avg. Area Number of Rooms,weight,1.115114148950949
+feature_weighting,PSO,11,2,Avg. Area Number of Bedrooms,weight,0.05888988799020934
+feature_weighting,PSO,11,2,Area Population,weight,1.2406011740743892
+feature_weighting,PSO,13,0,Avg. Area Income,weight,1.3837633448474624
+feature_weighting,PSO,13,0,Avg. Area House Age,weight,1.3487673301244563
+feature_weighting,PSO,13,0,Avg. Area Number of Rooms,weight,0.9590860737903252
+feature_weighting,PSO,13,0,Avg. Area Number of Bedrooms,weight,0.24833049244408073
+feature_weighting,PSO,13,0,Area Population,weight,0.9047500407699645
+feature_weighting,PSO,13,1,Avg. Area Income,weight,1.7521250508908288
+feature_weighting,PSO,13,1,Avg. Area House Age,weight,1.0882796587144776
+feature_weighting,PSO,13,1,Avg. Area Number of Rooms,weight,1.1620545679499124
+feature_weighting,PSO,13,1,Avg. Area Number of Bedrooms,weight,0.03562427277258123
+feature_weighting,PSO,13,1,Area Population,weight,1.2231913679998714
+feature_weighting,PSO,13,2,Avg. Area Income,weight,1.5933413143910833
+feature_weighting,PSO,13,2,Avg. Area House Age,weight,1.1211475479205266
+feature_weighting,PSO,13,2,Avg. Area Number of Rooms,weight,0.8829470313308039
+feature_weighting,PSO,13,2,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,PSO,13,2,Area Population,weight,1.1567467069617832
+feature_weighting,PSO,15,0,Avg. Area Income,weight,1.8177721063768748
+feature_weighting,PSO,15,0,Avg. Area House Age,weight,1.5141993994351635
+feature_weighting,PSO,15,0,Avg. Area Number of Rooms,weight,1.3397762481291189
+feature_weighting,PSO,15,0,Avg. Area Number of Bedrooms,weight,0.29953664354046294
+feature_weighting,PSO,15,0,Area Population,weight,1.300008992533018
+feature_weighting,PSO,15,1,Avg. Area Income,weight,1.5886651222896149
+feature_weighting,PSO,15,1,Avg. Area House Age,weight,1.1319763861062218
+feature_weighting,PSO,15,1,Avg. Area Number of Rooms,weight,0.8474501042179869
+feature_weighting,PSO,15,1,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,PSO,15,1,Area Population,weight,1.3072112692491582
+feature_weighting,PSO,15,2,Avg. Area Income,weight,1.534449531996437
+feature_weighting,PSO,15,2,Avg. Area House Age,weight,1.07822419561719
+feature_weighting,PSO,15,2,Avg. Area Number of Rooms,weight,1.0685906372097056
+feature_weighting,PSO,15,2,Avg. Area Number of Bedrooms,weight,0.1789505522901372
+feature_weighting,PSO,15,2,Area Population,weight,1.245242808632769
+feature_weighting,PSO,17,0,Avg. Area Income,weight,1.667997222523794
+feature_weighting,PSO,17,0,Avg. Area House Age,weight,1.1876752451849133
+feature_weighting,PSO,17,0,Avg. Area Number of Rooms,weight,1.1176181770538536
+feature_weighting,PSO,17,0,Avg. Area Number of Bedrooms,weight,0.3585480476940833
+feature_weighting,PSO,17,0,Area Population,weight,1.2947801855678522
+feature_weighting,PSO,17,1,Avg. Area Income,weight,1.6588832336465589
+feature_weighting,PSO,17,1,Avg. Area House Age,weight,1.1802975402274882
+feature_weighting,PSO,17,1,Avg. Area Number of Rooms,weight,0.9697387905520956
+feature_weighting,PSO,17,1,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,PSO,17,1,Area Population,weight,1.3983847008693717
+feature_weighting,PSO,17,2,Avg. Area Income,weight,1.480232588277935
+feature_weighting,PSO,17,2,Avg. Area House Age,weight,1.0426314675221509
+feature_weighting,PSO,17,2,Avg. Area Number of Rooms,weight,0.9740592790635535
+feature_weighting,PSO,17,2,Avg. Area Number of Bedrooms,weight,0.0394352106490405
+feature_weighting,PSO,17,2,Area Population,weight,1.237121678072281
+feature_weighting,PSO,19,0,Avg. Area Income,weight,1.657716823380389
+feature_weighting,PSO,19,0,Avg. Area House Age,weight,1.3686471619022493
+feature_weighting,PSO,19,0,Avg. Area Number of Rooms,weight,1.1650842502150054
+feature_weighting,PSO,19,0,Avg. Area Number of Bedrooms,weight,0.42945877062378235
+feature_weighting,PSO,19,0,Area Population,weight,1.4639339491442434
+feature_weighting,PSO,19,1,Avg. Area Income,weight,1.8451556511206708
+feature_weighting,PSO,19,1,Avg. Area House Age,weight,1.1548198672728995
+feature_weighting,PSO,19,1,Avg. Area Number of Rooms,weight,1.119939860685605
+feature_weighting,PSO,19,1,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,PSO,19,1,Area Population,weight,1.5592235354611343
+feature_weighting,PSO,19,2,Avg. Area Income,weight,1.4579873422160234
+feature_weighting,PSO,19,2,Avg. Area House Age,weight,1.0531389631389587
+feature_weighting,PSO,19,2,Avg. Area Number of Rooms,weight,0.8486016313577383
+feature_weighting,PSO,19,2,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,PSO,19,2,Area Population,weight,1.2245703329064324
+feature_weighting,PSO,21,0,Avg. Area Income,weight,1.173569455282697
+feature_weighting,PSO,21,0,Avg. Area House Age,weight,0.9382161964738318
+feature_weighting,PSO,21,0,Avg. Area Number of Rooms,weight,0.8067666838329434
+feature_weighting,PSO,21,0,Avg. Area Number of Bedrooms,weight,0.14439049487274375
+feature_weighting,PSO,21,0,Area Population,weight,0.9384848172519173
+feature_weighting,PSO,21,1,Avg. Area Income,weight,1.3210799703825533
+feature_weighting,PSO,21,1,Avg. Area House Age,weight,0.7976742036007316
+feature_weighting,PSO,21,1,Avg. Area Number of Rooms,weight,0.6774651755472041
+feature_weighting,PSO,21,1,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,PSO,21,1,Area Population,weight,1.120730704784176
+feature_weighting,PSO,21,2,Avg. Area Income,weight,1.470221499344843
+feature_weighting,PSO,21,2,Avg. Area House Age,weight,1.0081357766781947
+feature_weighting,PSO,21,2,Avg. Area Number of Rooms,weight,0.8949218837985176
+feature_weighting,PSO,21,2,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,PSO,21,2,Area Population,weight,1.2580051747435539
+feature_weighting,GWO,3,0,Avg. Area Income,weight,1.9806670686450734
+feature_weighting,GWO,3,0,Avg. Area House Age,weight,0.9845045719205316
+feature_weighting,GWO,3,0,Avg. Area Number of Rooms,weight,1.2677196849205439
+feature_weighting,GWO,3,0,Avg. Area Number of Bedrooms,weight,0.030975771731119383
+feature_weighting,GWO,3,0,Area Population,weight,1.3498701251992575
+feature_weighting,GWO,3,1,Avg. Area Income,weight,1.9702778520749022
+feature_weighting,GWO,3,1,Avg. Area House Age,weight,0.9314881075216848
+feature_weighting,GWO,3,1,Avg. Area Number of Rooms,weight,0.6062824499450047
+feature_weighting,GWO,3,1,Avg. Area Number of Bedrooms,weight,0.010003127054798321
+feature_weighting,GWO,3,1,Area Population,weight,0.9009779597582185
+feature_weighting,GWO,3,2,Avg. Area Income,weight,1.9941595534432608
+feature_weighting,GWO,3,2,Avg. Area House Age,weight,1.8216267155567214
+feature_weighting,GWO,3,2,Avg. Area Number of Rooms,weight,1.4913508245225975
+feature_weighting,GWO,3,2,Avg. Area Number of Bedrooms,weight,0.010269863869882446
+feature_weighting,GWO,3,2,Area Population,weight,1.559986530295838
+feature_weighting,GWO,5,0,Avg. Area Income,weight,1.7784681403422564
+feature_weighting,GWO,5,0,Avg. Area House Age,weight,1.608878108570346
+feature_weighting,GWO,5,0,Avg. Area Number of Rooms,weight,1.2674798872721367
+feature_weighting,GWO,5,0,Avg. Area Number of Bedrooms,weight,0.10542380697224137
+feature_weighting,GWO,5,0,Area Population,weight,1.9684400670104412
+feature_weighting,GWO,5,1,Avg. Area Income,weight,1.7768275482076057
+feature_weighting,GWO,5,1,Avg. Area House Age,weight,1.321030567686442
+feature_weighting,GWO,5,1,Avg. Area Number of Rooms,weight,1.013618757316999
+feature_weighting,GWO,5,1,Avg. Area Number of Bedrooms,weight,2.6101187063671464e-05
+feature_weighting,GWO,5,1,Area Population,weight,1.4290775454190274
+feature_weighting,GWO,5,2,Avg. Area Income,weight,1.8905241184439612
+feature_weighting,GWO,5,2,Avg. Area House Age,weight,1.2942415471527555
+feature_weighting,GWO,5,2,Avg. Area Number of Rooms,weight,1.028621758787078
+feature_weighting,GWO,5,2,Avg. Area Number of Bedrooms,weight,0.037224210820789604
+feature_weighting,GWO,5,2,Area Population,weight,1.0800866587724611
+feature_weighting,GWO,7,0,Avg. Area Income,weight,2.0
+feature_weighting,GWO,7,0,Avg. Area House Age,weight,1.8088435818461124
+feature_weighting,GWO,7,0,Avg. Area Number of Rooms,weight,1.474734566912063
+feature_weighting,GWO,7,0,Avg. Area Number of Bedrooms,weight,0.021446194183842807
+feature_weighting,GWO,7,0,Area Population,weight,1.3123192510734931
+feature_weighting,GWO,7,1,Avg. Area Income,weight,1.717161692187369
+feature_weighting,GWO,7,1,Avg. Area House Age,weight,1.2658340146890446
+feature_weighting,GWO,7,1,Avg. Area Number of Rooms,weight,0.8234849256539549
+feature_weighting,GWO,7,1,Avg. Area Number of Bedrooms,weight,0.05588159275754129
+feature_weighting,GWO,7,1,Area Population,weight,1.095900006688054
+feature_weighting,GWO,7,2,Avg. Area Income,weight,1.7714046868856854
+feature_weighting,GWO,7,2,Avg. Area House Age,weight,1.1270851171560439
+feature_weighting,GWO,7,2,Avg. Area Number of Rooms,weight,1.0439128634706145
+feature_weighting,GWO,7,2,Avg. Area Number of Bedrooms,weight,0.0019152561173691764
+feature_weighting,GWO,7,2,Area Population,weight,1.2294086267281628
+feature_weighting,GWO,9,0,Avg. Area Income,weight,1.9996297033052775
+feature_weighting,GWO,9,0,Avg. Area House Age,weight,1.5412467069326299
+feature_weighting,GWO,9,0,Avg. Area Number of Rooms,weight,1.1539211912986767
+feature_weighting,GWO,9,0,Avg. Area Number of Bedrooms,weight,0.12842782329037453
+feature_weighting,GWO,9,0,Area Population,weight,1.2740743862533608
+feature_weighting,GWO,9,1,Avg. Area Income,weight,1.964141910058023
+feature_weighting,GWO,9,1,Avg. Area House Age,weight,1.1886942869529848
+feature_weighting,GWO,9,1,Avg. Area Number of Rooms,weight,1.1489363205865553
+feature_weighting,GWO,9,1,Avg. Area Number of Bedrooms,weight,0.30729922095493634
+feature_weighting,GWO,9,1,Area Population,weight,1.4369842760489853
+feature_weighting,GWO,9,2,Avg. Area Income,weight,1.6732967854613463
+feature_weighting,GWO,9,2,Avg. Area House Age,weight,1.7111055309524439
+feature_weighting,GWO,9,2,Avg. Area Number of Rooms,weight,1.1298425290601453
+feature_weighting,GWO,9,2,Avg. Area Number of Bedrooms,weight,0.0007922477370255592
+feature_weighting,GWO,9,2,Area Population,weight,1.5816167776680212
+feature_weighting,GWO,11,0,Avg. Area Income,weight,1.9372608450622308
+feature_weighting,GWO,11,0,Avg. Area House Age,weight,1.5964673378493563
+feature_weighting,GWO,11,0,Avg. Area Number of Rooms,weight,1.095073174851551
+feature_weighting,GWO,11,0,Avg. Area Number of Bedrooms,weight,0.24060573636684754
+feature_weighting,GWO,11,0,Area Population,weight,1.2033824876257435
+feature_weighting,GWO,11,1,Avg. Area Income,weight,1.963462734044483
+feature_weighting,GWO,11,1,Avg. Area House Age,weight,1.4829349937864371
+feature_weighting,GWO,11,1,Avg. Area Number of Rooms,weight,1.0578176418077783
+feature_weighting,GWO,11,1,Avg. Area Number of Bedrooms,weight,0.2983107009876433
+feature_weighting,GWO,11,1,Area Population,weight,1.55441346876541
+feature_weighting,GWO,11,2,Avg. Area Income,weight,1.669214463462308
+feature_weighting,GWO,11,2,Avg. Area House Age,weight,1.2259898382590924
+feature_weighting,GWO,11,2,Avg. Area Number of Rooms,weight,1.1059084077645702
+feature_weighting,GWO,11,2,Avg. Area Number of Bedrooms,weight,0.04615130525241537
+feature_weighting,GWO,11,2,Area Population,weight,1.3061374491136697
+feature_weighting,GWO,13,0,Avg. Area Income,weight,1.9791458078893793
+feature_weighting,GWO,13,0,Avg. Area House Age,weight,1.7920111004603774
+feature_weighting,GWO,13,0,Avg. Area Number of Rooms,weight,1.4717674861060548
+feature_weighting,GWO,13,0,Avg. Area Number of Bedrooms,weight,0.35174778803838586
+feature_weighting,GWO,13,0,Area Population,weight,1.4142642432532684
+feature_weighting,GWO,13,1,Avg. Area Income,weight,1.928169095331753
+feature_weighting,GWO,13,1,Avg. Area House Age,weight,1.2480026959879265
+feature_weighting,GWO,13,1,Avg. Area Number of Rooms,weight,1.030774279159681
+feature_weighting,GWO,13,1,Avg. Area Number of Bedrooms,weight,0.13368581775105656
+feature_weighting,GWO,13,1,Area Population,weight,1.663247787779496
+feature_weighting,GWO,13,2,Avg. Area Income,weight,1.9531268277121885
+feature_weighting,GWO,13,2,Avg. Area House Age,weight,1.3811741111566123
+feature_weighting,GWO,13,2,Avg. Area Number of Rooms,weight,1.0743939673430936
+feature_weighting,GWO,13,2,Avg. Area Number of Bedrooms,weight,0.1017429060958333
+feature_weighting,GWO,13,2,Area Population,weight,1.415171325761319
+feature_weighting,GWO,15,0,Avg. Area Income,weight,1.7202071176192106
+feature_weighting,GWO,15,0,Avg. Area House Age,weight,1.557135572157019
+feature_weighting,GWO,15,0,Avg. Area Number of Rooms,weight,1.0180867794575377
+feature_weighting,GWO,15,0,Avg. Area Number of Bedrooms,weight,0.09103293969785466
+feature_weighting,GWO,15,0,Area Population,weight,1.2100710871618643
+feature_weighting,GWO,15,1,Avg. Area Income,weight,1.9426250094697775
+feature_weighting,GWO,15,1,Avg. Area House Age,weight,1.4288406542185974
+feature_weighting,GWO,15,1,Avg. Area Number of Rooms,weight,1.2616927816054717
+feature_weighting,GWO,15,1,Avg. Area Number of Bedrooms,weight,0.13698836642386147
+feature_weighting,GWO,15,1,Area Population,weight,1.9784659136590899
+feature_weighting,GWO,15,2,Avg. Area Income,weight,1.8496379225627944
+feature_weighting,GWO,15,2,Avg. Area House Age,weight,1.3209695237697912
+feature_weighting,GWO,15,2,Avg. Area Number of Rooms,weight,1.2983749599523071
+feature_weighting,GWO,15,2,Avg. Area Number of Bedrooms,weight,0.09881668212312798
+feature_weighting,GWO,15,2,Area Population,weight,1.5266344028462993
+feature_weighting,GWO,17,0,Avg. Area Income,weight,1.9310815911367045
+feature_weighting,GWO,17,0,Avg. Area House Age,weight,1.4961403041933476
+feature_weighting,GWO,17,0,Avg. Area Number of Rooms,weight,1.2634351683988736
+feature_weighting,GWO,17,0,Avg. Area Number of Bedrooms,weight,0.28066515354214844
+feature_weighting,GWO,17,0,Area Population,weight,1.4770261641698872
+feature_weighting,GWO,17,1,Avg. Area Income,weight,1.971504033595868
+feature_weighting,GWO,17,1,Avg. Area House Age,weight,1.4063233321757211
+feature_weighting,GWO,17,1,Avg. Area Number of Rooms,weight,1.201133646895884
+feature_weighting,GWO,17,1,Avg. Area Number of Bedrooms,weight,0.18176663998120313
+feature_weighting,GWO,17,1,Area Population,weight,1.677199434197309
+feature_weighting,GWO,17,2,Avg. Area Income,weight,1.8971142145271747
+feature_weighting,GWO,17,2,Avg. Area House Age,weight,1.4072476685369744
+feature_weighting,GWO,17,2,Avg. Area Number of Rooms,weight,1.1013884986135514
+feature_weighting,GWO,17,2,Avg. Area Number of Bedrooms,weight,0.25331500788217637
+feature_weighting,GWO,17,2,Area Population,weight,1.5617301283153875
+feature_weighting,GWO,19,0,Avg. Area Income,weight,1.6335246646454575
+feature_weighting,GWO,19,0,Avg. Area House Age,weight,1.2180167400021606
+feature_weighting,GWO,19,0,Avg. Area Number of Rooms,weight,1.1005327194694423
+feature_weighting,GWO,19,0,Avg. Area Number of Bedrooms,weight,0.19021636100051365
+feature_weighting,GWO,19,0,Area Population,weight,1.4231284262291986
+feature_weighting,GWO,19,1,Avg. Area Income,weight,1.9373252164308254
+feature_weighting,GWO,19,1,Avg. Area House Age,weight,1.2134367625732503
+feature_weighting,GWO,19,1,Avg. Area Number of Rooms,weight,1.180114151681997
+feature_weighting,GWO,19,1,Avg. Area Number of Bedrooms,weight,0.001459842538244699
+feature_weighting,GWO,19,1,Area Population,weight,1.640282601578929
+feature_weighting,GWO,19,2,Avg. Area Income,weight,1.6711671878062535
+feature_weighting,GWO,19,2,Avg. Area House Age,weight,1.1938797036040631
+feature_weighting,GWO,19,2,Avg. Area Number of Rooms,weight,0.9528664978710321
+feature_weighting,GWO,19,2,Avg. Area Number of Bedrooms,weight,0.056566327053736126
+feature_weighting,GWO,19,2,Area Population,weight,1.3773021821417915
+feature_weighting,GWO,21,0,Avg. Area Income,weight,1.6995043625525337
+feature_weighting,GWO,21,0,Avg. Area House Age,weight,1.3801679119586199
+feature_weighting,GWO,21,0,Avg. Area Number of Rooms,weight,1.1811470060776716
+feature_weighting,GWO,21,0,Avg. Area Number of Bedrooms,weight,0.4085990749458417
+feature_weighting,GWO,21,0,Area Population,weight,1.447331186852524
+feature_weighting,GWO,21,1,Avg. Area Income,weight,2.0
+feature_weighting,GWO,21,1,Avg. Area House Age,weight,1.1994513669522113
+feature_weighting,GWO,21,1,Avg. Area Number of Rooms,weight,1.1704158040610864
+feature_weighting,GWO,21,1,Avg. Area Number of Bedrooms,weight,0.05839871844217301
+feature_weighting,GWO,21,1,Area Population,weight,1.4467125483616492
+feature_weighting,GWO,21,2,Avg. Area Income,weight,1.8619322423175042
+feature_weighting,GWO,21,2,Avg. Area House Age,weight,1.2512012807807826
+feature_weighting,GWO,21,2,Avg. Area Number of Rooms,weight,0.9905610223915109
+feature_weighting,GWO,21,2,Avg. Area Number of Bedrooms,weight,0.2325323069115559
+feature_weighting,GWO,21,2,Area Population,weight,1.3847366439123399
+feature_weighting,WOA,3,0,Avg. Area Income,weight,0.04759994741955054
+feature_weighting,WOA,3,0,Avg. Area House Age,weight,0.024618525620794918
+feature_weighting,WOA,3,0,Avg. Area Number of Rooms,weight,0.029510197071309134
+feature_weighting,WOA,3,0,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,WOA,3,0,Area Population,weight,0.031807012002230316
+feature_weighting,WOA,3,1,Avg. Area Income,weight,1.6015691311329932
+feature_weighting,WOA,3,1,Avg. Area House Age,weight,1.125840287200192
+feature_weighting,WOA,3,1,Avg. Area Number of Rooms,weight,1.2140430155421342
+feature_weighting,WOA,3,1,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,WOA,3,1,Area Population,weight,1.2078091304619536
+feature_weighting,WOA,3,2,Avg. Area Income,weight,1.3927152716180953
+feature_weighting,WOA,3,2,Avg. Area House Age,weight,1.1056443641833542
+feature_weighting,WOA,3,2,Avg. Area Number of Rooms,weight,1.2777928461310357
+feature_weighting,WOA,3,2,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,WOA,3,2,Area Population,weight,0.9441716324960936
+feature_weighting,WOA,5,0,Avg. Area Income,weight,1.3450788274657552
+feature_weighting,WOA,5,0,Avg. Area House Age,weight,1.3737577613579175
+feature_weighting,WOA,5,0,Avg. Area Number of Rooms,weight,1.2919757583844644
+feature_weighting,WOA,5,0,Avg. Area Number of Bedrooms,weight,0.11709219882752102
+feature_weighting,WOA,5,0,Area Population,weight,1.3251078316688414
+feature_weighting,WOA,5,1,Avg. Area Income,weight,0.5380883155200524
+feature_weighting,WOA,5,1,Avg. Area House Age,weight,0.345492873059637
+feature_weighting,WOA,5,1,Avg. Area Number of Rooms,weight,0.2421111240592168
+feature_weighting,WOA,5,1,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,WOA,5,1,Area Population,weight,0.3021711328121292
+feature_weighting,WOA,5,2,Avg. Area Income,weight,1.4381007357440234
+feature_weighting,WOA,5,2,Avg. Area House Age,weight,0.8395207812180084
+feature_weighting,WOA,5,2,Avg. Area Number of Rooms,weight,0.8526895106074966
+feature_weighting,WOA,5,2,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,WOA,5,2,Area Population,weight,0.8857815041019518
+feature_weighting,WOA,7,0,Avg. Area Income,weight,0.9390916914656605
+feature_weighting,WOA,7,0,Avg. Area House Age,weight,1.0495037829685925
+feature_weighting,WOA,7,0,Avg. Area Number of Rooms,weight,0.9017022882775313
+feature_weighting,WOA,7,0,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,WOA,7,0,Area Population,weight,0.8269123386157948
+feature_weighting,WOA,7,1,Avg. Area Income,weight,1.2271807884728962
+feature_weighting,WOA,7,1,Avg. Area House Age,weight,0.7982536874717363
+feature_weighting,WOA,7,1,Avg. Area Number of Rooms,weight,0.7337336636572972
+feature_weighting,WOA,7,1,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,WOA,7,1,Area Population,weight,0.9685648560743536
+feature_weighting,WOA,7,2,Avg. Area Income,weight,0.6526669028648171
+feature_weighting,WOA,7,2,Avg. Area House Age,weight,0.530001555186445
+feature_weighting,WOA,7,2,Avg. Area Number of Rooms,weight,0.4079888901679828
+feature_weighting,WOA,7,2,Avg. Area Number of Bedrooms,weight,0.008133866594064395
+feature_weighting,WOA,7,2,Area Population,weight,0.4621338332427319
+feature_weighting,WOA,9,0,Avg. Area Income,weight,1.996598910754708
+feature_weighting,WOA,9,0,Avg. Area House Age,weight,1.81124528973028
+feature_weighting,WOA,9,0,Avg. Area Number of Rooms,weight,1.5186101490453043
+feature_weighting,WOA,9,0,Avg. Area Number of Bedrooms,weight,0.023840685030298948
+feature_weighting,WOA,9,0,Area Population,weight,1.2343713969141459
+feature_weighting,WOA,9,1,Avg. Area Income,weight,1.067989375513962
+feature_weighting,WOA,9,1,Avg. Area House Age,weight,0.9879750578756744
+feature_weighting,WOA,9,1,Avg. Area Number of Rooms,weight,0.807809931861595
+feature_weighting,WOA,9,1,Avg. Area Number of Bedrooms,weight,0.07769297873880165
+feature_weighting,WOA,9,1,Area Population,weight,0.9474092310743352
+feature_weighting,WOA,9,2,Avg. Area Income,weight,1.2484513502312167
+feature_weighting,WOA,9,2,Avg. Area House Age,weight,0.6630923470937078
+feature_weighting,WOA,9,2,Avg. Area Number of Rooms,weight,0.7058110742714583
+feature_weighting,WOA,9,2,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,WOA,9,2,Area Population,weight,0.7181888006572543
+feature_weighting,WOA,11,0,Avg. Area Income,weight,0.23977031990396117
+feature_weighting,WOA,11,0,Avg. Area House Age,weight,0.2366035851558396
+feature_weighting,WOA,11,0,Avg. Area Number of Rooms,weight,0.1862058648587857
+feature_weighting,WOA,11,0,Avg. Area Number of Bedrooms,weight,0.04258813477861106
+feature_weighting,WOA,11,0,Area Population,weight,0.17960917499360346
+feature_weighting,WOA,11,1,Avg. Area Income,weight,1.7312288236221318
+feature_weighting,WOA,11,1,Avg. Area House Age,weight,1.7312288236221318
+feature_weighting,WOA,11,1,Avg. Area Number of Rooms,weight,1.5299592961269004
+feature_weighting,WOA,11,1,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,WOA,11,1,Area Population,weight,1.6951113317066562
+feature_weighting,WOA,11,2,Avg. Area Income,weight,1.2000056731631512
+feature_weighting,WOA,11,2,Avg. Area House Age,weight,0.92772399898207
+feature_weighting,WOA,11,2,Avg. Area Number of Rooms,weight,0.8841912972407424
+feature_weighting,WOA,11,2,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,WOA,11,2,Area Population,weight,0.9861311534603617
+feature_weighting,WOA,13,0,Avg. Area Income,weight,1.7132733988579252
+feature_weighting,WOA,13,0,Avg. Area House Age,weight,1.5869602327426588
+feature_weighting,WOA,13,0,Avg. Area Number of Rooms,weight,1.7132733988579252
+feature_weighting,WOA,13,0,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,WOA,13,0,Area Population,weight,1.3740191509754704
+feature_weighting,WOA,13,1,Avg. Area Income,weight,1.964477211089822
+feature_weighting,WOA,13,1,Avg. Area House Age,weight,1.5788339304130308
+feature_weighting,WOA,13,1,Avg. Area Number of Rooms,weight,1.1962372215758963
+feature_weighting,WOA,13,1,Avg. Area Number of Bedrooms,weight,0.15241740702336992
+feature_weighting,WOA,13,1,Area Population,weight,1.464684380290922
+feature_weighting,WOA,13,2,Avg. Area Income,weight,0.9487572907477768
+feature_weighting,WOA,13,2,Avg. Area House Age,weight,0.9267462022302725
+feature_weighting,WOA,13,2,Avg. Area Number of Rooms,weight,0.7373463192571119
+feature_weighting,WOA,13,2,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,WOA,13,2,Area Population,weight,0.9487572907477768
+feature_weighting,WOA,15,0,Avg. Area Income,weight,1.8814698409409267
+feature_weighting,WOA,15,0,Avg. Area House Age,weight,1.3390494074929893
+feature_weighting,WOA,15,0,Avg. Area Number of Rooms,weight,1.2625170477818668
+feature_weighting,WOA,15,0,Avg. Area Number of Bedrooms,weight,0.29094476028281147
+feature_weighting,WOA,15,0,Area Population,weight,1.2748716826250157
+feature_weighting,WOA,15,1,Avg. Area Income,weight,1.741541091520939
+feature_weighting,WOA,15,1,Avg. Area House Age,weight,1.239166187352766
+feature_weighting,WOA,15,1,Avg. Area Number of Rooms,weight,1.2221848051171693
+feature_weighting,WOA,15,1,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,WOA,15,1,Area Population,weight,1.3744649216011267
+feature_weighting,WOA,15,2,Avg. Area Income,weight,0.17961025430196034
+feature_weighting,WOA,15,2,Avg. Area House Age,weight,0.13284361717238172
+feature_weighting,WOA,15,2,Avg. Area Number of Rooms,weight,0.12377074599228756
+feature_weighting,WOA,15,2,Avg. Area Number of Bedrooms,weight,0.010069627473540448
+feature_weighting,WOA,15,2,Area Population,weight,0.1419364533482183
+feature_weighting,WOA,17,0,Avg. Area Income,weight,1.8951784957448155
+feature_weighting,WOA,17,0,Avg. Area House Age,weight,1.2800278950231978
+feature_weighting,WOA,17,0,Avg. Area Number of Rooms,weight,1.3139883936546555
+feature_weighting,WOA,17,0,Avg. Area Number of Bedrooms,weight,0.3650729688014055
+feature_weighting,WOA,17,0,Area Population,weight,1.2753483323792136
+feature_weighting,WOA,17,1,Avg. Area Income,weight,1.5175826842706437
+feature_weighting,WOA,17,1,Avg. Area House Age,weight,0.9743928355705656
+feature_weighting,WOA,17,1,Avg. Area Number of Rooms,weight,1.0592970749967834
+feature_weighting,WOA,17,1,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,WOA,17,1,Area Population,weight,1.2277116181702745
+feature_weighting,WOA,17,2,Avg. Area Income,weight,2.0
+feature_weighting,WOA,17,2,Avg. Area House Age,weight,1.3984550438283097
+feature_weighting,WOA,17,2,Avg. Area Number of Rooms,weight,1.260010331385352
+feature_weighting,WOA,17,2,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,WOA,17,2,Area Population,weight,1.695672045971889
+feature_weighting,WOA,19,0,Avg. Area Income,weight,1.8323564519943747
+feature_weighting,WOA,19,0,Avg. Area House Age,weight,1.501901658082076
+feature_weighting,WOA,19,0,Avg. Area Number of Rooms,weight,1.3934593015848173
+feature_weighting,WOA,19,0,Avg. Area Number of Bedrooms,weight,0.41336031972344406
+feature_weighting,WOA,19,0,Area Population,weight,1.5159204363098837
+feature_weighting,WOA,19,1,Avg. Area Income,weight,1.578006307537386
+feature_weighting,WOA,19,1,Avg. Area House Age,weight,0.9909626664317814
+feature_weighting,WOA,19,1,Avg. Area Number of Rooms,weight,0.9842846046802266
+feature_weighting,WOA,19,1,Avg. Area Number of Bedrooms,weight,0.0
+feature_weighting,WOA,19,1,Area Population,weight,1.3627184508609345
+feature_weighting,WOA,19,2,Avg. Area Income,weight,1.8591071267724917
+feature_weighting,WOA,19,2,Avg. Area House Age,weight,1.3943193694622105
+feature_weighting,WOA,19,2,Avg. Area Number of Rooms,weight,1.0366874312262166
+feature_weighting,WOA,19,2,Avg. Area Number of Bedrooms,weight,0.022921669630638068
+feature_weighting,WOA,19,2,Area Population,weight,1.2100965411548015
+feature_weighting,WOA,21,0,Avg. Area Income,weight,0.8278746671798238
+feature_weighting,WOA,21,0,Avg. Area House Age,weight,0.633820249934481
+feature_weighting,WOA,21,0,Avg. Area Number of Rooms,weight,0.6354042122221324
+feature_weighting,WOA,21,0,Avg. Area Number of Bedrooms,weight,0.05671107814255269
+feature_weighting,WOA,21,0,Area Population,weight,0.6381996830733038
+feature_weighting,WOA,21,1,Avg. Area Income,weight,0.8999569070215261
+feature_weighting,WOA,21,1,Avg. Area House Age,weight,0.5560388136882312
+feature_weighting,WOA,21,1,Avg. Area Number of Rooms,weight,0.47578262149955647
+feature_weighting,WOA,21,1,Avg. Area Number of Bedrooms,weight,0.021608855598361985
+feature_weighting,WOA,21,1,Area Population,weight,0.8529423099633682
+feature_weighting,WOA,21,2,Avg. Area Income,weight,1.7744176920192545
+feature_weighting,WOA,21,2,Avg. Area House Age,weight,1.4775654355988115
+feature_weighting,WOA,21,2,Avg. Area Number of Rooms,weight,1.1538859516255668
+feature_weighting,WOA,21,2,Avg. Area Number of Bedrooms,weight,0.17611345229809316
+feature_weighting,WOA,21,2,Area Population,weight,1.4083705271052747
+feature_weighting,TDLAVOA,3,0,Avg. Area Income,weight,0.6071574706533933
+feature_weighting,TDLAVOA,3,0,Avg. Area House Age,weight,0.6850789778334252
+feature_weighting,TDLAVOA,3,0,Avg. Area Number of Rooms,weight,0.4798917846053497
+feature_weighting,TDLAVOA,3,0,Avg. Area Number of Bedrooms,weight,0.04745345803160704
+feature_weighting,TDLAVOA,3,0,Area Population,weight,0.5925474309322512
+feature_weighting,TDLAVOA,3,1,Avg. Area Income,weight,1.804652204809278
+feature_weighting,TDLAVOA,3,1,Avg. Area House Age,weight,1.3035610482555764
+feature_weighting,TDLAVOA,3,1,Avg. Area Number of Rooms,weight,1.4959532357611585
+feature_weighting,TDLAVOA,3,1,Avg. Area Number of Bedrooms,weight,0.2294179008895458
+feature_weighting,TDLAVOA,3,1,Area Population,weight,1.742300510636181
+feature_weighting,TDLAVOA,3,2,Avg. Area Income,weight,1.038371245091949
+feature_weighting,TDLAVOA,3,2,Avg. Area House Age,weight,0.8851199138225596
+feature_weighting,TDLAVOA,3,2,Avg. Area Number of Rooms,weight,0.5548014639849631
+feature_weighting,TDLAVOA,3,2,Avg. Area Number of Bedrooms,weight,0.03384883405067801
+feature_weighting,TDLAVOA,3,2,Area Population,weight,1.0950623429813309
+feature_weighting,TDLAVOA,5,0,Avg. Area Income,weight,1.582480916995385
+feature_weighting,TDLAVOA,5,0,Avg. Area House Age,weight,1.2313163429785705
+feature_weighting,TDLAVOA,5,0,Avg. Area Number of Rooms,weight,0.8164280027609839
+feature_weighting,TDLAVOA,5,0,Avg. Area Number of Bedrooms,weight,0.4930889687922815
+feature_weighting,TDLAVOA,5,0,Area Population,weight,1.5557371918476528
+feature_weighting,TDLAVOA,5,1,Avg. Area Income,weight,0.5264340533682755
+feature_weighting,TDLAVOA,5,1,Avg. Area House Age,weight,0.4166701711588783
+feature_weighting,TDLAVOA,5,1,Avg. Area Number of Rooms,weight,0.25768797765506185
+feature_weighting,TDLAVOA,5,1,Avg. Area Number of Bedrooms,weight,0.17233002640838885
+feature_weighting,TDLAVOA,5,1,Area Population,weight,0.5262349720399756
+feature_weighting,TDLAVOA,5,2,Avg. Area Income,weight,1.8651627055405475
+feature_weighting,TDLAVOA,5,2,Avg. Area House Age,weight,1.644365606098621
+feature_weighting,TDLAVOA,5,2,Avg. Area Number of Rooms,weight,1.3521569852509876
+feature_weighting,TDLAVOA,5,2,Avg. Area Number of Bedrooms,weight,0.6477660131042497
+feature_weighting,TDLAVOA,5,2,Area Population,weight,1.8805533663697265
+feature_weighting,TDLAVOA,7,0,Avg. Area Income,weight,1.6505199776123234
+feature_weighting,TDLAVOA,7,0,Avg. Area House Age,weight,1.6212468048638993
+feature_weighting,TDLAVOA,7,0,Avg. Area Number of Rooms,weight,1.1920859079241488
+feature_weighting,TDLAVOA,7,0,Avg. Area Number of Bedrooms,weight,0.49095211122306953
+feature_weighting,TDLAVOA,7,0,Area Population,weight,1.651274564512722
+feature_weighting,TDLAVOA,7,1,Avg. Area Income,weight,0.9289078193662791
+feature_weighting,TDLAVOA,7,1,Avg. Area House Age,weight,0.6961659032569294
+feature_weighting,TDLAVOA,7,1,Avg. Area Number of Rooms,weight,0.5028059050652518
+feature_weighting,TDLAVOA,7,1,Avg. Area Number of Bedrooms,weight,0.24614854612022016
+feature_weighting,TDLAVOA,7,1,Area Population,weight,0.808815797920652
+feature_weighting,TDLAVOA,7,2,Avg. Area Income,weight,0.23828430924171476
+feature_weighting,TDLAVOA,7,2,Avg. Area House Age,weight,0.17748640275086058
+feature_weighting,TDLAVOA,7,2,Avg. Area Number of Rooms,weight,0.10854748365745091
+feature_weighting,TDLAVOA,7,2,Avg. Area Number of Bedrooms,weight,0.046541286763867123
+feature_weighting,TDLAVOA,7,2,Area Population,weight,0.16156517897670988
+feature_weighting,TDLAVOA,9,0,Avg. Area Income,weight,1.3833754240877683
+feature_weighting,TDLAVOA,9,0,Avg. Area House Age,weight,1.4530425873538644
+feature_weighting,TDLAVOA,9,0,Avg. Area Number of Rooms,weight,1.19487427091495
+feature_weighting,TDLAVOA,9,0,Avg. Area Number of Bedrooms,weight,0.4892604404987312
+feature_weighting,TDLAVOA,9,0,Area Population,weight,1.31063488477274
+feature_weighting,TDLAVOA,9,1,Avg. Area Income,weight,0.6635984074346561
+feature_weighting,TDLAVOA,9,1,Avg. Area House Age,weight,0.49196842965359217
+feature_weighting,TDLAVOA,9,1,Avg. Area Number of Rooms,weight,0.35792610172681855
+feature_weighting,TDLAVOA,9,1,Avg. Area Number of Bedrooms,weight,0.12341401996979265
+feature_weighting,TDLAVOA,9,1,Area Population,weight,0.5718563282681474
+feature_weighting,TDLAVOA,9,2,Avg. Area Income,weight,1.9474904175669197
+feature_weighting,TDLAVOA,9,2,Avg. Area House Age,weight,1.935376776380403
+feature_weighting,TDLAVOA,9,2,Avg. Area Number of Rooms,weight,1.4631302510311082
+feature_weighting,TDLAVOA,9,2,Avg. Area Number of Bedrooms,weight,0.38480834442058415
+feature_weighting,TDLAVOA,9,2,Area Population,weight,1.9474904175669197
+feature_weighting,TDLAVOA,11,0,Avg. Area Income,weight,1.5791261287541578
+feature_weighting,TDLAVOA,11,0,Avg. Area House Age,weight,1.6931868005566328
+feature_weighting,TDLAVOA,11,0,Avg. Area Number of Rooms,weight,1.1491928142593981
+feature_weighting,TDLAVOA,11,0,Avg. Area Number of Bedrooms,weight,0.5577410584663762
+feature_weighting,TDLAVOA,11,0,Area Population,weight,1.451609066892915
+feature_weighting,TDLAVOA,11,1,Avg. Area Income,weight,1.7241647411418097
+feature_weighting,TDLAVOA,11,1,Avg. Area House Age,weight,1.2854915792416826
+feature_weighting,TDLAVOA,11,1,Avg. Area Number of Rooms,weight,0.9543645892638523
+feature_weighting,TDLAVOA,11,1,Avg. Area Number of Bedrooms,weight,0.33340212383091866
+feature_weighting,TDLAVOA,11,1,Area Population,weight,1.7191376404154406
+feature_weighting,TDLAVOA,11,2,Avg. Area Income,weight,1.0309338423631897
+feature_weighting,TDLAVOA,11,2,Avg. Area House Age,weight,0.7879801215190685
+feature_weighting,TDLAVOA,11,2,Avg. Area Number of Rooms,weight,0.6613222708224266
+feature_weighting,TDLAVOA,11,2,Avg. Area Number of Bedrooms,weight,0.19683394494806336
+feature_weighting,TDLAVOA,11,2,Area Population,weight,1.0032961180533213
+feature_weighting,TDLAVOA,13,0,Avg. Area Income,weight,1.9953442092990297
+feature_weighting,TDLAVOA,13,0,Avg. Area House Age,weight,1.7183099567867823
+feature_weighting,TDLAVOA,13,0,Avg. Area Number of Rooms,weight,1.4612607614909428
+feature_weighting,TDLAVOA,13,0,Avg. Area Number of Bedrooms,weight,0.7742529247307053
+feature_weighting,TDLAVOA,13,0,Area Population,weight,1.99781507418851
+feature_weighting,TDLAVOA,13,1,Avg. Area Income,weight,1.838906088069523
+feature_weighting,TDLAVOA,13,1,Avg. Area House Age,weight,1.5296611883343174
+feature_weighting,TDLAVOA,13,1,Avg. Area Number of Rooms,weight,1.2101333114980646
+feature_weighting,TDLAVOA,13,1,Avg. Area Number of Bedrooms,weight,0.4723482720724495
+feature_weighting,TDLAVOA,13,1,Area Population,weight,1.8388791033730225
+feature_weighting,TDLAVOA,13,2,Avg. Area Income,weight,0.5300676173757269
+feature_weighting,TDLAVOA,13,2,Avg. Area House Age,weight,0.4150280503044265
+feature_weighting,TDLAVOA,13,2,Avg. Area Number of Rooms,weight,0.3243274049544408
+feature_weighting,TDLAVOA,13,2,Avg. Area Number of Bedrooms,weight,0.1039868989219546
+feature_weighting,TDLAVOA,13,2,Area Population,weight,0.5327294938530717
+feature_weighting,TDLAVOA,15,0,Avg. Area Income,weight,1.71144091391719
+feature_weighting,TDLAVOA,15,0,Avg. Area House Age,weight,1.3850439311998561
+feature_weighting,TDLAVOA,15,0,Avg. Area Number of Rooms,weight,1.147058403364249
+feature_weighting,TDLAVOA,15,0,Avg. Area Number of Bedrooms,weight,0.6612259780622551
+feature_weighting,TDLAVOA,15,0,Area Population,weight,1.7064822078205755
+feature_weighting,TDLAVOA,15,1,Avg. Area Income,weight,0.6854975530162614
+feature_weighting,TDLAVOA,15,1,Avg. Area House Age,weight,0.5607141934063573
+feature_weighting,TDLAVOA,15,1,Avg. Area Number of Rooms,weight,0.4336694565329367
+feature_weighting,TDLAVOA,15,1,Avg. Area Number of Bedrooms,weight,0.14370212544703373
+feature_weighting,TDLAVOA,15,1,Area Population,weight,0.689302998345448
+feature_weighting,TDLAVOA,15,2,Avg. Area Income,weight,0.9500236502943399
+feature_weighting,TDLAVOA,15,2,Avg. Area House Age,weight,0.7921301827903542
+feature_weighting,TDLAVOA,15,2,Avg. Area Number of Rooms,weight,0.6482102283722808
+feature_weighting,TDLAVOA,15,2,Avg. Area Number of Bedrooms,weight,0.09900341901577218
+feature_weighting,TDLAVOA,15,2,Area Population,weight,0.9527871489790192
+feature_weighting,TDLAVOA,17,0,Avg. Area Income,weight,1.043722324149256
+feature_weighting,TDLAVOA,17,0,Avg. Area House Age,weight,0.8903245094876732
+feature_weighting,TDLAVOA,17,0,Avg. Area Number of Rooms,weight,0.7505277445856825
+feature_weighting,TDLAVOA,17,0,Avg. Area Number of Bedrooms,weight,0.3897022992946811
+feature_weighting,TDLAVOA,17,0,Area Population,weight,1.033729448281494
+feature_weighting,TDLAVOA,17,1,Avg. Area Income,weight,1.171044143669045
+feature_weighting,TDLAVOA,17,1,Avg. Area House Age,weight,0.9232729277528982
+feature_weighting,TDLAVOA,17,1,Avg. Area Number of Rooms,weight,0.6968952890731082
+feature_weighting,TDLAVOA,17,1,Avg. Area Number of Bedrooms,weight,0.17010443303379286
+feature_weighting,TDLAVOA,17,1,Area Population,weight,1.167698796277228
+feature_weighting,TDLAVOA,17,2,Avg. Area Income,weight,1.5265458100949614
+feature_weighting,TDLAVOA,17,2,Avg. Area House Age,weight,1.196743421586405
+feature_weighting,TDLAVOA,17,2,Avg. Area Number of Rooms,weight,0.9177416289029521
+feature_weighting,TDLAVOA,17,2,Avg. Area Number of Bedrooms,weight,0.1735194028905895
+feature_weighting,TDLAVOA,17,2,Area Population,weight,1.3666385264398064
+feature_weighting,TDLAVOA,19,0,Avg. Area Income,weight,0.9516744290220406
+feature_weighting,TDLAVOA,19,0,Avg. Area House Age,weight,0.8003314882949185
+feature_weighting,TDLAVOA,19,0,Avg. Area Number of Rooms,weight,0.649675753724859
+feature_weighting,TDLAVOA,19,0,Avg. Area Number of Bedrooms,weight,0.36909066681561326
+feature_weighting,TDLAVOA,19,0,Area Population,weight,0.9508836607735075
+feature_weighting,TDLAVOA,19,1,Avg. Area Income,weight,1.279408584163882
+feature_weighting,TDLAVOA,19,1,Avg. Area House Age,weight,1.0670752131589212
+feature_weighting,TDLAVOA,19,1,Avg. Area Number of Rooms,weight,0.7448402481812662
+feature_weighting,TDLAVOA,19,1,Avg. Area Number of Bedrooms,weight,0.1972593134657415
+feature_weighting,TDLAVOA,19,1,Area Population,weight,1.2976794162106735
+feature_weighting,TDLAVOA,19,2,Avg. Area Income,weight,0.958676844341694
+feature_weighting,TDLAVOA,19,2,Avg. Area House Age,weight,0.6238169535986957
+feature_weighting,TDLAVOA,19,2,Avg. Area Number of Rooms,weight,0.48963954771652063
+feature_weighting,TDLAVOA,19,2,Avg. Area Number of Bedrooms,weight,0.19972364105095
+feature_weighting,TDLAVOA,19,2,Area Population,weight,0.7504318371190416
+feature_weighting,TDLAVOA,21,0,Avg. Area Income,weight,0.8098150952820814
+feature_weighting,TDLAVOA,21,0,Avg. Area House Age,weight,0.7470115954390439
+feature_weighting,TDLAVOA,21,0,Avg. Area Number of Rooms,weight,0.6270693798248332
+feature_weighting,TDLAVOA,21,0,Avg. Area Number of Bedrooms,weight,0.2448142356713683
+feature_weighting,TDLAVOA,21,0,Area Population,weight,0.8226214869344725
+feature_weighting,TDLAVOA,21,1,Avg. Area Income,weight,1.259649649865691
+feature_weighting,TDLAVOA,21,1,Avg. Area House Age,weight,0.8962115991530196
+feature_weighting,TDLAVOA,21,1,Avg. Area Number of Rooms,weight,0.7231737177165048
+feature_weighting,TDLAVOA,21,1,Avg. Area Number of Bedrooms,weight,0.2126134979079481
+feature_weighting,TDLAVOA,21,1,Area Population,weight,1.2885389873706443
+feature_weighting,TDLAVOA,21,2,Avg. Area Income,weight,1.9763558896911768
+feature_weighting,TDLAVOA,21,2,Avg. Area House Age,weight,1.557901614725807
+feature_weighting,TDLAVOA,21,2,Avg. Area Number of Rooms,weight,1.2570802762679647
+feature_weighting,TDLAVOA,21,2,Avg. Area Number of Bedrooms,weight,0.3388261165482205
+feature_weighting,TDLAVOA,21,2,Area Population,weight,1.9676895252613917
+latent_projection,PSO,3,0,Avg. Area Income,Z1,0.22901379728347931
+latent_projection,PSO,3,0,Avg. Area Income,Z2,-1.4582020008576266
+latent_projection,PSO,3,0,Avg. Area Income,Z3,-1.8338035946231233
+latent_projection,PSO,3,0,Avg. Area House Age,Z1,0.3072981474034313
+latent_projection,PSO,3,0,Avg. Area House Age,Z2,-1.1406573610897335
+latent_projection,PSO,3,0,Avg. Area House Age,Z3,-0.9696538384182363
+latent_projection,PSO,3,0,Avg. Area Number of Rooms,Z1,-0.4927297308293081
+latent_projection,PSO,3,0,Avg. Area Number of Rooms,Z2,-0.7029343543455819
+latent_projection,PSO,3,0,Avg. Area Number of Rooms,Z3,-0.4425518335037876
+latent_projection,PSO,3,0,Avg. Area Number of Bedrooms,Z1,-1.2745318477439438
+latent_projection,PSO,3,0,Avg. Area Number of Bedrooms,Z2,1.074114336513678
+latent_projection,PSO,3,0,Avg. Area Number of Bedrooms,Z3,-2.0
+latent_projection,PSO,3,0,Area Population,Z1,0.24069680521972972
+latent_projection,PSO,3,0,Area Population,Z2,-1.3436782639145672
+latent_projection,PSO,3,0,Area Population,Z3,-0.1254444213093611
+latent_projection,PSO,3,1,Avg. Area Income,Z1,0.6643227654091479
+latent_projection,PSO,3,1,Avg. Area Income,Z2,-0.07913554846115185
+latent_projection,PSO,3,1,Avg. Area Income,Z3,-1.1158998211483728
+latent_projection,PSO,3,1,Avg. Area House Age,Z1,-0.3487499240011463
+latent_projection,PSO,3,1,Avg. Area House Age,Z2,-0.7918290595305852
+latent_projection,PSO,3,1,Avg. Area House Age,Z3,-0.7398581261608586
+latent_projection,PSO,3,1,Avg. Area Number of Rooms,Z1,-0.7682690483968164
+latent_projection,PSO,3,1,Avg. Area Number of Rooms,Z2,-1.3146970157025122
+latent_projection,PSO,3,1,Avg. Area Number of Rooms,Z3,-0.47673756350294433
+latent_projection,PSO,3,1,Avg. Area Number of Bedrooms,Z1,0.7455845811091646
+latent_projection,PSO,3,1,Avg. Area Number of Bedrooms,Z2,0.9602437254520522
+latent_projection,PSO,3,1,Avg. Area Number of Bedrooms,Z3,-0.10684683308311277
+latent_projection,PSO,3,1,Area Population,Z1,0.08849433459712532
+latent_projection,PSO,3,1,Area Population,Z2,-0.411196549047049
+latent_projection,PSO,3,1,Area Population,Z3,-0.7194729685002218
+latent_projection,PSO,3,2,Avg. Area Income,Z1,0.8166895661157593
+latent_projection,PSO,3,2,Avg. Area Income,Z2,-0.3518213126550602
+latent_projection,PSO,3,2,Avg. Area Income,Z3,-1.6259935172187518
+latent_projection,PSO,3,2,Avg. Area House Age,Z1,0.12549539748525196
+latent_projection,PSO,3,2,Avg. Area House Age,Z2,-2.0
+latent_projection,PSO,3,2,Avg. Area House Age,Z3,-0.22801569153682122
+latent_projection,PSO,3,2,Avg. Area Number of Rooms,Z1,0.4126205201453248
+latent_projection,PSO,3,2,Avg. Area Number of Rooms,Z2,-1.9105331741332858
+latent_projection,PSO,3,2,Avg. Area Number of Rooms,Z3,0.19680975414187782
+latent_projection,PSO,3,2,Avg. Area Number of Bedrooms,Z1,0.4678310292390705
+latent_projection,PSO,3,2,Avg. Area Number of Bedrooms,Z2,2.0
+latent_projection,PSO,3,2,Avg. Area Number of Bedrooms,Z3,-1.0738245637557737
+latent_projection,PSO,3,2,Area Population,Z1,0.4239950578400424
+latent_projection,PSO,3,2,Area Population,Z2,-0.8847167985822301
+latent_projection,PSO,3,2,Area Population,Z3,-0.7036661474622057
+latent_projection,PSO,5,0,Avg. Area Income,Z1,0.32119930349938225
+latent_projection,PSO,5,0,Avg. Area Income,Z2,-1.6573854613296253
+latent_projection,PSO,5,0,Avg. Area Income,Z3,-1.9997987156520947
+latent_projection,PSO,5,0,Avg. Area House Age,Z1,0.6814193115294448
+latent_projection,PSO,5,0,Avg. Area House Age,Z2,-1.0391824240441245
+latent_projection,PSO,5,0,Avg. Area House Age,Z3,-1.0193251260086815
+latent_projection,PSO,5,0,Avg. Area Number of Rooms,Z1,0.16813191371238786
+latent_projection,PSO,5,0,Avg. Area Number of Rooms,Z2,-0.6292963060967122
+latent_projection,PSO,5,0,Avg. Area Number of Rooms,Z3,-1.1674499932647824
+latent_projection,PSO,5,0,Avg. Area Number of Bedrooms,Z1,-1.1819271118968946
+latent_projection,PSO,5,0,Avg. Area Number of Bedrooms,Z2,1.0070891238016115
+latent_projection,PSO,5,0,Avg. Area Number of Bedrooms,Z3,-2.0
+latent_projection,PSO,5,0,Area Population,Z1,0.7928238773158666
+latent_projection,PSO,5,0,Area Population,Z2,-1.231147121305472
+latent_projection,PSO,5,0,Area Population,Z3,-0.6896386709973407
+latent_projection,PSO,5,1,Avg. Area Income,Z1,1.3283024954248108
+latent_projection,PSO,5,1,Avg. Area Income,Z2,-0.9966529968646912
+latent_projection,PSO,5,1,Avg. Area Income,Z3,-1.2154226808460764
+latent_projection,PSO,5,1,Avg. Area House Age,Z1,-0.027391605008006827
+latent_projection,PSO,5,1,Avg. Area House Age,Z2,-0.6180149522280383
+latent_projection,PSO,5,1,Avg. Area House Age,Z3,-1.3881666412501323
+latent_projection,PSO,5,1,Avg. Area Number of Rooms,Z1,-0.16099234655218347
+latent_projection,PSO,5,1,Avg. Area Number of Rooms,Z2,-1.2400778438637439
+latent_projection,PSO,5,1,Avg. Area Number of Rooms,Z3,-0.4546750937127388
+latent_projection,PSO,5,1,Avg. Area Number of Bedrooms,Z1,-0.40302612147549494
+latent_projection,PSO,5,1,Avg. Area Number of Bedrooms,Z2,1.3729821810082856
+latent_projection,PSO,5,1,Avg. Area Number of Bedrooms,Z3,-1.1064459295053541
+latent_projection,PSO,5,1,Area Population,Z1,0.5798169484655108
+latent_projection,PSO,5,1,Area Population,Z2,-0.7091711179340645
+latent_projection,PSO,5,1,Area Population,Z3,-0.7580194669943846
+latent_projection,PSO,5,2,Avg. Area Income,Z1,0.47448761022717634
+latent_projection,PSO,5,2,Avg. Area Income,Z2,-0.23593301558864596
+latent_projection,PSO,5,2,Avg. Area Income,Z3,-1.4425361918037973
+latent_projection,PSO,5,2,Avg. Area House Age,Z1,-0.4998947254866863
+latent_projection,PSO,5,2,Avg. Area House Age,Z2,-2.0
+latent_projection,PSO,5,2,Avg. Area House Age,Z3,-0.27570867764500034
+latent_projection,PSO,5,2,Avg. Area Number of Rooms,Z1,-0.27679693190336685
+latent_projection,PSO,5,2,Avg. Area Number of Rooms,Z2,-1.9983059686430151
+latent_projection,PSO,5,2,Avg. Area Number of Rooms,Z3,0.10723490487284015
+latent_projection,PSO,5,2,Avg. Area Number of Bedrooms,Z1,0.1419373853650324
+latent_projection,PSO,5,2,Avg. Area Number of Bedrooms,Z2,2.0
+latent_projection,PSO,5,2,Avg. Area Number of Bedrooms,Z3,-1.1307410461532403
+latent_projection,PSO,5,2,Area Population,Z1,0.4010827637601337
+latent_projection,PSO,5,2,Area Population,Z2,-0.761030127789441
+latent_projection,PSO,5,2,Area Population,Z3,-0.6351539149880965
+latent_projection,PSO,7,0,Avg. Area Income,Z1,0.04344658059206092
+latent_projection,PSO,7,0,Avg. Area Income,Z2,-0.9276061326858003
+latent_projection,PSO,7,0,Avg. Area Income,Z3,-1.9897771528657335
+latent_projection,PSO,7,0,Avg. Area House Age,Z1,0.19382395056200633
+latent_projection,PSO,7,0,Avg. Area House Age,Z2,-0.6937404057258746
+latent_projection,PSO,7,0,Avg. Area House Age,Z3,-1.1945779146020166
+latent_projection,PSO,7,0,Avg. Area Number of Rooms,Z1,0.33223507752058773
+latent_projection,PSO,7,0,Avg. Area Number of Rooms,Z2,-0.7122959760748901
+latent_projection,PSO,7,0,Avg. Area Number of Rooms,Z3,-0.5346196151130664
+latent_projection,PSO,7,0,Avg. Area Number of Bedrooms,Z1,-0.9299690124507636
+latent_projection,PSO,7,0,Avg. Area Number of Bedrooms,Z2,1.600852314494346
+latent_projection,PSO,7,0,Avg. Area Number of Bedrooms,Z3,-1.986248011739178
+latent_projection,PSO,7,0,Area Population,Z1,0.36198355768707385
+latent_projection,PSO,7,0,Area Population,Z2,-1.139065646038147
+latent_projection,PSO,7,0,Area Population,Z3,-0.5456375613988873
+latent_projection,PSO,7,1,Avg. Area Income,Z1,0.7645187086658803
+latent_projection,PSO,7,1,Avg. Area Income,Z2,-1.5064034288058492
+latent_projection,PSO,7,1,Avg. Area Income,Z3,-1.737474641485042
+latent_projection,PSO,7,1,Avg. Area House Age,Z1,-0.13355910874535662
+latent_projection,PSO,7,1,Avg. Area House Age,Z2,-0.5511019118364152
+latent_projection,PSO,7,1,Avg. Area House Age,Z3,-1.6926964884623799
+latent_projection,PSO,7,1,Avg. Area Number of Rooms,Z1,-0.3832540683765776
+latent_projection,PSO,7,1,Avg. Area Number of Rooms,Z2,-0.5332051573128176
+latent_projection,PSO,7,1,Avg. Area Number of Rooms,Z3,-0.6451797499759144
+latent_projection,PSO,7,1,Avg. Area Number of Bedrooms,Z1,-0.35905314064227756
+latent_projection,PSO,7,1,Avg. Area Number of Bedrooms,Z2,0.3862921300434637
+latent_projection,PSO,7,1,Avg. Area Number of Bedrooms,Z3,-0.5012101732823968
+latent_projection,PSO,7,1,Area Population,Z1,0.43640129346509954
+latent_projection,PSO,7,1,Area Population,Z2,-1.1701321609910256
+latent_projection,PSO,7,1,Area Population,Z3,-0.7717405054738722
+latent_projection,PSO,7,2,Avg. Area Income,Z1,0.6742854428698234
+latent_projection,PSO,7,2,Avg. Area Income,Z2,-0.9911580696499561
+latent_projection,PSO,7,2,Avg. Area Income,Z3,-1.4510666352856112
+latent_projection,PSO,7,2,Avg. Area House Age,Z1,1.023272251885496
+latent_projection,PSO,7,2,Avg. Area House Age,Z2,-1.7797297034313573
+latent_projection,PSO,7,2,Avg. Area House Age,Z3,-0.34370990329356327
+latent_projection,PSO,7,2,Avg. Area Number of Rooms,Z1,-0.034705430113302946
+latent_projection,PSO,7,2,Avg. Area Number of Rooms,Z2,-1.0680098633454869
+latent_projection,PSO,7,2,Avg. Area Number of Rooms,Z3,-0.8186871859924476
+latent_projection,PSO,7,2,Avg. Area Number of Bedrooms,Z1,-0.15385963382543297
+latent_projection,PSO,7,2,Avg. Area Number of Bedrooms,Z2,1.9619734229804715
+latent_projection,PSO,7,2,Avg. Area Number of Bedrooms,Z3,-0.7082161198382354
+latent_projection,PSO,7,2,Area Population,Z1,0.32520601356601625
+latent_projection,PSO,7,2,Area Population,Z2,-1.802842247954033
+latent_projection,PSO,7,2,Area Population,Z3,-0.6153470476900196
+latent_projection,PSO,9,0,Avg. Area Income,Z1,0.28741197767650467
+latent_projection,PSO,9,0,Avg. Area Income,Z2,-0.8981138174968986
+latent_projection,PSO,9,0,Avg. Area Income,Z3,-1.9999898819429494
+latent_projection,PSO,9,0,Avg. Area House Age,Z1,-0.47834744381031863
+latent_projection,PSO,9,0,Avg. Area House Age,Z2,-0.9028502297554499
+latent_projection,PSO,9,0,Avg. Area House Age,Z3,-1.2776965287525393
+latent_projection,PSO,9,0,Avg. Area Number of Rooms,Z1,0.43798377649821013
+latent_projection,PSO,9,0,Avg. Area Number of Rooms,Z2,-0.93803781206037
+latent_projection,PSO,9,0,Avg. Area Number of Rooms,Z3,-0.24303333176002617
+latent_projection,PSO,9,0,Avg. Area Number of Bedrooms,Z1,-0.16991789335454788
+latent_projection,PSO,9,0,Avg. Area Number of Bedrooms,Z2,1.2109944301951678
+latent_projection,PSO,9,0,Avg. Area Number of Bedrooms,Z3,-1.9981745467623118
+latent_projection,PSO,9,0,Area Population,Z1,0.288780351788162
+latent_projection,PSO,9,0,Area Population,Z2,-1.0199807739290798
+latent_projection,PSO,9,0,Area Population,Z3,-0.7180839552726352
+latent_projection,PSO,9,1,Avg. Area Income,Z1,0.061140353511412886
+latent_projection,PSO,9,1,Avg. Area Income,Z2,0.04388660258262566
+latent_projection,PSO,9,1,Avg. Area Income,Z3,-1.9920352072693408
+latent_projection,PSO,9,1,Avg. Area House Age,Z1,0.6304358683107283
+latent_projection,PSO,9,1,Avg. Area House Age,Z2,-0.7083215228358007
+latent_projection,PSO,9,1,Avg. Area House Age,Z3,-0.9001389046059115
+latent_projection,PSO,9,1,Avg. Area Number of Rooms,Z1,-0.34554973202058953
+latent_projection,PSO,9,1,Avg. Area Number of Rooms,Z2,-0.5501336887505093
+latent_projection,PSO,9,1,Avg. Area Number of Rooms,Z3,-0.7552149759154285
+latent_projection,PSO,9,1,Avg. Area Number of Bedrooms,Z1,-0.36273117931957166
+latent_projection,PSO,9,1,Avg. Area Number of Bedrooms,Z2,1.267050335687639
+latent_projection,PSO,9,1,Avg. Area Number of Bedrooms,Z3,-0.7623759240746498
+latent_projection,PSO,9,1,Area Population,Z1,0.3719458880745148
+latent_projection,PSO,9,1,Area Population,Z2,-1.2283024477770152
+latent_projection,PSO,9,1,Area Population,Z3,-0.5523202162781794
+latent_projection,PSO,9,2,Avg. Area Income,Z1,0.5123240308242551
+latent_projection,PSO,9,2,Avg. Area Income,Z2,-0.8081949533978862
+latent_projection,PSO,9,2,Avg. Area Income,Z3,-1.4127895410145972
+latent_projection,PSO,9,2,Avg. Area House Age,Z1,-0.3522895839621401
+latent_projection,PSO,9,2,Avg. Area House Age,Z2,-1.6226597685525361
+latent_projection,PSO,9,2,Avg. Area House Age,Z3,-0.3913446720750617
+latent_projection,PSO,9,2,Avg. Area Number of Rooms,Z1,-0.1934329327632046
+latent_projection,PSO,9,2,Avg. Area Number of Rooms,Z2,-1.23265536004682
+latent_projection,PSO,9,2,Avg. Area Number of Rooms,Z3,-0.32626053658374354
+latent_projection,PSO,9,2,Avg. Area Number of Bedrooms,Z1,-0.07061118903073546
+latent_projection,PSO,9,2,Avg. Area Number of Bedrooms,Z2,2.0
+latent_projection,PSO,9,2,Avg. Area Number of Bedrooms,Z3,-1.6029615118424214
+latent_projection,PSO,9,2,Area Population,Z1,0.056863913423992635
+latent_projection,PSO,9,2,Area Population,Z2,-1.0158027181484863
+latent_projection,PSO,9,2,Area Population,Z3,-0.6313116534920925
+latent_projection,PSO,11,0,Avg. Area Income,Z1,1.2261626607270164
+latent_projection,PSO,11,0,Avg. Area Income,Z2,-1.2711875045590317
+latent_projection,PSO,11,0,Avg. Area Income,Z3,-1.3948857881758518
+latent_projection,PSO,11,0,Avg. Area House Age,Z1,0.8432788537351454
+latent_projection,PSO,11,0,Avg. Area House Age,Z2,-1.1425952072128143
+latent_projection,PSO,11,0,Avg. Area House Age,Z3,-0.717385131614343
+latent_projection,PSO,11,0,Avg. Area Number of Rooms,Z1,0.17619370315452193
+latent_projection,PSO,11,0,Avg. Area Number of Rooms,Z2,-1.3975375507249854
+latent_projection,PSO,11,0,Avg. Area Number of Rooms,Z3,-0.656591895583366
+latent_projection,PSO,11,0,Avg. Area Number of Bedrooms,Z1,-0.28977550720319634
+latent_projection,PSO,11,0,Avg. Area Number of Bedrooms,Z2,0.16408499279951952
+latent_projection,PSO,11,0,Avg. Area Number of Bedrooms,Z3,-0.7657398187915213
+latent_projection,PSO,11,0,Area Population,Z1,0.844985455367277
+latent_projection,PSO,11,0,Area Population,Z2,-1.150250407306195
+latent_projection,PSO,11,0,Area Population,Z3,-0.6196058408082185
+latent_projection,PSO,11,1,Avg. Area Income,Z1,1.2452750560395018
+latent_projection,PSO,11,1,Avg. Area Income,Z2,-1.4222395669814978
+latent_projection,PSO,11,1,Avg. Area Income,Z3,-1.1677867495834746
+latent_projection,PSO,11,1,Avg. Area House Age,Z1,0.25888159024821433
+latent_projection,PSO,11,1,Avg. Area House Age,Z2,-0.7857565640363023
+latent_projection,PSO,11,1,Avg. Area House Age,Z3,-1.3871871559093951
+latent_projection,PSO,11,1,Avg. Area Number of Rooms,Z1,-0.19105815776098112
+latent_projection,PSO,11,1,Avg. Area Number of Rooms,Z2,-0.9140764965465018
+latent_projection,PSO,11,1,Avg. Area Number of Rooms,Z3,-0.553687172320113
+latent_projection,PSO,11,1,Avg. Area Number of Bedrooms,Z1,-0.40473138515202184
+latent_projection,PSO,11,1,Avg. Area Number of Bedrooms,Z2,0.13832454802477184
+latent_projection,PSO,11,1,Avg. Area Number of Bedrooms,Z3,-0.5638188360961751
+latent_projection,PSO,11,1,Area Population,Z1,0.8521400728988485
+latent_projection,PSO,11,1,Area Population,Z2,-1.0835017455374512
+latent_projection,PSO,11,1,Area Population,Z3,-0.30487532535911566
+latent_projection,PSO,11,2,Avg. Area Income,Z1,1.0324730243211766
+latent_projection,PSO,11,2,Avg. Area Income,Z2,-1.4814798635326
+latent_projection,PSO,11,2,Avg. Area Income,Z3,-1.9095459015186342
+latent_projection,PSO,11,2,Avg. Area House Age,Z1,1.0688130666858127
+latent_projection,PSO,11,2,Avg. Area House Age,Z2,-1.7645937808504026
+latent_projection,PSO,11,2,Avg. Area House Age,Z3,0.2038839102005667
+latent_projection,PSO,11,2,Avg. Area Number of Rooms,Z1,0.2383452293711118
+latent_projection,PSO,11,2,Avg. Area Number of Rooms,Z2,-0.7304368364893884
+latent_projection,PSO,11,2,Avg. Area Number of Rooms,Z3,-1.4343968352275873
+latent_projection,PSO,11,2,Avg. Area Number of Bedrooms,Z1,-0.05454233605696339
+latent_projection,PSO,11,2,Avg. Area Number of Bedrooms,Z2,0.9562628612685342
+latent_projection,PSO,11,2,Avg. Area Number of Bedrooms,Z3,-1.69546438604544
+latent_projection,PSO,11,2,Area Population,Z1,0.5550904813451373
+latent_projection,PSO,11,2,Area Population,Z2,-0.7096720235764694
+latent_projection,PSO,11,2,Area Population,Z3,-1.9223338068067732
+latent_projection,PSO,13,0,Avg. Area Income,Z1,0.32752992984403806
+latent_projection,PSO,13,0,Avg. Area Income,Z2,-1.0369270057014566
+latent_projection,PSO,13,0,Avg. Area Income,Z3,-1.9639235304604141
+latent_projection,PSO,13,0,Avg. Area House Age,Z1,-0.7364560967273955
+latent_projection,PSO,13,0,Avg. Area House Age,Z2,-0.9434232082794718
+latent_projection,PSO,13,0,Avg. Area House Age,Z3,-1.2548235905906189
+latent_projection,PSO,13,0,Avg. Area Number of Rooms,Z1,0.508739405462561
+latent_projection,PSO,13,0,Avg. Area Number of Rooms,Z2,-0.9663750895841986
+latent_projection,PSO,13,0,Avg. Area Number of Rooms,Z3,-0.33607839039606224
+latent_projection,PSO,13,0,Avg. Area Number of Bedrooms,Z1,-0.17351548413075416
+latent_projection,PSO,13,0,Avg. Area Number of Bedrooms,Z2,1.145777254277378
+latent_projection,PSO,13,0,Avg. Area Number of Bedrooms,Z3,-1.6773059198864502
+latent_projection,PSO,13,0,Area Population,Z1,0.14358277620430068
+latent_projection,PSO,13,0,Area Population,Z2,-1.1197552056911704
+latent_projection,PSO,13,0,Area Population,Z3,-0.7434206088928675
+latent_projection,PSO,13,1,Avg. Area Income,Z1,1.5718059209215345
+latent_projection,PSO,13,1,Avg. Area Income,Z2,-0.7304989695917299
+latent_projection,PSO,13,1,Avg. Area Income,Z3,-1.729304019863434
+latent_projection,PSO,13,1,Avg. Area House Age,Z1,0.3612217613475946
+latent_projection,PSO,13,1,Avg. Area House Age,Z2,-0.3386856236006419
+latent_projection,PSO,13,1,Avg. Area House Age,Z3,-1.3873857965448655
+latent_projection,PSO,13,1,Avg. Area Number of Rooms,Z1,-0.5795319199802662
+latent_projection,PSO,13,1,Avg. Area Number of Rooms,Z2,-0.6862616071655882
+latent_projection,PSO,13,1,Avg. Area Number of Rooms,Z3,-0.8121999492000875
+latent_projection,PSO,13,1,Avg. Area Number of Bedrooms,Z1,-0.17144185999476186
+latent_projection,PSO,13,1,Avg. Area Number of Bedrooms,Z2,0.8133489037334346
+latent_projection,PSO,13,1,Avg. Area Number of Bedrooms,Z3,-0.49109931413279967
+latent_projection,PSO,13,1,Area Population,Z1,0.17726072694633133
+latent_projection,PSO,13,1,Area Population,Z2,-1.3371116554679672
+latent_projection,PSO,13,1,Area Population,Z3,-0.7574333394091154
+latent_projection,PSO,13,2,Avg. Area Income,Z1,0.4979507460643184
+latent_projection,PSO,13,2,Avg. Area Income,Z2,-1.6054650505935373
+latent_projection,PSO,13,2,Avg. Area Income,Z3,-1.7870200073541018
+latent_projection,PSO,13,2,Avg. Area House Age,Z1,0.6171637082020388
+latent_projection,PSO,13,2,Avg. Area House Age,Z2,-1.6537666967882443
+latent_projection,PSO,13,2,Avg. Area House Age,Z3,0.1559758019194469
+latent_projection,PSO,13,2,Avg. Area Number of Rooms,Z1,0.06238630055171844
+latent_projection,PSO,13,2,Avg. Area Number of Rooms,Z2,-0.6845810078675212
+latent_projection,PSO,13,2,Avg. Area Number of Rooms,Z3,-1.4303503355627203
+latent_projection,PSO,13,2,Avg. Area Number of Bedrooms,Z1,-0.5989451685533804
+latent_projection,PSO,13,2,Avg. Area Number of Bedrooms,Z2,0.5972013924848802
+latent_projection,PSO,13,2,Avg. Area Number of Bedrooms,Z3,-2.0
+latent_projection,PSO,13,2,Area Population,Z1,0.46435975962303533
+latent_projection,PSO,13,2,Area Population,Z2,-0.5429267561083299
+latent_projection,PSO,13,2,Area Population,Z3,-2.0
+latent_projection,PSO,15,0,Avg. Area Income,Z1,-0.008982184270742252
+latent_projection,PSO,15,0,Avg. Area Income,Z2,-1.2538026221134209
+latent_projection,PSO,15,0,Avg. Area Income,Z3,-1.8115595570921141
+latent_projection,PSO,15,0,Avg. Area House Age,Z1,-0.18137077987175973
+latent_projection,PSO,15,0,Avg. Area House Age,Z2,-1.256596714297095
+latent_projection,PSO,15,0,Avg. Area House Age,Z3,-0.93238349670535
+latent_projection,PSO,15,0,Avg. Area Number of Rooms,Z1,0.19592235842125294
+latent_projection,PSO,15,0,Avg. Area Number of Rooms,Z2,-0.7559341787081267
+latent_projection,PSO,15,0,Avg. Area Number of Rooms,Z3,-0.6539841477225576
+latent_projection,PSO,15,0,Avg. Area Number of Bedrooms,Z1,-0.48511492623390184
+latent_projection,PSO,15,0,Avg. Area Number of Bedrooms,Z2,0.9763151760302274
+latent_projection,PSO,15,0,Avg. Area Number of Bedrooms,Z3,-1.9533552221367467
+latent_projection,PSO,15,0,Area Population,Z1,0.11558617878343828
+latent_projection,PSO,15,0,Area Population,Z2,-1.450496244761639
+latent_projection,PSO,15,0,Area Population,Z3,-0.12844831282681313
+latent_projection,PSO,15,1,Avg. Area Income,Z1,0.6265085730036475
+latent_projection,PSO,15,1,Avg. Area Income,Z2,-1.4260417608974094
+latent_projection,PSO,15,1,Avg. Area Income,Z3,-1.5939613163067818
+latent_projection,PSO,15,1,Avg. Area House Age,Z1,0.2094577090247543
+latent_projection,PSO,15,1,Avg. Area House Age,Z2,-0.7082727943570003
+latent_projection,PSO,15,1,Avg. Area House Age,Z3,-1.3676368162971038
+latent_projection,PSO,15,1,Avg. Area Number of Rooms,Z1,-0.16638895669492798
+latent_projection,PSO,15,1,Avg. Area Number of Rooms,Z2,-0.9542347597788119
+latent_projection,PSO,15,1,Avg. Area Number of Rooms,Z3,-0.5116048463209225
+latent_projection,PSO,15,1,Avg. Area Number of Bedrooms,Z1,-0.29982856826802007
+latent_projection,PSO,15,1,Avg. Area Number of Bedrooms,Z2,0.3936299160984931
+latent_projection,PSO,15,1,Avg. Area Number of Bedrooms,Z3,-0.38551950658259
+latent_projection,PSO,15,1,Area Population,Z1,0.3227096720649158
+latent_projection,PSO,15,1,Area Population,Z2,-1.10588446752347
+latent_projection,PSO,15,1,Area Population,Z3,-0.9194016799980689
+latent_projection,PSO,15,2,Avg. Area Income,Z1,0.7129662888015287
+latent_projection,PSO,15,2,Avg. Area Income,Z2,-1.4052828174024328
+latent_projection,PSO,15,2,Avg. Area Income,Z3,-1.5060280379717734
+latent_projection,PSO,15,2,Avg. Area House Age,Z1,0.07389222952088395
+latent_projection,PSO,15,2,Avg. Area House Age,Z2,-1.4427738778462411
+latent_projection,PSO,15,2,Avg. Area House Age,Z3,-0.41202856596966014
+latent_projection,PSO,15,2,Avg. Area Number of Rooms,Z1,0.21969261071283314
+latent_projection,PSO,15,2,Avg. Area Number of Rooms,Z2,-1.225033255633319
+latent_projection,PSO,15,2,Avg. Area Number of Rooms,Z3,-0.07201348117913128
+latent_projection,PSO,15,2,Avg. Area Number of Bedrooms,Z1,-0.28140310743443037
+latent_projection,PSO,15,2,Avg. Area Number of Bedrooms,Z2,0.7596559054012263
+latent_projection,PSO,15,2,Avg. Area Number of Bedrooms,Z3,-1.2347377590077575
+latent_projection,PSO,15,2,Area Population,Z1,0.7360344568958881
+latent_projection,PSO,15,2,Area Population,Z2,-1.198959292040269
+latent_projection,PSO,15,2,Area Population,Z3,-0.5205157104561943
+latent_projection,PSO,17,0,Avg. Area Income,Z1,0.17605678336198138
+latent_projection,PSO,17,0,Avg. Area Income,Z2,-1.2149545015711118
+latent_projection,PSO,17,0,Avg. Area Income,Z3,-1.3347236985356823
+latent_projection,PSO,17,0,Avg. Area House Age,Z1,0.22934616554702472
+latent_projection,PSO,17,0,Avg. Area House Age,Z2,-0.777059985440421
+latent_projection,PSO,17,0,Avg. Area House Age,Z3,-1.0316954106740939
+latent_projection,PSO,17,0,Avg. Area Number of Rooms,Z1,-0.06100798999168194
+latent_projection,PSO,17,0,Avg. Area Number of Rooms,Z2,-0.6427454927339523
+latent_projection,PSO,17,0,Avg. Area Number of Rooms,Z3,-0.7542970581522723
+latent_projection,PSO,17,0,Avg. Area Number of Bedrooms,Z1,-0.5114354060753391
+latent_projection,PSO,17,0,Avg. Area Number of Bedrooms,Z2,1.1293171486049605
+latent_projection,PSO,17,0,Avg. Area Number of Bedrooms,Z3,-1.3493365865994633
+latent_projection,PSO,17,0,Area Population,Z1,0.05982024344070844
+latent_projection,PSO,17,0,Area Population,Z2,-0.9449951967272769
+latent_projection,PSO,17,0,Area Population,Z3,-0.853709510395636
+latent_projection,PSO,17,1,Avg. Area Income,Z1,0.3883756762273709
+latent_projection,PSO,17,1,Avg. Area Income,Z2,-1.5154344536840914
+latent_projection,PSO,17,1,Avg. Area Income,Z3,-1.934625108656894
+latent_projection,PSO,17,1,Avg. Area House Age,Z1,0.6651425323364717
+latent_projection,PSO,17,1,Avg. Area House Age,Z2,-0.5449611801559083
+latent_projection,PSO,17,1,Avg. Area House Age,Z3,-1.3634935652220632
+latent_projection,PSO,17,1,Avg. Area Number of Rooms,Z1,0.6251737768913047
+latent_projection,PSO,17,1,Avg. Area Number of Rooms,Z2,-0.6734655884903827
+latent_projection,PSO,17,1,Avg. Area Number of Rooms,Z3,-0.4793686895457888
+latent_projection,PSO,17,1,Avg. Area Number of Bedrooms,Z1,-0.005507202675537666
+latent_projection,PSO,17,1,Avg. Area Number of Bedrooms,Z2,0.4780391211743668
+latent_projection,PSO,17,1,Avg. Area Number of Bedrooms,Z3,-0.5012783838449163
+latent_projection,PSO,17,1,Area Population,Z1,0.6425947869945488
+latent_projection,PSO,17,1,Area Population,Z2,-0.7644520500592985
+latent_projection,PSO,17,1,Area Population,Z3,-0.8950843624218902
+latent_projection,PSO,17,2,Avg. Area Income,Z1,0.49867538183703985
+latent_projection,PSO,17,2,Avg. Area Income,Z2,-1.3824140092942474
+latent_projection,PSO,17,2,Avg. Area Income,Z3,-1.527163266238173
+latent_projection,PSO,17,2,Avg. Area House Age,Z1,-0.11258595102156126
+latent_projection,PSO,17,2,Avg. Area House Age,Z2,-1.4038265940178944
+latent_projection,PSO,17,2,Avg. Area House Age,Z3,-0.30975314898375195
+latent_projection,PSO,17,2,Avg. Area Number of Rooms,Z1,-0.4753085004015004
+latent_projection,PSO,17,2,Avg. Area Number of Rooms,Z2,-0.9657247185332548
+latent_projection,PSO,17,2,Avg. Area Number of Rooms,Z3,-0.16622349515984114
+latent_projection,PSO,17,2,Avg. Area Number of Bedrooms,Z1,-0.07781535603307121
+latent_projection,PSO,17,2,Avg. Area Number of Bedrooms,Z2,0.45422684177915323
+latent_projection,PSO,17,2,Avg. Area Number of Bedrooms,Z3,-0.5399310521631635
+latent_projection,PSO,17,2,Area Population,Z1,0.16438896358800126
+latent_projection,PSO,17,2,Area Population,Z2,-1.0890943823968124
+latent_projection,PSO,17,2,Area Population,Z3,-0.6776823772185359
+latent_projection,PSO,19,0,Avg. Area Income,Z1,0.8039139730790728
+latent_projection,PSO,19,0,Avg. Area Income,Z2,-0.9698023537013271
+latent_projection,PSO,19,0,Avg. Area Income,Z3,-1.438162869634478
+latent_projection,PSO,19,0,Avg. Area House Age,Z1,0.12023439442321497
+latent_projection,PSO,19,0,Avg. Area House Age,Z2,-0.603721887606029
+latent_projection,PSO,19,0,Avg. Area House Age,Z3,-1.1488485723271982
+latent_projection,PSO,19,0,Avg. Area Number of Rooms,Z1,-0.008558464841828064
+latent_projection,PSO,19,0,Avg. Area Number of Rooms,Z2,-0.9182902594395671
+latent_projection,PSO,19,0,Avg. Area Number of Rooms,Z3,-0.5725424959400364
+latent_projection,PSO,19,0,Avg. Area Number of Bedrooms,Z1,-0.5080629402698732
+latent_projection,PSO,19,0,Avg. Area Number of Bedrooms,Z2,1.0818505541362955
+latent_projection,PSO,19,0,Avg. Area Number of Bedrooms,Z3,-0.9187063658999813
+latent_projection,PSO,19,0,Area Population,Z1,0.07144082340825678
+latent_projection,PSO,19,0,Area Population,Z2,-0.8799918356220665
+latent_projection,PSO,19,0,Area Population,Z3,-0.820142002463886
+latent_projection,PSO,19,1,Avg. Area Income,Z1,0.42632495090809164
+latent_projection,PSO,19,1,Avg. Area Income,Z2,-1.136725931291204
+latent_projection,PSO,19,1,Avg. Area Income,Z3,-1.755327056233938
+latent_projection,PSO,19,1,Avg. Area House Age,Z1,0.7638054822405995
+latent_projection,PSO,19,1,Avg. Area House Age,Z2,-0.617646209964689
+latent_projection,PSO,19,1,Avg. Area House Age,Z3,-1.416516788654894
+latent_projection,PSO,19,1,Avg. Area Number of Rooms,Z1,-0.28509598505945766
+latent_projection,PSO,19,1,Avg. Area Number of Rooms,Z2,-0.9671254382152745
+latent_projection,PSO,19,1,Avg. Area Number of Rooms,Z3,-0.427865973719882
+latent_projection,PSO,19,1,Avg. Area Number of Bedrooms,Z1,-0.16878397711517962
+latent_projection,PSO,19,1,Avg. Area Number of Bedrooms,Z2,0.2073507999160751
+latent_projection,PSO,19,1,Avg. Area Number of Bedrooms,Z3,-0.38615180308932084
+latent_projection,PSO,19,1,Area Population,Z1,0.48904156306400076
+latent_projection,PSO,19,1,Area Population,Z2,-0.7946942475188861
+latent_projection,PSO,19,1,Area Population,Z3,-1.0545014894706408
+latent_projection,PSO,19,2,Avg. Area Income,Z1,0.8081173664545225
+latent_projection,PSO,19,2,Avg. Area Income,Z2,-1.2571203345938908
+latent_projection,PSO,19,2,Avg. Area Income,Z3,-2.0
+latent_projection,PSO,19,2,Avg. Area House Age,Z1,0.616107470216001
+latent_projection,PSO,19,2,Avg. Area House Age,Z2,-1.356728361967329
+latent_projection,PSO,19,2,Avg. Area House Age,Z3,-0.11099073256411239
+latent_projection,PSO,19,2,Avg. Area Number of Rooms,Z1,0.2310254882335591
+latent_projection,PSO,19,2,Avg. Area Number of Rooms,Z2,-0.6222465938323622
+latent_projection,PSO,19,2,Avg. Area Number of Rooms,Z3,-1.4422726523303249
+latent_projection,PSO,19,2,Avg. Area Number of Bedrooms,Z1,-0.13938667979744299
+latent_projection,PSO,19,2,Avg. Area Number of Bedrooms,Z2,0.5816448317876854
+latent_projection,PSO,19,2,Avg. Area Number of Bedrooms,Z3,-1.7417164046245284
+latent_projection,PSO,19,2,Area Population,Z1,0.7766433502496007
+latent_projection,PSO,19,2,Area Population,Z2,-0.4187068287043984
+latent_projection,PSO,19,2,Area Population,Z3,-1.902531507962084
+latent_projection,PSO,21,0,Avg. Area Income,Z1,0.582571376840336
+latent_projection,PSO,21,0,Avg. Area Income,Z2,-1.2524498353227789
+latent_projection,PSO,21,0,Avg. Area Income,Z3,-1.1979473389486988
+latent_projection,PSO,21,0,Avg. Area House Age,Z1,0.1932690263955778
+latent_projection,PSO,21,0,Avg. Area House Age,Z2,-0.41843271533132986
+latent_projection,PSO,21,0,Avg. Area House Age,Z3,-1.4443220290992957
+latent_projection,PSO,21,0,Avg. Area Number of Rooms,Z1,0.16501275858888784
+latent_projection,PSO,21,0,Avg. Area Number of Rooms,Z2,-1.1375256818859383
+latent_projection,PSO,21,0,Avg. Area Number of Rooms,Z3,-0.20939701747181183
+latent_projection,PSO,21,0,Avg. Area Number of Bedrooms,Z1,0.02419006163395747
+latent_projection,PSO,21,0,Avg. Area Number of Bedrooms,Z2,0.21701955696971323
+latent_projection,PSO,21,0,Avg. Area Number of Bedrooms,Z3,-0.2526361737097668
+latent_projection,PSO,21,0,Area Population,Z1,0.3059621346265548
+latent_projection,PSO,21,0,Area Population,Z2,-0.89731431434896
+latent_projection,PSO,21,0,Area Population,Z3,-0.7260556852034346
+latent_projection,PSO,21,1,Avg. Area Income,Z1,-0.2844902564596842
+latent_projection,PSO,21,1,Avg. Area Income,Z2,-1.0420453744406208
+latent_projection,PSO,21,1,Avg. Area Income,Z3,-1.872361755454719
+latent_projection,PSO,21,1,Avg. Area House Age,Z1,0.48797334148776805
+latent_projection,PSO,21,1,Avg. Area House Age,Z2,-0.43297634910045457
+latent_projection,PSO,21,1,Avg. Area House Age,Z3,-1.7463127847333408
+latent_projection,PSO,21,1,Avg. Area Number of Rooms,Z1,-0.32229538329578294
+latent_projection,PSO,21,1,Avg. Area Number of Rooms,Z2,-0.9819547776389786
+latent_projection,PSO,21,1,Avg. Area Number of Rooms,Z3,-0.5828201157948116
+latent_projection,PSO,21,1,Avg. Area Number of Bedrooms,Z1,-0.07106237599516552
+latent_projection,PSO,21,1,Avg. Area Number of Bedrooms,Z2,0.426071098355929
+latent_projection,PSO,21,1,Avg. Area Number of Bedrooms,Z3,-0.3570838357175951
+latent_projection,PSO,21,1,Area Population,Z1,0.2496146760754626
+latent_projection,PSO,21,1,Area Population,Z2,-0.7282428120813124
+latent_projection,PSO,21,1,Area Population,Z3,-1.22360994285452
+latent_projection,PSO,21,2,Avg. Area Income,Z1,0.38749137363478914
+latent_projection,PSO,21,2,Avg. Area Income,Z2,-1.3575761636686614
+latent_projection,PSO,21,2,Avg. Area Income,Z3,-1.9592247432636716
+latent_projection,PSO,21,2,Avg. Area House Age,Z1,0.2838033842630241
+latent_projection,PSO,21,2,Avg. Area House Age,Z2,-1.047316922638635
+latent_projection,PSO,21,2,Avg. Area House Age,Z3,-1.164877714543886
+latent_projection,PSO,21,2,Avg. Area Number of Rooms,Z1,0.27786715094809805
+latent_projection,PSO,21,2,Avg. Area Number of Rooms,Z2,-1.0549501944488877
+latent_projection,PSO,21,2,Avg. Area Number of Rooms,Z3,-0.5111169012187265
+latent_projection,PSO,21,2,Avg. Area Number of Bedrooms,Z1,-0.5281633874217831
+latent_projection,PSO,21,2,Avg. Area Number of Bedrooms,Z2,0.58899802219858
+latent_projection,PSO,21,2,Avg. Area Number of Bedrooms,Z3,-1.524094474264413
+latent_projection,PSO,21,2,Area Population,Z1,0.200071164242161
+latent_projection,PSO,21,2,Area Population,Z2,-1.2565879288940291
+latent_projection,PSO,21,2,Area Population,Z3,-0.764428684582578
+latent_projection,GWO,3,0,Avg. Area Income,Z1,0.04531709074258761
+latent_projection,GWO,3,0,Avg. Area Income,Z2,-2.0
+latent_projection,GWO,3,0,Avg. Area Income,Z3,2.0
+latent_projection,GWO,3,0,Avg. Area House Age,Z1,-0.182817312857088
+latent_projection,GWO,3,0,Avg. Area House Age,Z2,-1.4894740520848793
+latent_projection,GWO,3,0,Avg. Area House Age,Z3,1.0074117857289175
+latent_projection,GWO,3,0,Avg. Area Number of Rooms,Z1,-2.0
+latent_projection,GWO,3,0,Avg. Area Number of Rooms,Z2,0.691747604141689
+latent_projection,GWO,3,0,Avg. Area Number of Rooms,Z3,0.0761829592787935
+latent_projection,GWO,3,0,Avg. Area Number of Bedrooms,Z1,-0.4762659175284645
+latent_projection,GWO,3,0,Avg. Area Number of Bedrooms,Z2,0.7217160889485802
+latent_projection,GWO,3,0,Avg. Area Number of Bedrooms,Z3,0.005473430959588746
+latent_projection,GWO,3,0,Area Population,Z1,-0.8274622346945627
+latent_projection,GWO,3,0,Area Population,Z2,0.024363657154790982
+latent_projection,GWO,3,0,Area Population,Z3,1.1800644873876367
+latent_projection,GWO,3,1,Avg. Area Income,Z1,0.33463487739436687
+latent_projection,GWO,3,1,Avg. Area Income,Z2,-1.9702994501636084
+latent_projection,GWO,3,1,Avg. Area Income,Z3,1.9507177325001408
+latent_projection,GWO,3,1,Avg. Area House Age,Z1,-0.008263640150888223
+latent_projection,GWO,3,1,Avg. Area House Age,Z2,-0.3707814810557199
+latent_projection,GWO,3,1,Avg. Area House Age,Z3,1.4863281986003243
+latent_projection,GWO,3,1,Avg. Area Number of Rooms,Z1,-0.6522727156375365
+latent_projection,GWO,3,1,Avg. Area Number of Rooms,Z2,0.2947401203285788
+latent_projection,GWO,3,1,Avg. Area Number of Rooms,Z3,0.9943067759689653
+latent_projection,GWO,3,1,Avg. Area Number of Bedrooms,Z1,-0.01113679687455936
+latent_projection,GWO,3,1,Avg. Area Number of Bedrooms,Z2,-0.17060971587488286
+latent_projection,GWO,3,1,Avg. Area Number of Bedrooms,Z3,-0.0704363755565302
+latent_projection,GWO,3,1,Area Population,Z1,-0.12967537080701122
+latent_projection,GWO,3,1,Area Population,Z2,0.14387678452630914
+latent_projection,GWO,3,1,Area Population,Z3,1.4148772610294469
+latent_projection,GWO,3,2,Avg. Area Income,Z1,-1.094130330818107
+latent_projection,GWO,3,2,Avg. Area Income,Z2,-1.388116288942612
+latent_projection,GWO,3,2,Avg. Area Income,Z3,1.8294563140937583
+latent_projection,GWO,3,2,Avg. Area House Age,Z1,-1.7221917688563229
+latent_projection,GWO,3,2,Avg. Area House Age,Z2,0.00029184065385737257
+latent_projection,GWO,3,2,Avg. Area House Age,Z3,0.005971165212234203
+latent_projection,GWO,3,2,Avg. Area Number of Rooms,Z1,-1.7692366444642567
+latent_projection,GWO,3,2,Avg. Area Number of Rooms,Z2,0.20901016100105274
+latent_projection,GWO,3,2,Avg. Area Number of Rooms,Z3,-0.2928478313692178
+latent_projection,GWO,3,2,Avg. Area Number of Bedrooms,Z1,0.8954846070265455
+latent_projection,GWO,3,2,Avg. Area Number of Bedrooms,Z2,1.6282999121061
+latent_projection,GWO,3,2,Avg. Area Number of Bedrooms,Z3,1.3203236107370637
+latent_projection,GWO,3,2,Area Population,Z1,-0.22215152729606533
+latent_projection,GWO,3,2,Area Population,Z2,-0.11299630876197662
+latent_projection,GWO,3,2,Area Population,Z3,1.694152290836777
+latent_projection,GWO,5,0,Avg. Area Income,Z1,0.4724427064365165
+latent_projection,GWO,5,0,Avg. Area Income,Z2,-1.8560679407900702
+latent_projection,GWO,5,0,Avg. Area Income,Z3,2.0
+latent_projection,GWO,5,0,Avg. Area House Age,Z1,-0.22314169222080113
+latent_projection,GWO,5,0,Avg. Area House Age,Z2,-1.5604513593593896
+latent_projection,GWO,5,0,Avg. Area House Age,Z3,0.7950376576900556
+latent_projection,GWO,5,0,Avg. Area Number of Rooms,Z1,-0.7786469855020579
+latent_projection,GWO,5,0,Avg. Area Number of Rooms,Z2,0.48968927620777974
+latent_projection,GWO,5,0,Avg. Area Number of Rooms,Z3,1.9354704423775466
+latent_projection,GWO,5,0,Avg. Area Number of Bedrooms,Z1,-1.4147647472342453
+latent_projection,GWO,5,0,Avg. Area Number of Bedrooms,Z2,-0.19640534183537925
+latent_projection,GWO,5,0,Avg. Area Number of Bedrooms,Z3,-1.0266777999990808
+latent_projection,GWO,5,0,Area Population,Z1,-1.554574607852248
+latent_projection,GWO,5,0,Area Population,Z2,-0.9993670143666836
+latent_projection,GWO,5,0,Area Population,Z3,0.39477685350266295
+latent_projection,GWO,5,1,Avg. Area Income,Z1,0.24246478345078729
+latent_projection,GWO,5,1,Avg. Area Income,Z2,-1.5602817263785775
+latent_projection,GWO,5,1,Avg. Area Income,Z3,2.0
+latent_projection,GWO,5,1,Avg. Area House Age,Z1,-0.19847151508895375
+latent_projection,GWO,5,1,Avg. Area House Age,Z2,-1.5726411366335438
+latent_projection,GWO,5,1,Avg. Area House Age,Z3,1.485410964156051
+latent_projection,GWO,5,1,Avg. Area Number of Rooms,Z1,-0.4282653644161008
+latent_projection,GWO,5,1,Avg. Area Number of Rooms,Z2,0.15706054056064436
+latent_projection,GWO,5,1,Avg. Area Number of Rooms,Z3,1.1441709837295388
+latent_projection,GWO,5,1,Avg. Area Number of Bedrooms,Z1,-0.14176367040055535
+latent_projection,GWO,5,1,Avg. Area Number of Bedrooms,Z2,-0.01414106363973239
+latent_projection,GWO,5,1,Avg. Area Number of Bedrooms,Z3,0.03847712048956913
+latent_projection,GWO,5,1,Area Population,Z1,-0.628496993996669
+latent_projection,GWO,5,1,Area Population,Z2,-0.607180009140334
+latent_projection,GWO,5,1,Area Population,Z3,1.4650997414694553
+latent_projection,GWO,5,2,Avg. Area Income,Z1,-1.4053196273366206
+latent_projection,GWO,5,2,Avg. Area Income,Z2,-0.005645939195268644
+latent_projection,GWO,5,2,Avg. Area Income,Z3,1.9517085887827479
+latent_projection,GWO,5,2,Avg. Area House Age,Z1,-1.999627936608528
+latent_projection,GWO,5,2,Avg. Area House Age,Z2,-0.14770372919457564
+latent_projection,GWO,5,2,Avg. Area House Age,Z3,0.25094138517502435
+latent_projection,GWO,5,2,Avg. Area Number of Rooms,Z1,-1.6913725651911349
+latent_projection,GWO,5,2,Avg. Area Number of Rooms,Z2,0.7354836402047388
+latent_projection,GWO,5,2,Avg. Area Number of Rooms,Z3,-0.050655658496470475
+latent_projection,GWO,5,2,Avg. Area Number of Bedrooms,Z1,0.20484492143885139
+latent_projection,GWO,5,2,Avg. Area Number of Bedrooms,Z2,1.2133050333541082
+latent_projection,GWO,5,2,Avg. Area Number of Bedrooms,Z3,-0.12191972860645943
+latent_projection,GWO,5,2,Area Population,Z1,-0.36846083599568935
+latent_projection,GWO,5,2,Area Population,Z2,0.9791478731651662
+latent_projection,GWO,5,2,Area Population,Z3,1.4685086032483465
+latent_projection,GWO,7,0,Avg. Area Income,Z1,-1.8497222947881526
+latent_projection,GWO,7,0,Avg. Area Income,Z2,-1.5432684400014125
+latent_projection,GWO,7,0,Avg. Area Income,Z3,0.8651041581869817
+latent_projection,GWO,7,0,Avg. Area House Age,Z1,-1.6875538779882142
+latent_projection,GWO,7,0,Avg. Area House Age,Z2,-0.37874471681802313
+latent_projection,GWO,7,0,Avg. Area House Age,Z3,0.4474850480502734
+latent_projection,GWO,7,0,Avg. Area Number of Rooms,Z1,-1.8251289351331588
+latent_projection,GWO,7,0,Avg. Area Number of Rooms,Z2,0.3215816652481202
+latent_projection,GWO,7,0,Avg. Area Number of Rooms,Z3,-0.5437907350383508
+latent_projection,GWO,7,0,Avg. Area Number of Bedrooms,Z1,0.5808829614639993
+latent_projection,GWO,7,0,Avg. Area Number of Bedrooms,Z2,0.7998605915419604
+latent_projection,GWO,7,0,Avg. Area Number of Bedrooms,Z3,1.4278663585155391
+latent_projection,GWO,7,0,Area Population,Z1,-1.4529182286493452
+latent_projection,GWO,7,0,Area Population,Z2,0.5706972717641042
+latent_projection,GWO,7,0,Area Population,Z3,0.7459684873499955
+latent_projection,GWO,7,1,Avg. Area Income,Z1,0.22059080336022663
+latent_projection,GWO,7,1,Avg. Area Income,Z2,-1.831408821444601
+latent_projection,GWO,7,1,Avg. Area Income,Z3,2.0
+latent_projection,GWO,7,1,Avg. Area House Age,Z1,0.20333110976116486
+latent_projection,GWO,7,1,Avg. Area House Age,Z2,-0.798071026220314
+latent_projection,GWO,7,1,Avg. Area House Age,Z3,1.7491055766934798
+latent_projection,GWO,7,1,Avg. Area Number of Rooms,Z1,-0.4893375760357121
+latent_projection,GWO,7,1,Avg. Area Number of Rooms,Z2,0.5316876943465808
+latent_projection,GWO,7,1,Avg. Area Number of Rooms,Z3,1.8367575777319345
+latent_projection,GWO,7,1,Avg. Area Number of Bedrooms,Z1,-0.3849890258795226
+latent_projection,GWO,7,1,Avg. Area Number of Bedrooms,Z2,-0.8365965634056952
+latent_projection,GWO,7,1,Avg. Area Number of Bedrooms,Z3,-0.48908955907588597
+latent_projection,GWO,7,1,Area Population,Z1,-0.7557851694263121
+latent_projection,GWO,7,1,Area Population,Z2,-0.0553316652850351
+latent_projection,GWO,7,1,Area Population,Z3,1.8951017976017785
+latent_projection,GWO,7,2,Avg. Area Income,Z1,-0.7573093387687245
+latent_projection,GWO,7,2,Avg. Area Income,Z2,0.7681112232336208
+latent_projection,GWO,7,2,Avg. Area Income,Z3,1.6021713320124595
+latent_projection,GWO,7,2,Avg. Area House Age,Z1,-1.6373922110481776
+latent_projection,GWO,7,2,Avg. Area House Age,Z2,0.24444455209711166
+latent_projection,GWO,7,2,Avg. Area House Age,Z3,0.21888771269301785
+latent_projection,GWO,7,2,Avg. Area Number of Rooms,Z1,-1.9548945686513093
+latent_projection,GWO,7,2,Avg. Area Number of Rooms,Z2,-0.22197211047022736
+latent_projection,GWO,7,2,Avg. Area Number of Rooms,Z3,-0.18081638099233363
+latent_projection,GWO,7,2,Avg. Area Number of Bedrooms,Z1,0.8690033165792873
+latent_projection,GWO,7,2,Avg. Area Number of Bedrooms,Z2,0.6048662313940878
+latent_projection,GWO,7,2,Avg. Area Number of Bedrooms,Z3,0.2559788047550606
+latent_projection,GWO,7,2,Area Population,Z1,-1.9842876336149986
+latent_projection,GWO,7,2,Area Population,Z2,-0.2228170610132961
+latent_projection,GWO,7,2,Area Population,Z3,0.2109244061860743
+latent_projection,GWO,9,0,Avg. Area Income,Z1,-1.9794857503432108
+latent_projection,GWO,9,0,Avg. Area Income,Z2,-1.862903066998764
+latent_projection,GWO,9,0,Avg. Area Income,Z3,0.5439619520287403
+latent_projection,GWO,9,0,Avg. Area House Age,Z1,-0.4367092499384176
+latent_projection,GWO,9,0,Avg. Area House Age,Z2,-2.0
+latent_projection,GWO,9,0,Avg. Area House Age,Z3,0.06539062246825957
+latent_projection,GWO,9,0,Avg. Area Number of Rooms,Z1,-1.8457464244485144
+latent_projection,GWO,9,0,Avg. Area Number of Rooms,Z2,-0.19042658393783263
+latent_projection,GWO,9,0,Avg. Area Number of Rooms,Z3,-0.8736030966205982
+latent_projection,GWO,9,0,Avg. Area Number of Bedrooms,Z1,0.20191965541147117
+latent_projection,GWO,9,0,Avg. Area Number of Bedrooms,Z2,-0.26450371400512457
+latent_projection,GWO,9,0,Avg. Area Number of Bedrooms,Z3,0.0026776209368518425
+latent_projection,GWO,9,0,Area Population,Z1,-0.2884463869742426
+latent_projection,GWO,9,0,Area Population,Z2,-1.9747855416154838
+latent_projection,GWO,9,0,Area Population,Z3,0.22561443925371702
+latent_projection,GWO,9,1,Avg. Area Income,Z1,0.5632442701456082
+latent_projection,GWO,9,1,Avg. Area Income,Z2,0.7959109311135788
+latent_projection,GWO,9,1,Avg. Area Income,Z3,1.9952908776010974
+latent_projection,GWO,9,1,Avg. Area House Age,Z1,0.2635967472950605
+latent_projection,GWO,9,1,Avg. Area House Age,Z2,0.38968568693532385
+latent_projection,GWO,9,1,Avg. Area House Age,Z3,1.4787390910634388
+latent_projection,GWO,9,1,Avg. Area Number of Rooms,Z1,0.6169473068986461
+latent_projection,GWO,9,1,Avg. Area Number of Rooms,Z2,1.0678673938765024
+latent_projection,GWO,9,1,Avg. Area Number of Rooms,Z3,0.3898298107658107
+latent_projection,GWO,9,1,Avg. Area Number of Bedrooms,Z1,-1.2834543168081034
+latent_projection,GWO,9,1,Avg. Area Number of Bedrooms,Z2,-0.07410792014042106
+latent_projection,GWO,9,1,Avg. Area Number of Bedrooms,Z3,0.18183538234190466
+latent_projection,GWO,9,1,Area Population,Z1,-1.182149865431465
+latent_projection,GWO,9,1,Area Population,Z2,0.8433988772406046
+latent_projection,GWO,9,1,Area Population,Z3,1.1365300457507725
+latent_projection,GWO,9,2,Avg. Area Income,Z1,-2.0
+latent_projection,GWO,9,2,Avg. Area Income,Z2,-1.8924408714516543
+latent_projection,GWO,9,2,Avg. Area Income,Z3,-0.10650726526324855
+latent_projection,GWO,9,2,Avg. Area House Age,Z1,-1.9707599240934188
+latent_projection,GWO,9,2,Avg. Area House Age,Z2,-0.47180999243754745
+latent_projection,GWO,9,2,Avg. Area House Age,Z3,0.10773411119170878
+latent_projection,GWO,9,2,Avg. Area Number of Rooms,Z1,-0.7822361607937006
+latent_projection,GWO,9,2,Avg. Area Number of Rooms,Z2,-1.401851401627648
+latent_projection,GWO,9,2,Avg. Area Number of Rooms,Z3,-0.17576098315394714
+latent_projection,GWO,9,2,Avg. Area Number of Bedrooms,Z1,0.7764640887235276
+latent_projection,GWO,9,2,Avg. Area Number of Bedrooms,Z2,-1.1776666582058548
+latent_projection,GWO,9,2,Avg. Area Number of Bedrooms,Z3,0.7943761056670238
+latent_projection,GWO,9,2,Area Population,Z1,-0.6439926242410724
+latent_projection,GWO,9,2,Area Population,Z2,-1.9354942289074988
+latent_projection,GWO,9,2,Area Population,Z3,0.3474625831302108
+latent_projection,GWO,11,0,Avg. Area Income,Z1,-1.5129512225447048
+latent_projection,GWO,11,0,Avg. Area Income,Z2,-1.9904104911592195
+latent_projection,GWO,11,0,Avg. Area Income,Z3,-0.36045738977200337
+latent_projection,GWO,11,0,Avg. Area House Age,Z1,-1.017771667834264
+latent_projection,GWO,11,0,Avg. Area House Age,Z2,-1.6641044875205389
+latent_projection,GWO,11,0,Avg. Area House Age,Z3,0.2494385490909392
+latent_projection,GWO,11,0,Avg. Area Number of Rooms,Z1,-1.1008805989923935
+latent_projection,GWO,11,0,Avg. Area Number of Rooms,Z2,-0.4575408456302699
+latent_projection,GWO,11,0,Avg. Area Number of Rooms,Z3,-1.2950525542020526
+latent_projection,GWO,11,0,Avg. Area Number of Bedrooms,Z1,-0.060989235694203336
+latent_projection,GWO,11,0,Avg. Area Number of Bedrooms,Z2,-0.20778940796465836
+latent_projection,GWO,11,0,Avg. Area Number of Bedrooms,Z3,0.7616288748014735
+latent_projection,GWO,11,0,Area Population,Z1,-0.3773325202911728
+latent_projection,GWO,11,0,Area Population,Z2,-1.9798181325729243
+latent_projection,GWO,11,0,Area Population,Z3,0.25394452615235935
+latent_projection,GWO,11,1,Avg. Area Income,Z1,0.4164764274483903
+latent_projection,GWO,11,1,Avg. Area Income,Z2,0.8186302703811433
+latent_projection,GWO,11,1,Avg. Area Income,Z3,1.9939273152648138
+latent_projection,GWO,11,1,Avg. Area House Age,Z1,0.9238818116530473
+latent_projection,GWO,11,1,Avg. Area House Age,Z2,0.2792274348121095
+latent_projection,GWO,11,1,Avg. Area House Age,Z3,1.5658296080799954
+latent_projection,GWO,11,1,Avg. Area Number of Rooms,Z1,0.5545658599818807
+latent_projection,GWO,11,1,Avg. Area Number of Rooms,Z2,0.7084044385156988
+latent_projection,GWO,11,1,Avg. Area Number of Rooms,Z3,0.8276215347009214
+latent_projection,GWO,11,1,Avg. Area Number of Bedrooms,Z1,-1.2410537051131765
+latent_projection,GWO,11,1,Avg. Area Number of Bedrooms,Z2,0.19846196653500248
+latent_projection,GWO,11,1,Avg. Area Number of Bedrooms,Z3,0.12381867669339126
+latent_projection,GWO,11,1,Area Population,Z1,-0.9737006137148597
+latent_projection,GWO,11,1,Area Population,Z2,1.2715048590496514
+latent_projection,GWO,11,1,Area Population,Z3,1.0259657705804268
+latent_projection,GWO,11,2,Avg. Area Income,Z1,-2.0
+latent_projection,GWO,11,2,Avg. Area Income,Z2,-1.656848176688077
+latent_projection,GWO,11,2,Avg. Area Income,Z3,-0.8166758316564721
+latent_projection,GWO,11,2,Avg. Area House Age,Z1,-2.0
+latent_projection,GWO,11,2,Avg. Area House Age,Z2,-0.05214994090264822
+latent_projection,GWO,11,2,Avg. Area House Age,Z3,0.08710116069795393
+latent_projection,GWO,11,2,Avg. Area Number of Rooms,Z1,-1.7710711592407644
+latent_projection,GWO,11,2,Avg. Area Number of Rooms,Z2,0.43239127940702965
+latent_projection,GWO,11,2,Avg. Area Number of Rooms,Z3,-0.2856365764129681
+latent_projection,GWO,11,2,Avg. Area Number of Bedrooms,Z1,0.5078857349760442
+latent_projection,GWO,11,2,Avg. Area Number of Bedrooms,Z2,-1.0121769778226628
+latent_projection,GWO,11,2,Avg. Area Number of Bedrooms,Z3,0.09169851376796262
+latent_projection,GWO,11,2,Area Population,Z1,-1.1490160018858016
+latent_projection,GWO,11,2,Area Population,Z2,-1.420960505812699
+latent_projection,GWO,11,2,Area Population,Z3,0.12792668018439587
+latent_projection,GWO,13,0,Avg. Area Income,Z1,-1.9436108363501734
+latent_projection,GWO,13,0,Avg. Area Income,Z2,-1.3577034994856885
+latent_projection,GWO,13,0,Avg. Area Income,Z3,-0.04479043564165628
+latent_projection,GWO,13,0,Avg. Area House Age,Z1,-1.3068080611887352
+latent_projection,GWO,13,0,Avg. Area House Age,Z2,-1.3165542816563176
+latent_projection,GWO,13,0,Avg. Area House Age,Z3,0.018465255300714245
+latent_projection,GWO,13,0,Avg. Area Number of Rooms,Z1,-1.5348363214198244
+latent_projection,GWO,13,0,Avg. Area Number of Rooms,Z2,1.492980505134198
+latent_projection,GWO,13,0,Avg. Area Number of Rooms,Z3,-0.1899146613469029
+latent_projection,GWO,13,0,Avg. Area Number of Bedrooms,Z1,0.12054821714276633
+latent_projection,GWO,13,0,Avg. Area Number of Bedrooms,Z2,-0.6865516356349327
+latent_projection,GWO,13,0,Avg. Area Number of Bedrooms,Z3,0.354989059212234
+latent_projection,GWO,13,0,Area Population,Z1,-1.3415403042938596
+latent_projection,GWO,13,0,Area Population,Z2,-0.7931681327567531
+latent_projection,GWO,13,0,Area Population,Z3,0.011964053882993417
+latent_projection,GWO,13,1,Avg. Area Income,Z1,-1.9363211387488126
+latent_projection,GWO,13,1,Avg. Area Income,Z2,-0.42984460811816877
+latent_projection,GWO,13,1,Avg. Area Income,Z3,1.0104065672373599
+latent_projection,GWO,13,1,Avg. Area House Age,Z1,-1.4445167482329022
+latent_projection,GWO,13,1,Avg. Area House Age,Z2,-0.22803538926829958
+latent_projection,GWO,13,1,Avg. Area House Age,Z3,0.0967900939541615
+latent_projection,GWO,13,1,Avg. Area Number of Rooms,Z1,-1.099428766657259
+latent_projection,GWO,13,1,Avg. Area Number of Rooms,Z2,1.638017536930003
+latent_projection,GWO,13,1,Avg. Area Number of Rooms,Z3,-1.0269003164265016
+latent_projection,GWO,13,1,Avg. Area Number of Bedrooms,Z1,0.0328834073074912
+latent_projection,GWO,13,1,Avg. Area Number of Bedrooms,Z2,-1.4069289635098112
+latent_projection,GWO,13,1,Avg. Area Number of Bedrooms,Z3,1.3606929787054292
+latent_projection,GWO,13,1,Area Population,Z1,-1.2918708824069405
+latent_projection,GWO,13,1,Area Population,Z2,-0.4760416638319842
+latent_projection,GWO,13,1,Area Population,Z3,0.06105818807600014
+latent_projection,GWO,13,2,Avg. Area Income,Z1,-1.963391279597441
+latent_projection,GWO,13,2,Avg. Area Income,Z2,-0.012022887877447425
+latent_projection,GWO,13,2,Avg. Area Income,Z3,-0.3267467933196907
+latent_projection,GWO,13,2,Avg. Area House Age,Z1,-1.538831799404897
+latent_projection,GWO,13,2,Avg. Area House Age,Z2,0.6320193203011294
+latent_projection,GWO,13,2,Avg. Area House Age,Z3,-0.10812392300065814
+latent_projection,GWO,13,2,Avg. Area Number of Rooms,Z1,-0.9815706136743074
+latent_projection,GWO,13,2,Avg. Area Number of Rooms,Z2,0.3923407407596569
+latent_projection,GWO,13,2,Avg. Area Number of Rooms,Z3,-0.40817669275109103
+latent_projection,GWO,13,2,Avg. Area Number of Bedrooms,Z1,-0.14128466564046016
+latent_projection,GWO,13,2,Avg. Area Number of Bedrooms,Z2,0.25441539401115704
+latent_projection,GWO,13,2,Avg. Area Number of Bedrooms,Z3,0.3995266481707089
+latent_projection,GWO,13,2,Area Population,Z1,-1.186306633981457
+latent_projection,GWO,13,2,Area Population,Z2,-0.8096780310451912
+latent_projection,GWO,13,2,Area Population,Z3,-0.07914743937659367
+latent_projection,GWO,15,0,Avg. Area Income,Z1,-2.0
+latent_projection,GWO,15,0,Avg. Area Income,Z2,-0.3097077682784178
+latent_projection,GWO,15,0,Avg. Area Income,Z3,-0.3273221707993265
+latent_projection,GWO,15,0,Avg. Area House Age,Z1,-1.2328508431885918
+latent_projection,GWO,15,0,Avg. Area House Age,Z2,-0.7154382368673268
+latent_projection,GWO,15,0,Avg. Area House Age,Z3,0.2847752572067032
+latent_projection,GWO,15,0,Avg. Area Number of Rooms,Z1,-1.247039497953462
+latent_projection,GWO,15,0,Avg. Area Number of Rooms,Z2,0.6825778218530858
+latent_projection,GWO,15,0,Avg. Area Number of Rooms,Z3,-1.496235463283113
+latent_projection,GWO,15,0,Avg. Area Number of Bedrooms,Z1,0.12125247895352757
+latent_projection,GWO,15,0,Avg. Area Number of Bedrooms,Z2,-0.8362567251502989
+latent_projection,GWO,15,0,Avg. Area Number of Bedrooms,Z3,1.3040824578456072
+latent_projection,GWO,15,0,Area Population,Z1,-0.827288080403524
+latent_projection,GWO,15,0,Area Population,Z2,-1.7062588281763766
+latent_projection,GWO,15,0,Area Population,Z3,0.4057150662204702
+latent_projection,GWO,15,1,Avg. Area Income,Z1,-1.8816676823956098
+latent_projection,GWO,15,1,Avg. Area Income,Z2,-0.35339943038217964
+latent_projection,GWO,15,1,Avg. Area Income,Z3,-0.33296208596055055
+latent_projection,GWO,15,1,Avg. Area House Age,Z1,-0.9411250081554705
+latent_projection,GWO,15,1,Avg. Area House Age,Z2,-0.2322937152324622
+latent_projection,GWO,15,1,Avg. Area House Age,Z3,0.36565836228527226
+latent_projection,GWO,15,1,Avg. Area Number of Rooms,Z1,-0.9573082632188373
+latent_projection,GWO,15,1,Avg. Area Number of Rooms,Z2,-0.22296263828624982
+latent_projection,GWO,15,1,Avg. Area Number of Rooms,Z3,-0.19909828166153187
+latent_projection,GWO,15,1,Avg. Area Number of Bedrooms,Z1,0.35796801238984566
+latent_projection,GWO,15,1,Avg. Area Number of Bedrooms,Z2,-0.15490634476688261
+latent_projection,GWO,15,1,Avg. Area Number of Bedrooms,Z3,0.4768371344683642
+latent_projection,GWO,15,1,Area Population,Z1,-0.7493651545575547
+latent_projection,GWO,15,1,Area Population,Z2,-0.7278824846656592
+latent_projection,GWO,15,1,Area Population,Z3,0.2279597422910581
+latent_projection,GWO,15,2,Avg. Area Income,Z1,-1.3182430342254803
+latent_projection,GWO,15,2,Avg. Area Income,Z2,-0.7929525544019347
+latent_projection,GWO,15,2,Avg. Area Income,Z3,1.155906270848203
+latent_projection,GWO,15,2,Avg. Area House Age,Z1,-0.8360681766954451
+latent_projection,GWO,15,2,Avg. Area House Age,Z2,-0.5412867258715653
+latent_projection,GWO,15,2,Avg. Area House Age,Z3,0.9303263011517444
+latent_projection,GWO,15,2,Avg. Area Number of Rooms,Z1,-1.1103602590422834
+latent_projection,GWO,15,2,Avg. Area Number of Rooms,Z2,0.2270468901923501
+latent_projection,GWO,15,2,Avg. Area Number of Rooms,Z3,0.27051409725292963
+latent_projection,GWO,15,2,Avg. Area Number of Bedrooms,Z1,0.24233062259965255
+latent_projection,GWO,15,2,Avg. Area Number of Bedrooms,Z2,-0.9872563536496838
+latent_projection,GWO,15,2,Avg. Area Number of Bedrooms,Z3,-0.12169829722172053
+latent_projection,GWO,15,2,Area Population,Z1,-1.4842886044254862
+latent_projection,GWO,15,2,Area Population,Z2,-0.2252964244491649
+latent_projection,GWO,15,2,Area Population,Z3,-0.03054575587994431
+latent_projection,GWO,17,0,Avg. Area Income,Z1,-1.9769280357999923
+latent_projection,GWO,17,0,Avg. Area Income,Z2,-0.7004288413615286
+latent_projection,GWO,17,0,Avg. Area Income,Z3,-0.35421659307592807
+latent_projection,GWO,17,0,Avg. Area House Age,Z1,-1.2774196736075234
+latent_projection,GWO,17,0,Avg. Area House Age,Z2,-0.9240031190358268
+latent_projection,GWO,17,0,Avg. Area House Age,Z3,0.37277220481699014
+latent_projection,GWO,17,0,Avg. Area Number of Rooms,Z1,-1.2280495127360394
+latent_projection,GWO,17,0,Avg. Area Number of Rooms,Z2,0.7190619785388409
+latent_projection,GWO,17,0,Avg. Area Number of Rooms,Z3,-0.6506134880303114
+latent_projection,GWO,17,0,Avg. Area Number of Bedrooms,Z1,0.15327885896917845
+latent_projection,GWO,17,0,Avg. Area Number of Bedrooms,Z2,-0.9646340112326056
+latent_projection,GWO,17,0,Avg. Area Number of Bedrooms,Z3,0.4795590735070856
+latent_projection,GWO,17,0,Area Population,Z1,-1.1221431816097176
+latent_projection,GWO,17,0,Area Population,Z2,-1.46148939612893
+latent_projection,GWO,17,0,Area Population,Z3,0.12331498896618016
+latent_projection,GWO,17,1,Avg. Area Income,Z1,-1.9287706670676255
+latent_projection,GWO,17,1,Avg. Area Income,Z2,-0.3312196271342293
+latent_projection,GWO,17,1,Avg. Area Income,Z3,-0.6125908747150169
+latent_projection,GWO,17,1,Avg. Area House Age,Z1,-1.394470839537724
+latent_projection,GWO,17,1,Avg. Area House Age,Z2,-0.2433739809601303
+latent_projection,GWO,17,1,Avg. Area House Age,Z3,0.24611166684440336
+latent_projection,GWO,17,1,Avg. Area Number of Rooms,Z1,-0.9096351602589245
+latent_projection,GWO,17,1,Avg. Area Number of Rooms,Z2,0.48313415498822193
+latent_projection,GWO,17,1,Avg. Area Number of Rooms,Z3,-0.5199074999445189
+latent_projection,GWO,17,1,Avg. Area Number of Bedrooms,Z1,0.015692120685513792
+latent_projection,GWO,17,1,Avg. Area Number of Bedrooms,Z2,-0.15484433690254598
+latent_projection,GWO,17,1,Avg. Area Number of Bedrooms,Z3,0.6227317001032914
+latent_projection,GWO,17,1,Area Population,Z1,-1.2483413483596772
+latent_projection,GWO,17,1,Area Population,Z2,-0.5173083161243879
+latent_projection,GWO,17,1,Area Population,Z3,0.1999437092162486
+latent_projection,GWO,17,2,Avg. Area Income,Z1,-1.927982784728105
+latent_projection,GWO,17,2,Avg. Area Income,Z2,0.4548078962568538
+latent_projection,GWO,17,2,Avg. Area Income,Z3,1.613853542700933
+latent_projection,GWO,17,2,Avg. Area House Age,Z1,-1.7864955845226707
+latent_projection,GWO,17,2,Avg. Area House Age,Z2,-0.14765294866666703
+latent_projection,GWO,17,2,Avg. Area House Age,Z3,0.4463353816969892
+latent_projection,GWO,17,2,Avg. Area Number of Rooms,Z1,-1.4281182242973172
+latent_projection,GWO,17,2,Avg. Area Number of Rooms,Z2,0.5880081523287651
+latent_projection,GWO,17,2,Avg. Area Number of Rooms,Z3,0.42287418477355926
+latent_projection,GWO,17,2,Avg. Area Number of Bedrooms,Z1,0.5835212631825494
+latent_projection,GWO,17,2,Avg. Area Number of Bedrooms,Z2,-0.8203495303512739
+latent_projection,GWO,17,2,Avg. Area Number of Bedrooms,Z3,0.5006678474542611
+latent_projection,GWO,17,2,Area Population,Z1,-1.8830821282257872
+latent_projection,GWO,17,2,Area Population,Z2,-0.37056895613531576
+latent_projection,GWO,17,2,Area Population,Z3,0.1900439252628926
+latent_projection,GWO,19,0,Avg. Area Income,Z1,-1.9939663472834355
+latent_projection,GWO,19,0,Avg. Area Income,Z2,-0.9212715877230974
+latent_projection,GWO,19,0,Avg. Area Income,Z3,-0.31151527393351336
+latent_projection,GWO,19,0,Avg. Area House Age,Z1,-1.3061926550651868
+latent_projection,GWO,19,0,Avg. Area House Age,Z2,-0.8619671955404554
+latent_projection,GWO,19,0,Avg. Area House Age,Z3,0.45448375095406196
+latent_projection,GWO,19,0,Avg. Area Number of Rooms,Z1,-1.2209439739826593
+latent_projection,GWO,19,0,Avg. Area Number of Rooms,Z2,0.4450453730338236
+latent_projection,GWO,19,0,Avg. Area Number of Rooms,Z3,-0.7142466171047782
+latent_projection,GWO,19,0,Avg. Area Number of Bedrooms,Z1,0.11407371773669926
+latent_projection,GWO,19,0,Avg. Area Number of Bedrooms,Z2,-0.7730924627788519
+latent_projection,GWO,19,0,Avg. Area Number of Bedrooms,Z3,0.6411833379968613
+latent_projection,GWO,19,0,Area Population,Z1,-1.0929848112452063
+latent_projection,GWO,19,0,Area Population,Z2,-1.5099279874376954
+latent_projection,GWO,19,0,Area Population,Z3,0.15024367181514806
+latent_projection,GWO,19,1,Avg. Area Income,Z1,-1.7112444593571008
+latent_projection,GWO,19,1,Avg. Area Income,Z2,-0.761505218132371
+latent_projection,GWO,19,1,Avg. Area Income,Z3,-0.15848846228849647
+latent_projection,GWO,19,1,Avg. Area House Age,Z1,-1.1563022285154938
+latent_projection,GWO,19,1,Avg. Area House Age,Z2,-0.6370270051269564
+latent_projection,GWO,19,1,Avg. Area House Age,Z3,0.18134930759573267
+latent_projection,GWO,19,1,Avg. Area Number of Rooms,Z1,-1.094362483050221
+latent_projection,GWO,19,1,Avg. Area Number of Rooms,Z2,0.3754360531177911
+latent_projection,GWO,19,1,Avg. Area Number of Rooms,Z3,-0.7942480945349457
+latent_projection,GWO,19,1,Avg. Area Number of Bedrooms,Z1,0.179395024191679
+latent_projection,GWO,19,1,Avg. Area Number of Bedrooms,Z2,-0.7321688173504524
+latent_projection,GWO,19,1,Avg. Area Number of Bedrooms,Z3,0.5348799701417247
+latent_projection,GWO,19,1,Area Population,Z1,-0.9086815455542517
+latent_projection,GWO,19,1,Area Population,Z2,-1.1970264989978834
+latent_projection,GWO,19,1,Area Population,Z3,0.01956026430544978
+latent_projection,GWO,19,2,Avg. Area Income,Z1,-1.998671691319099
+latent_projection,GWO,19,2,Avg. Area Income,Z2,-0.7798427191619018
+latent_projection,GWO,19,2,Avg. Area Income,Z3,-1.0972285081824131
+latent_projection,GWO,19,2,Avg. Area House Age,Z1,-1.4829874781648977
+latent_projection,GWO,19,2,Avg. Area House Age,Z2,-0.6554400954955437
+latent_projection,GWO,19,2,Avg. Area House Age,Z3,0.13825852562173815
+latent_projection,GWO,19,2,Avg. Area Number of Rooms,Z1,-1.3162395901085502
+latent_projection,GWO,19,2,Avg. Area Number of Rooms,Z2,0.1783765995989921
+latent_projection,GWO,19,2,Avg. Area Number of Rooms,Z3,-0.3420731503715035
+latent_projection,GWO,19,2,Avg. Area Number of Bedrooms,Z1,0.05467001041880162
+latent_projection,GWO,19,2,Avg. Area Number of Bedrooms,Z2,-0.36442393188333416
+latent_projection,GWO,19,2,Avg. Area Number of Bedrooms,Z3,0.9697296450402497
+latent_projection,GWO,19,2,Area Population,Z1,-0.9015469988532349
+latent_projection,GWO,19,2,Area Population,Z2,-1.723186270151093
+latent_projection,GWO,19,2,Area Population,Z3,0.5873508478195549
+latent_projection,GWO,21,0,Avg. Area Income,Z1,-1.997542425528084
+latent_projection,GWO,21,0,Avg. Area Income,Z2,-2.0
+latent_projection,GWO,21,0,Avg. Area Income,Z3,-1.4235055434187973
+latent_projection,GWO,21,0,Avg. Area House Age,Z1,-1.8671293187167406
+latent_projection,GWO,21,0,Avg. Area House Age,Z2,-1.6393467633189756
+latent_projection,GWO,21,0,Avg. Area House Age,Z3,0.2905109117265409
+latent_projection,GWO,21,0,Avg. Area Number of Rooms,Z1,-1.2688481455820664
+latent_projection,GWO,21,0,Avg. Area Number of Rooms,Z2,0.2486899022701844
+latent_projection,GWO,21,0,Avg. Area Number of Rooms,Z3,-1.7452082159281186
+latent_projection,GWO,21,0,Avg. Area Number of Bedrooms,Z1,0.01031032854655508
+latent_projection,GWO,21,0,Avg. Area Number of Bedrooms,Z2,-1.0728704593426688
+latent_projection,GWO,21,0,Avg. Area Number of Bedrooms,Z3,1.034333897520637
+latent_projection,GWO,21,0,Area Population,Z1,-1.5653434086070603
+latent_projection,GWO,21,0,Area Population,Z2,-1.7838459036220071
+latent_projection,GWO,21,0,Area Population,Z3,0.09869070682158104
+latent_projection,GWO,21,1,Avg. Area Income,Z1,-1.9921539311718188
+latent_projection,GWO,21,1,Avg. Area Income,Z2,-1.941815018842996
+latent_projection,GWO,21,1,Avg. Area Income,Z3,0.45259661623275643
+latent_projection,GWO,21,1,Avg. Area House Age,Z1,-0.9041730832755057
+latent_projection,GWO,21,1,Avg. Area House Age,Z2,-1.8837538347055045
+latent_projection,GWO,21,1,Avg. Area House Age,Z3,0.5844171369691541
+latent_projection,GWO,21,1,Avg. Area Number of Rooms,Z1,-1.9947697521195178
+latent_projection,GWO,21,1,Avg. Area Number of Rooms,Z2,0.2184800553274279
+latent_projection,GWO,21,1,Avg. Area Number of Rooms,Z3,-0.7512653972392935
+latent_projection,GWO,21,1,Avg. Area Number of Bedrooms,Z1,0.16080608110446656
+latent_projection,GWO,21,1,Avg. Area Number of Bedrooms,Z2,-0.27002918115171215
+latent_projection,GWO,21,1,Avg. Area Number of Bedrooms,Z3,0.45007251652247443
+latent_projection,GWO,21,1,Area Population,Z1,-0.6488662083032618
+latent_projection,GWO,21,1,Area Population,Z2,-1.9457733408417417
+latent_projection,GWO,21,1,Area Population,Z3,0.006413448608802829
+latent_projection,GWO,21,2,Avg. Area Income,Z1,-1.8412213224333993
+latent_projection,GWO,21,2,Avg. Area Income,Z2,-1.9831330412267476
+latent_projection,GWO,21,2,Avg. Area Income,Z3,-0.19203066608297356
+latent_projection,GWO,21,2,Avg. Area House Age,Z1,-1.841213098699548
+latent_projection,GWO,21,2,Avg. Area House Age,Z2,-0.6786888415068454
+latent_projection,GWO,21,2,Avg. Area House Age,Z3,0.03601687374358233
+latent_projection,GWO,21,2,Avg. Area Number of Rooms,Z1,-1.6922738428150925
+latent_projection,GWO,21,2,Avg. Area Number of Rooms,Z2,-0.3191501522405445
+latent_projection,GWO,21,2,Avg. Area Number of Rooms,Z3,-0.23231388724952318
+latent_projection,GWO,21,2,Avg. Area Number of Bedrooms,Z1,0.31215312646398496
+latent_projection,GWO,21,2,Avg. Area Number of Bedrooms,Z2,-0.35549015794865396
+latent_projection,GWO,21,2,Avg. Area Number of Bedrooms,Z3,0.10962572712916063
+latent_projection,GWO,21,2,Area Population,Z1,-1.0702413417208525
+latent_projection,GWO,21,2,Area Population,Z2,-1.427301651467409
+latent_projection,GWO,21,2,Area Population,Z3,-0.23069092618521436
+latent_projection,WOA,3,0,Avg. Area Income,Z1,-0.5562804603359601
+latent_projection,WOA,3,0,Avg. Area Income,Z2,0.14422013788208768
+latent_projection,WOA,3,0,Avg. Area Income,Z3,1.9143154507503675
+latent_projection,WOA,3,0,Avg. Area House Age,Z1,-0.10677892233858222
+latent_projection,WOA,3,0,Avg. Area House Age,Z2,0.048881621871992735
+latent_projection,WOA,3,0,Avg. Area House Age,Z3,1.379668214596299
+latent_projection,WOA,3,0,Avg. Area Number of Rooms,Z1,0.04670208464254811
+latent_projection,WOA,3,0,Avg. Area Number of Rooms,Z2,-0.4875413985244984
+latent_projection,WOA,3,0,Avg. Area Number of Rooms,Z3,1.277182968150865
+latent_projection,WOA,3,0,Avg. Area Number of Bedrooms,Z1,-0.8703539966587227
+latent_projection,WOA,3,0,Avg. Area Number of Bedrooms,Z2,-0.45548812473760364
+latent_projection,WOA,3,0,Avg. Area Number of Bedrooms,Z3,0.3375145549298607
+latent_projection,WOA,3,0,Area Population,Z1,0.5558390976638473
+latent_projection,WOA,3,0,Area Population,Z2,1.1178085010619707
+latent_projection,WOA,3,0,Area Population,Z3,0.7075424633903789
+latent_projection,WOA,3,1,Avg. Area Income,Z1,-0.4701848233591705
+latent_projection,WOA,3,1,Avg. Area Income,Z2,0.16842564041279606
+latent_projection,WOA,3,1,Avg. Area Income,Z3,1.9989888543645493
+latent_projection,WOA,3,1,Avg. Area House Age,Z1,-0.20125566685739973
+latent_projection,WOA,3,1,Avg. Area House Age,Z2,0.1560033347332381
+latent_projection,WOA,3,1,Avg. Area House Age,Z3,1.4401916230836962
+latent_projection,WOA,3,1,Avg. Area Number of Rooms,Z1,0.0068171295971824015
+latent_projection,WOA,3,1,Avg. Area Number of Rooms,Z2,-0.466267940670389
+latent_projection,WOA,3,1,Avg. Area Number of Rooms,Z3,1.335714133229089
+latent_projection,WOA,3,1,Avg. Area Number of Bedrooms,Z1,-0.8259078588266949
+latent_projection,WOA,3,1,Avg. Area Number of Bedrooms,Z2,-0.5543685114048534
+latent_projection,WOA,3,1,Avg. Area Number of Bedrooms,Z3,0.32943757257988054
+latent_projection,WOA,3,1,Area Population,Z1,0.6220281064193127
+latent_projection,WOA,3,1,Area Population,Z2,1.203863351511961
+latent_projection,WOA,3,1,Area Population,Z3,0.8082587708559803
+latent_projection,WOA,3,2,Avg. Area Income,Z1,0.5453850577951486
+latent_projection,WOA,3,2,Avg. Area Income,Z2,1.3656787859164636
+latent_projection,WOA,3,2,Avg. Area Income,Z3,0.5603744059716017
+latent_projection,WOA,3,2,Avg. Area House Age,Z1,1.1417109401469374
+latent_projection,WOA,3,2,Avg. Area House Age,Z2,0.36913754957235284
+latent_projection,WOA,3,2,Avg. Area House Age,Z3,0.6072078183155971
+latent_projection,WOA,3,2,Avg. Area Number of Rooms,Z1,1.4222542344840063
+latent_projection,WOA,3,2,Avg. Area Number of Rooms,Z2,-0.37448678558944687
+latent_projection,WOA,3,2,Avg. Area Number of Rooms,Z3,1.1951529029595738
+latent_projection,WOA,3,2,Avg. Area Number of Bedrooms,Z1,-0.9003633162425454
+latent_projection,WOA,3,2,Avg. Area Number of Bedrooms,Z2,0.4230594367020517
+latent_projection,WOA,3,2,Avg. Area Number of Bedrooms,Z3,1.3580093942853095
+latent_projection,WOA,3,2,Area Population,Z1,0.848037138530326
+latent_projection,WOA,3,2,Area Population,Z2,0.40628881577437126
+latent_projection,WOA,3,2,Area Population,Z3,1.1114940342683814
+latent_projection,WOA,5,0,Avg. Area Income,Z1,-0.29765610234362294
+latent_projection,WOA,5,0,Avg. Area Income,Z2,0.21416560209532853
+latent_projection,WOA,5,0,Avg. Area Income,Z3,1.9978659228156868
+latent_projection,WOA,5,0,Avg. Area House Age,Z1,0.04234266023448492
+latent_projection,WOA,5,0,Avg. Area House Age,Z2,0.15665716797765747
+latent_projection,WOA,5,0,Avg. Area House Age,Z3,1.32097424568854
+latent_projection,WOA,5,0,Avg. Area Number of Rooms,Z1,0.14731136501219144
+latent_projection,WOA,5,0,Avg. Area Number of Rooms,Z2,-0.2476231588110753
+latent_projection,WOA,5,0,Avg. Area Number of Rooms,Z3,1.1504881238684563
+latent_projection,WOA,5,0,Avg. Area Number of Bedrooms,Z1,-0.4803502067061827
+latent_projection,WOA,5,0,Avg. Area Number of Bedrooms,Z2,-0.22999997896976346
+latent_projection,WOA,5,0,Avg. Area Number of Bedrooms,Z3,0.3292811724016984
+latent_projection,WOA,5,0,Area Population,Z1,0.4881387419023027
+latent_projection,WOA,5,0,Area Population,Z2,0.9292280346257057
+latent_projection,WOA,5,0,Area Population,Z3,0.5957296011202039
+latent_projection,WOA,5,1,Avg. Area Income,Z1,-0.42129649734177654
+latent_projection,WOA,5,1,Avg. Area Income,Z2,0.1719993654475825
+latent_projection,WOA,5,1,Avg. Area Income,Z3,1.7879907665665742
+latent_projection,WOA,5,1,Avg. Area House Age,Z1,-0.12039559642668782
+latent_projection,WOA,5,1,Avg. Area House Age,Z2,0.15861666631013227
+latent_projection,WOA,5,1,Avg. Area House Age,Z3,1.1851910391990779
+latent_projection,WOA,5,1,Avg. Area Number of Rooms,Z1,0.037341035829020514
+latent_projection,WOA,5,1,Avg. Area Number of Rooms,Z2,-0.5520351306318733
+latent_projection,WOA,5,1,Avg. Area Number of Rooms,Z3,1.0966346223113614
+latent_projection,WOA,5,1,Avg. Area Number of Bedrooms,Z1,-0.8015501450464971
+latent_projection,WOA,5,1,Avg. Area Number of Bedrooms,Z2,-0.5027102443897087
+latent_projection,WOA,5,1,Avg. Area Number of Bedrooms,Z3,0.3072770008028945
+latent_projection,WOA,5,1,Area Population,Z1,0.5010314898418691
+latent_projection,WOA,5,1,Area Population,Z2,0.969859895582979
+latent_projection,WOA,5,1,Area Population,Z3,0.6313550729969885
+latent_projection,WOA,5,2,Avg. Area Income,Z1,-0.4937935925569408
+latent_projection,WOA,5,2,Avg. Area Income,Z2,0.10509457649196909
+latent_projection,WOA,5,2,Avg. Area Income,Z3,1.973472929898829
+latent_projection,WOA,5,2,Avg. Area House Age,Z1,-0.1017374989304316
+latent_projection,WOA,5,2,Avg. Area House Age,Z2,0.04133152621972249
+latent_projection,WOA,5,2,Avg. Area House Age,Z3,1.3386756714283847
+latent_projection,WOA,5,2,Avg. Area Number of Rooms,Z1,0.017801831130470173
+latent_projection,WOA,5,2,Avg. Area Number of Rooms,Z2,-0.437568072344801
+latent_projection,WOA,5,2,Avg. Area Number of Rooms,Z3,1.2320224582032209
+latent_projection,WOA,5,2,Avg. Area Number of Bedrooms,Z1,-0.7201840868415468
+latent_projection,WOA,5,2,Avg. Area Number of Bedrooms,Z2,-0.396387015695422
+latent_projection,WOA,5,2,Avg. Area Number of Bedrooms,Z3,0.2949539267192674
+latent_projection,WOA,5,2,Area Population,Z1,0.5266545212760612
+latent_projection,WOA,5,2,Area Population,Z2,1.1141710439845203
+latent_projection,WOA,5,2,Area Population,Z3,0.7128673070213888
+latent_projection,WOA,7,0,Avg. Area Income,Z1,-0.16393248516234654
+latent_projection,WOA,7,0,Avg. Area Income,Z2,0.12051494883296059
+latent_projection,WOA,7,0,Avg. Area Income,Z3,1.7283966640296722
+latent_projection,WOA,7,0,Avg. Area House Age,Z1,0.4299048509960501
+latent_projection,WOA,7,0,Avg. Area House Age,Z2,0.15754087584919763
+latent_projection,WOA,7,0,Avg. Area House Age,Z3,1.301671620815647
+latent_projection,WOA,7,0,Avg. Area Number of Rooms,Z1,-0.052430033830794344
+latent_projection,WOA,7,0,Avg. Area Number of Rooms,Z2,-0.6121220826775268
+latent_projection,WOA,7,0,Avg. Area Number of Rooms,Z3,1.4270910804891501
+latent_projection,WOA,7,0,Avg. Area Number of Bedrooms,Z1,0.06749701589413908
+latent_projection,WOA,7,0,Avg. Area Number of Bedrooms,Z2,-0.4309553003374988
+latent_projection,WOA,7,0,Avg. Area Number of Bedrooms,Z3,0.4242573509629465
+latent_projection,WOA,7,0,Area Population,Z1,0.643001113998654
+latent_projection,WOA,7,0,Area Population,Z2,0.9967252175662631
+latent_projection,WOA,7,0,Area Population,Z3,0.555573367135066
+latent_projection,WOA,7,1,Avg. Area Income,Z1,-0.732446370772582
+latent_projection,WOA,7,1,Avg. Area Income,Z2,-0.06755549999832261
+latent_projection,WOA,7,1,Avg. Area Income,Z3,1.9882053058093774
+latent_projection,WOA,7,1,Avg. Area House Age,Z1,-0.2673696392118767
+latent_projection,WOA,7,1,Avg. Area House Age,Z2,0.015547167671449497
+latent_projection,WOA,7,1,Avg. Area House Age,Z3,1.3226417695910726
+latent_projection,WOA,7,1,Avg. Area Number of Rooms,Z1,-0.17532134021280518
+latent_projection,WOA,7,1,Avg. Area Number of Rooms,Z2,-0.6558853005784074
+latent_projection,WOA,7,1,Avg. Area Number of Rooms,Z3,1.2244008123821974
+latent_projection,WOA,7,1,Avg. Area Number of Bedrooms,Z1,-0.9420780759519974
+latent_projection,WOA,7,1,Avg. Area Number of Bedrooms,Z2,-0.5721584263499095
+latent_projection,WOA,7,1,Avg. Area Number of Bedrooms,Z3,0.29900089847000916
+latent_projection,WOA,7,1,Area Population,Z1,0.4063762966495788
+latent_projection,WOA,7,1,Area Population,Z2,1.0515491008230327
+latent_projection,WOA,7,1,Area Population,Z3,0.6491197874091412
+latent_projection,WOA,7,2,Avg. Area Income,Z1,-0.5409566665206412
+latent_projection,WOA,7,2,Avg. Area Income,Z2,0.14344547148634745
+latent_projection,WOA,7,2,Avg. Area Income,Z3,1.999472442547268
+latent_projection,WOA,7,2,Avg. Area House Age,Z1,-0.14813062789770615
+latent_projection,WOA,7,2,Avg. Area House Age,Z2,0.07198760001054177
+latent_projection,WOA,7,2,Avg. Area House Age,Z3,1.3733250828444896
+latent_projection,WOA,7,2,Avg. Area Number of Rooms,Z1,0.023081964682217463
+latent_projection,WOA,7,2,Avg. Area Number of Rooms,Z2,-0.4970306176227996
+latent_projection,WOA,7,2,Avg. Area Number of Rooms,Z3,1.2686804338696624
+latent_projection,WOA,7,2,Avg. Area Number of Bedrooms,Z1,-0.858925064016446
+latent_projection,WOA,7,2,Avg. Area Number of Bedrooms,Z2,-0.5028563126699059
+latent_projection,WOA,7,2,Avg. Area Number of Bedrooms,Z3,0.3295602293506381
+latent_projection,WOA,7,2,Area Population,Z1,0.5660625992926228
+latent_projection,WOA,7,2,Area Population,Z2,1.1187864002340446
+latent_projection,WOA,7,2,Area Population,Z3,0.7197698322512683
+latent_projection,WOA,9,0,Avg. Area Income,Z1,-0.30041289816659195
+latent_projection,WOA,9,0,Avg. Area Income,Z2,-0.09257526180735778
+latent_projection,WOA,9,0,Avg. Area Income,Z3,1.8637090519496442
+latent_projection,WOA,9,0,Avg. Area House Age,Z1,0.23746364230759842
+latent_projection,WOA,9,0,Avg. Area House Age,Z2,0.08319015638633541
+latent_projection,WOA,9,0,Avg. Area House Age,Z3,1.0730387097038776
+latent_projection,WOA,9,0,Avg. Area Number of Rooms,Z1,-0.1742120841709754
+latent_projection,WOA,9,0,Avg. Area Number of Rooms,Z2,-0.3614116817681607
+latent_projection,WOA,9,0,Avg. Area Number of Rooms,Z3,1.2394561469531247
+latent_projection,WOA,9,0,Avg. Area Number of Bedrooms,Z1,-0.23389410273198588
+latent_projection,WOA,9,0,Avg. Area Number of Bedrooms,Z2,-0.3351445622147654
+latent_projection,WOA,9,0,Avg. Area Number of Bedrooms,Z3,0.29934565817799885
+latent_projection,WOA,9,0,Area Population,Z1,0.5804006951749419
+latent_projection,WOA,9,0,Area Population,Z2,0.9156008718343281
+latent_projection,WOA,9,0,Area Population,Z3,0.4452458249133444
+latent_projection,WOA,9,1,Avg. Area Income,Z1,-0.6114699832611953
+latent_projection,WOA,9,1,Avg. Area Income,Z2,0.03762215121221899
+latent_projection,WOA,9,1,Avg. Area Income,Z3,1.9996844368554045
+latent_projection,WOA,9,1,Avg. Area House Age,Z1,-0.2628169782668822
+latent_projection,WOA,9,1,Avg. Area House Age,Z2,0.04369695824896809
+latent_projection,WOA,9,1,Avg. Area House Age,Z3,1.3415144008231632
+latent_projection,WOA,9,1,Avg. Area Number of Rooms,Z1,-0.07674870570286385
+latent_projection,WOA,9,1,Avg. Area Number of Rooms,Z2,-0.5535417406203882
+latent_projection,WOA,9,1,Avg. Area Number of Rooms,Z3,1.2321824293410897
+latent_projection,WOA,9,1,Avg. Area Number of Bedrooms,Z1,-0.8511152824938374
+latent_projection,WOA,9,1,Avg. Area Number of Bedrooms,Z2,-0.542388731322263
+latent_projection,WOA,9,1,Avg. Area Number of Bedrooms,Z3,0.2977387201837475
+latent_projection,WOA,9,1,Area Population,Z1,0.45435068714035204
+latent_projection,WOA,9,1,Area Population,Z2,1.097974950100785
+latent_projection,WOA,9,1,Area Population,Z3,0.6738326344763423
+latent_projection,WOA,9,2,Avg. Area Income,Z1,-0.45277813465421696
+latent_projection,WOA,9,2,Avg. Area Income,Z2,0.09980401130801071
+latent_projection,WOA,9,2,Avg. Area Income,Z3,1.9988735219588905
+latent_projection,WOA,9,2,Avg. Area House Age,Z1,-0.13695358631947724
+latent_projection,WOA,9,2,Avg. Area House Age,Z2,0.08730645739448308
+latent_projection,WOA,9,2,Avg. Area House Age,Z3,1.3654453441071324
+latent_projection,WOA,9,2,Avg. Area Number of Rooms,Z1,-0.013887354671632662
+latent_projection,WOA,9,2,Avg. Area Number of Rooms,Z2,-0.4089428785778923
+latent_projection,WOA,9,2,Avg. Area Number of Rooms,Z3,1.2593889067965998
+latent_projection,WOA,9,2,Avg. Area Number of Bedrooms,Z1,-0.7585191057714858
+latent_projection,WOA,9,2,Avg. Area Number of Bedrooms,Z2,-0.3872455611585008
+latent_projection,WOA,9,2,Avg. Area Number of Bedrooms,Z3,0.3552160692159715
+latent_projection,WOA,9,2,Area Population,Z1,0.5172958260695294
+latent_projection,WOA,9,2,Area Population,Z2,1.1150350530742887
+latent_projection,WOA,9,2,Area Population,Z3,0.7223135260733081
+latent_projection,WOA,11,0,Avg. Area Income,Z1,1.419586312717201
+latent_projection,WOA,11,0,Avg. Area Income,Z2,1.6106818269700605
+latent_projection,WOA,11,0,Avg. Area Income,Z3,1.9366923619823821
+latent_projection,WOA,11,0,Avg. Area House Age,Z1,0.7548061340288362
+latent_projection,WOA,11,0,Avg. Area House Age,Z2,1.1685721328672682
+latent_projection,WOA,11,0,Avg. Area House Age,Z3,1.9314369820225232
+latent_projection,WOA,11,0,Avg. Area Number of Rooms,Z1,1.9991195640219979
+latent_projection,WOA,11,0,Avg. Area Number of Rooms,Z2,-1.0560141224081065
+latent_projection,WOA,11,0,Avg. Area Number of Rooms,Z3,1.9991195640219979
+latent_projection,WOA,11,0,Avg. Area Number of Bedrooms,Z1,-0.9197585073571971
+latent_projection,WOA,11,0,Avg. Area Number of Bedrooms,Z2,0.6461758413650206
+latent_projection,WOA,11,0,Avg. Area Number of Bedrooms,Z3,1.9285235367280427
+latent_projection,WOA,11,0,Area Population,Z1,1.43388641987777
+latent_projection,WOA,11,0,Area Population,Z2,0.3241716658792303
+latent_projection,WOA,11,0,Area Population,Z3,1.9991195640219979
+latent_projection,WOA,11,1,Avg. Area Income,Z1,-0.6825227131347511
+latent_projection,WOA,11,1,Avg. Area Income,Z2,-0.024593780912462667
+latent_projection,WOA,11,1,Avg. Area Income,Z3,1.9755201933871536
+latent_projection,WOA,11,1,Avg. Area House Age,Z1,-0.23710855046789553
+latent_projection,WOA,11,1,Avg. Area House Age,Z2,0.048834523633752486
+latent_projection,WOA,11,1,Avg. Area House Age,Z3,1.3800545928631929
+latent_projection,WOA,11,1,Avg. Area Number of Rooms,Z1,-0.13181783268978806
+latent_projection,WOA,11,1,Avg. Area Number of Rooms,Z2,-0.6091903282870038
+latent_projection,WOA,11,1,Avg. Area Number of Rooms,Z3,1.2832570727341537
+latent_projection,WOA,11,1,Avg. Area Number of Bedrooms,Z1,-0.8802912498032439
+latent_projection,WOA,11,1,Avg. Area Number of Bedrooms,Z2,-0.5223382893878336
+latent_projection,WOA,11,1,Avg. Area Number of Bedrooms,Z3,0.31661025019967215
+latent_projection,WOA,11,1,Area Population,Z1,0.43308227813842226
+latent_projection,WOA,11,1,Area Population,Z2,1.0971123565810865
+latent_projection,WOA,11,1,Area Population,Z3,0.6755547093865311
+latent_projection,WOA,11,2,Avg. Area Income,Z1,-0.31224833342964026
+latent_projection,WOA,11,2,Avg. Area Income,Z2,0.15663488064814912
+latent_projection,WOA,11,2,Avg. Area Income,Z3,1.9605088487114783
+latent_projection,WOA,11,2,Avg. Area House Age,Z1,-0.044767120976851336
+latent_projection,WOA,11,2,Avg. Area House Age,Z2,0.09355590999088596
+latent_projection,WOA,11,2,Avg. Area House Age,Z3,1.3612429865780986
+latent_projection,WOA,11,2,Avg. Area Number of Rooms,Z1,0.07288593790608423
+latent_projection,WOA,11,2,Avg. Area Number of Rooms,Z2,-0.2849721127910236
+latent_projection,WOA,11,2,Avg. Area Number of Rooms,Z3,1.2255316725000667
+latent_projection,WOA,11,2,Avg. Area Number of Bedrooms,Z1,-0.4835915014672963
+latent_projection,WOA,11,2,Avg. Area Number of Bedrooms,Z2,-0.29902107515657117
+latent_projection,WOA,11,2,Avg. Area Number of Bedrooms,Z3,0.2888130537607411
+latent_projection,WOA,11,2,Area Population,Z1,0.4853402009513355
+latent_projection,WOA,11,2,Area Population,Z2,1.0650725703176895
+latent_projection,WOA,11,2,Area Population,Z3,0.5833550095591019
+latent_projection,WOA,13,0,Avg. Area Income,Z1,1.679867017983852
+latent_projection,WOA,13,0,Avg. Area Income,Z2,1.8879822799530024
+latent_projection,WOA,13,0,Avg. Area Income,Z3,1.9793554831646445
+latent_projection,WOA,13,0,Avg. Area House Age,Z1,0.821197251064936
+latent_projection,WOA,13,0,Avg. Area House Age,Z2,1.4020031768441397
+latent_projection,WOA,13,0,Avg. Area House Age,Z3,1.9793554831646445
+latent_projection,WOA,13,0,Avg. Area Number of Rooms,Z1,1.9793554831646445
+latent_projection,WOA,13,0,Avg. Area Number of Rooms,Z2,-1.3859831245989467
+latent_projection,WOA,13,0,Avg. Area Number of Rooms,Z3,1.9793554831646445
+latent_projection,WOA,13,0,Avg. Area Number of Bedrooms,Z1,-1.0164394827802976
+latent_projection,WOA,13,0,Avg. Area Number of Bedrooms,Z2,0.7789256849736963
+latent_projection,WOA,13,0,Avg. Area Number of Bedrooms,Z3,1.9793554831646445
+latent_projection,WOA,13,0,Area Population,Z1,1.6930594280177407
+latent_projection,WOA,13,0,Area Population,Z2,0.12964932284992156
+latent_projection,WOA,13,0,Area Population,Z3,1.9793554831646445
+latent_projection,WOA,13,1,Avg. Area Income,Z1,1.195721630989839
+latent_projection,WOA,13,1,Avg. Area Income,Z2,0.7575006590979654
+latent_projection,WOA,13,1,Avg. Area Income,Z3,1.1287745949075223
+latent_projection,WOA,13,1,Avg. Area House Age,Z1,0.595680902825929
+latent_projection,WOA,13,1,Avg. Area House Age,Z2,1.3036183554482232
+latent_projection,WOA,13,1,Avg. Area House Age,Z3,0.8728924382251393
+latent_projection,WOA,13,1,Avg. Area Number of Rooms,Z1,0.6384428284693369
+latent_projection,WOA,13,1,Avg. Area Number of Rooms,Z2,-1.0223883683007624
+latent_projection,WOA,13,1,Avg. Area Number of Rooms,Z3,0.8154937142778805
+latent_projection,WOA,13,1,Avg. Area Number of Bedrooms,Z1,-1.1937810192309333
+latent_projection,WOA,13,1,Avg. Area Number of Bedrooms,Z2,1.3389169929375708
+latent_projection,WOA,13,1,Avg. Area Number of Bedrooms,Z3,0.713260730342758
+latent_projection,WOA,13,1,Area Population,Z1,1.0971819375324134
+latent_projection,WOA,13,1,Area Population,Z2,0.3510842131517284
+latent_projection,WOA,13,1,Area Population,Z3,0.6172896561046478
+latent_projection,WOA,13,2,Avg. Area Income,Z1,-0.5230175222848876
+latent_projection,WOA,13,2,Avg. Area Income,Z2,0.150118330403225
+latent_projection,WOA,13,2,Avg. Area Income,Z3,1.998081605220781
+latent_projection,WOA,13,2,Avg. Area House Age,Z1,-0.12089765956937151
+latent_projection,WOA,13,2,Avg. Area House Age,Z2,0.09226409142956186
+latent_projection,WOA,13,2,Avg. Area House Age,Z3,1.3789738387047352
+latent_projection,WOA,13,2,Avg. Area Number of Rooms,Z1,0.0201228185951957
+latent_projection,WOA,13,2,Avg. Area Number of Rooms,Z2,-0.47737220974455413
+latent_projection,WOA,13,2,Avg. Area Number of Rooms,Z3,1.2780277517138612
+latent_projection,WOA,13,2,Avg. Area Number of Bedrooms,Z1,-0.8425702496873104
+latent_projection,WOA,13,2,Avg. Area Number of Bedrooms,Z2,-0.48632967607576616
+latent_projection,WOA,13,2,Avg. Area Number of Bedrooms,Z3,0.33942276070177524
+latent_projection,WOA,13,2,Area Population,Z1,0.5939944486789858
+latent_projection,WOA,13,2,Area Population,Z2,1.1318679696535168
+latent_projection,WOA,13,2,Area Population,Z3,0.7296619277850385
+latent_projection,WOA,15,0,Avg. Area Income,Z1,1.2889554373288934
+latent_projection,WOA,15,0,Avg. Area Income,Z2,1.2930930868742323
+latent_projection,WOA,15,0,Avg. Area Income,Z3,1.725083464853399
+latent_projection,WOA,15,0,Avg. Area House Age,Z1,0.6373522870166685
+latent_projection,WOA,15,0,Avg. Area House Age,Z2,1.0591163860110941
+latent_projection,WOA,15,0,Avg. Area House Age,Z3,1.725083464853399
+latent_projection,WOA,15,0,Avg. Area Number of Rooms,Z1,1.725083464853399
+latent_projection,WOA,15,0,Avg. Area Number of Rooms,Z2,-1.1910539730356744
+latent_projection,WOA,15,0,Avg. Area Number of Rooms,Z3,1.725083464853399
+latent_projection,WOA,15,0,Avg. Area Number of Bedrooms,Z1,-0.771506483226767
+latent_projection,WOA,15,0,Avg. Area Number of Bedrooms,Z2,0.594232152537372
+latent_projection,WOA,15,0,Avg. Area Number of Bedrooms,Z3,1.5537092417206997
+latent_projection,WOA,15,0,Area Population,Z1,1.2517698826267178
+latent_projection,WOA,15,0,Area Population,Z2,0.15760300800407984
+latent_projection,WOA,15,0,Area Population,Z3,1.725083464853399
+latent_projection,WOA,15,1,Avg. Area Income,Z1,1.0394045743073088
+latent_projection,WOA,15,1,Avg. Area Income,Z2,1.9994891208169139
+latent_projection,WOA,15,1,Avg. Area Income,Z3,1.369325510696172
+latent_projection,WOA,15,1,Avg. Area House Age,Z1,1.4162483314231848
+latent_projection,WOA,15,1,Avg. Area House Age,Z2,0.47928397859412514
+latent_projection,WOA,15,1,Avg. Area House Age,Z3,0.9343735002682644
+latent_projection,WOA,15,1,Avg. Area Number of Rooms,Z1,1.9994891208169139
+latent_projection,WOA,15,1,Avg. Area Number of Rooms,Z2,-0.9568631617296828
+latent_projection,WOA,15,1,Avg. Area Number of Rooms,Z3,1.9994891208169139
+latent_projection,WOA,15,1,Avg. Area Number of Bedrooms,Z1,-0.5683562788757562
+latent_projection,WOA,15,1,Avg. Area Number of Bedrooms,Z2,0.7927161142272091
+latent_projection,WOA,15,1,Avg. Area Number of Bedrooms,Z3,1.9994891208169139
+latent_projection,WOA,15,1,Area Population,Z1,1.3996758635227287
+latent_projection,WOA,15,1,Area Population,Z2,0.5112591338623004
+latent_projection,WOA,15,1,Area Population,Z3,1.9994891208169139
+latent_projection,WOA,15,2,Avg. Area Income,Z1,-0.3522304045487923
+latent_projection,WOA,15,2,Avg. Area Income,Z2,0.12457186334499505
+latent_projection,WOA,15,2,Avg. Area Income,Z3,1.979552109959514
+latent_projection,WOA,15,2,Avg. Area House Age,Z1,-0.09954753189594548
+latent_projection,WOA,15,2,Avg. Area House Age,Z2,0.05886466609084607
+latent_projection,WOA,15,2,Avg. Area House Age,Z3,1.3542484273443782
+latent_projection,WOA,15,2,Avg. Area Number of Rooms,Z1,0.007744858237735813
+latent_projection,WOA,15,2,Avg. Area Number of Rooms,Z2,-0.3244357341359342
+latent_projection,WOA,15,2,Avg. Area Number of Rooms,Z3,1.2236636506966492
+latent_projection,WOA,15,2,Avg. Area Number of Bedrooms,Z1,-0.5543448663915345
+latent_projection,WOA,15,2,Avg. Area Number of Bedrooms,Z2,-0.3297453820456939
+latent_projection,WOA,15,2,Avg. Area Number of Bedrooms,Z3,0.31061477768079765
+latent_projection,WOA,15,2,Area Population,Z1,0.5343812121991803
+latent_projection,WOA,15,2,Area Population,Z2,1.0715881908485207
+latent_projection,WOA,15,2,Area Population,Z3,0.6797634432196631
+latent_projection,WOA,17,0,Avg. Area Income,Z1,-0.2913626975341375
+latent_projection,WOA,17,0,Avg. Area Income,Z2,0.16819823140453521
+latent_projection,WOA,17,0,Avg. Area Income,Z3,1.9639542013152915
+latent_projection,WOA,17,0,Avg. Area House Age,Z1,0.009391026277615335
+latent_projection,WOA,17,0,Avg. Area House Age,Z2,0.12128801927543943
+latent_projection,WOA,17,0,Avg. Area House Age,Z3,1.3780226635987518
+latent_projection,WOA,17,0,Avg. Area Number of Rooms,Z1,0.10396549618135666
+latent_projection,WOA,17,0,Avg. Area Number of Rooms,Z2,-0.24578782454136022
+latent_projection,WOA,17,0,Avg. Area Number of Rooms,Z3,1.2258161159303282
+latent_projection,WOA,17,0,Avg. Area Number of Bedrooms,Z1,-0.3840826240365474
+latent_projection,WOA,17,0,Avg. Area Number of Bedrooms,Z2,-0.218128989920136
+latent_projection,WOA,17,0,Avg. Area Number of Bedrooms,Z3,0.3149518893705376
+latent_projection,WOA,17,0,Area Population,Z1,0.4818507976903069
+latent_projection,WOA,17,0,Area Population,Z2,0.9963226022168068
+latent_projection,WOA,17,0,Area Population,Z3,0.6445009943178764
+latent_projection,WOA,17,1,Avg. Area Income,Z1,-0.3641449047600733
+latent_projection,WOA,17,1,Avg. Area Income,Z2,0.13182615668461917
+latent_projection,WOA,17,1,Avg. Area Income,Z3,1.9999565732106572
+latent_projection,WOA,17,1,Avg. Area House Age,Z1,-0.10058533874127158
+latent_projection,WOA,17,1,Avg. Area House Age,Z2,0.05944828430802374
+latent_projection,WOA,17,1,Avg. Area House Age,Z3,1.3365295433813913
+latent_projection,WOA,17,1,Avg. Area Number of Rooms,Z1,0.017548298509355686
+latent_projection,WOA,17,1,Avg. Area Number of Rooms,Z2,-0.34429482350075835
+latent_projection,WOA,17,1,Avg. Area Number of Rooms,Z3,1.2104869272820649
+latent_projection,WOA,17,1,Avg. Area Number of Bedrooms,Z1,-0.6280692562237146
+latent_projection,WOA,17,1,Avg. Area Number of Bedrooms,Z2,-0.3473408083186591
+latent_projection,WOA,17,1,Avg. Area Number of Bedrooms,Z3,0.29665963642580434
+latent_projection,WOA,17,1,Area Population,Z1,0.514737249414498
+latent_projection,WOA,17,1,Area Population,Z2,1.0228046237412864
+latent_projection,WOA,17,1,Area Population,Z3,0.6419767533462041
+latent_projection,WOA,17,2,Avg. Area Income,Z1,-0.5520277560612274
+latent_projection,WOA,17,2,Avg. Area Income,Z2,0.14255405186354825
+latent_projection,WOA,17,2,Avg. Area Income,Z3,1.964579882943436
+latent_projection,WOA,17,2,Avg. Area House Age,Z1,-0.14196079649926666
+latent_projection,WOA,17,2,Avg. Area House Age,Z2,0.07429371520534674
+latent_projection,WOA,17,2,Avg. Area House Age,Z3,1.3584390398781714
+latent_projection,WOA,17,2,Avg. Area Number of Rooms,Z1,0.02263959915499
+latent_projection,WOA,17,2,Avg. Area Number of Rooms,Z2,-0.5030164709760695
+latent_projection,WOA,17,2,Avg. Area Number of Rooms,Z3,1.254833356169993
+latent_projection,WOA,17,2,Avg. Area Number of Bedrooms,Z1,-0.8694921085166962
+latent_projection,WOA,17,2,Avg. Area Number of Bedrooms,Z2,-0.5128959633638084
+latent_projection,WOA,17,2,Avg. Area Number of Bedrooms,Z3,0.32256729404801493
+latent_projection,WOA,17,2,Area Population,Z1,0.559763184479941
+latent_projection,WOA,17,2,Area Population,Z2,1.1050151918180369
+latent_projection,WOA,17,2,Area Population,Z3,0.70919634752125
+latent_projection,WOA,19,0,Avg. Area Income,Z1,-0.530536419043566
+latent_projection,WOA,19,0,Avg. Area Income,Z2,0.16743560374121955
+latent_projection,WOA,19,0,Avg. Area Income,Z3,1.9631834855477805
+latent_projection,WOA,19,0,Avg. Area House Age,Z1,-0.09108888375535396
+latent_projection,WOA,19,0,Avg. Area House Age,Z2,0.07142438225132264
+latent_projection,WOA,19,0,Avg. Area House Age,Z3,1.3887676685677555
+latent_projection,WOA,19,0,Avg. Area Number of Rooms,Z1,0.06415231732517813
+latent_projection,WOA,19,0,Avg. Area Number of Rooms,Z2,-0.465024166789678
+latent_projection,WOA,19,0,Avg. Area Number of Rooms,Z3,1.288131614403949
+latent_projection,WOA,19,0,Avg. Area Number of Bedrooms,Z1,-0.8249946924823341
+latent_projection,WOA,19,0,Avg. Area Number of Bedrooms,Z2,-0.4337966979594309
+latent_projection,WOA,19,0,Avg. Area Number of Bedrooms,Z3,0.360218263596832
+latent_projection,WOA,19,0,Area Population,Z1,0.5913249450242223
+latent_projection,WOA,19,0,Area Population,Z2,1.1411482620470763
+latent_projection,WOA,19,0,Area Population,Z3,0.7434893214788522
+latent_projection,WOA,19,1,Avg. Area Income,Z1,-0.5400573664744374
+latent_projection,WOA,19,1,Avg. Area Income,Z2,0.13404416974370248
+latent_projection,WOA,19,1,Avg. Area Income,Z3,1.997016089440877
+latent_projection,WOA,19,1,Avg. Area House Age,Z1,-0.1475054375819976
+latent_projection,WOA,19,1,Avg. Area House Age,Z2,0.06551772872744482
+latent_projection,WOA,19,1,Avg. Area House Age,Z3,1.3645127751619057
+latent_projection,WOA,19,1,Avg. Area Number of Rooms,Z1,0.013632989453801597
+latent_projection,WOA,19,1,Avg. Area Number of Rooms,Z2,-0.4966585575533774
+latent_projection,WOA,19,1,Avg. Area Number of Rooms,Z3,1.2586740683660698
+latent_projection,WOA,19,1,Avg. Area Number of Bedrooms,Z1,-0.8524745159518721
+latent_projection,WOA,19,1,Avg. Area Number of Bedrooms,Z2,-0.5062575704755855
+latent_projection,WOA,19,1,Avg. Area Number of Bedrooms,Z3,0.3230892214513936
+latent_projection,WOA,19,1,Area Population,Z1,0.5507732315964005
+latent_projection,WOA,19,1,Area Population,Z2,1.1060432980932104
+latent_projection,WOA,19,1,Area Population,Z3,0.7020245619298281
+latent_projection,WOA,19,2,Avg. Area Income,Z1,-0.5056826300608555
+latent_projection,WOA,19,2,Avg. Area Income,Z2,0.1543375804903027
+latent_projection,WOA,19,2,Avg. Area Income,Z3,1.973885433129055
+latent_projection,WOA,19,2,Avg. Area House Age,Z1,-0.11597656290587789
+latent_projection,WOA,19,2,Avg. Area House Age,Z2,0.08370689085538564
+latent_projection,WOA,19,2,Avg. Area House Age,Z3,1.3567761020187887
+latent_projection,WOA,19,2,Avg. Area Number of Rooms,Z1,0.047926518262507115
+latent_projection,WOA,19,2,Avg. Area Number of Rooms,Z2,-0.46032372157855905
+latent_projection,WOA,19,2,Avg. Area Number of Rooms,Z3,1.241899180827439
+latent_projection,WOA,19,2,Avg. Area Number of Bedrooms,Z1,-0.8009863999744079
+latent_projection,WOA,19,2,Avg. Area Number of Bedrooms,Z2,-0.46248603550001866
+latent_projection,WOA,19,2,Avg. Area Number of Bedrooms,Z3,0.3143229775196379
+latent_projection,WOA,19,2,Area Population,Z1,0.5582647668310486
+latent_projection,WOA,19,2,Area Population,Z2,1.0818986858852555
+latent_projection,WOA,19,2,Area Population,Z3,0.6921241723673129
+latent_projection,WOA,21,0,Avg. Area Income,Z1,1.7985057288757165
+latent_projection,WOA,21,0,Avg. Area Income,Z2,1.9990968129171924
+latent_projection,WOA,21,0,Avg. Area Income,Z3,1.9990968129171924
+latent_projection,WOA,21,0,Avg. Area House Age,Z1,1.0074119838339322
+latent_projection,WOA,21,0,Avg. Area House Age,Z2,1.527452148695094
+latent_projection,WOA,21,0,Avg. Area House Age,Z3,1.9990968129171924
+latent_projection,WOA,21,0,Avg. Area Number of Rooms,Z1,1.9990968129171924
+latent_projection,WOA,21,0,Avg. Area Number of Rooms,Z2,-1.0895235157806415
+latent_projection,WOA,21,0,Avg. Area Number of Rooms,Z3,1.9990968129171924
+latent_projection,WOA,21,0,Avg. Area Number of Bedrooms,Z1,-0.9746143656224118
+latent_projection,WOA,21,0,Avg. Area Number of Bedrooms,Z2,0.6363028878799779
+latent_projection,WOA,21,0,Avg. Area Number of Bedrooms,Z3,1.9990968129171924
+latent_projection,WOA,21,0,Area Population,Z1,1.8028271477426523
+latent_projection,WOA,21,0,Area Population,Z2,0.2021941427229808
+latent_projection,WOA,21,0,Area Population,Z3,1.9990968129171924
+latent_projection,WOA,21,1,Avg. Area Income,Z1,-0.5090399881292411
+latent_projection,WOA,21,1,Avg. Area Income,Z2,0.1460784628407908
+latent_projection,WOA,21,1,Avg. Area Income,Z3,1.9997920966867044
+latent_projection,WOA,21,1,Avg. Area House Age,Z1,-0.13838409070492277
+latent_projection,WOA,21,1,Avg. Area House Age,Z2,0.0699050865000273
+latent_projection,WOA,21,1,Avg. Area House Age,Z3,1.3849487591650576
+latent_projection,WOA,21,1,Avg. Area Number of Rooms,Z1,0.029119000365151748
+latent_projection,WOA,21,1,Avg. Area Number of Rooms,Z2,-0.4754024513541502
+latent_projection,WOA,21,1,Avg. Area Number of Rooms,Z3,1.2740488503193996
+latent_projection,WOA,21,1,Avg. Area Number of Bedrooms,Z1,-0.8138810313794492
+latent_projection,WOA,21,1,Avg. Area Number of Bedrooms,Z2,-0.4770279305050399
+latent_projection,WOA,21,1,Avg. Area Number of Bedrooms,Z3,0.3244423593685154
+latent_projection,WOA,21,1,Area Population,Z1,0.5735154281848719
+latent_projection,WOA,21,1,Area Population,Z2,1.113338378399614
+latent_projection,WOA,21,1,Area Population,Z3,0.7104311482660731
+latent_projection,WOA,21,2,Avg. Area Income,Z1,-0.5088999527289548
+latent_projection,WOA,21,2,Avg. Area Income,Z2,0.15063945499225384
+latent_projection,WOA,21,2,Avg. Area Income,Z3,1.9999875474873106
+latent_projection,WOA,21,2,Avg. Area House Age,Z1,-0.13243665956683448
+latent_projection,WOA,21,2,Avg. Area House Age,Z2,0.07942734195596814
+latent_projection,WOA,21,2,Avg. Area House Age,Z3,1.3859839778816985
+latent_projection,WOA,21,2,Avg. Area Number of Rooms,Z1,0.026840667087857685
+latent_projection,WOA,21,2,Avg. Area Number of Rooms,Z2,-0.4803319544849402
+latent_projection,WOA,21,2,Avg. Area Number of Rooms,Z3,1.278896308404539
+latent_projection,WOA,21,2,Avg. Area Number of Bedrooms,Z1,-0.8203241778859182
+latent_projection,WOA,21,2,Avg. Area Number of Bedrooms,Z2,-0.4847081836671111
+latent_projection,WOA,21,2,Avg. Area Number of Bedrooms,Z3,0.3349804553870739
+latent_projection,WOA,21,2,Area Population,Z1,0.5629711640000225
+latent_projection,WOA,21,2,Area Population,Z2,1.1243423019255567
+latent_projection,WOA,21,2,Area Population,Z3,0.7159528150604237
+latent_projection,TDLAVOA,3,0,Avg. Area Income,Z1,0.9397565896715313
+latent_projection,TDLAVOA,3,0,Avg. Area Income,Z2,-0.5708595407512508
+latent_projection,TDLAVOA,3,0,Avg. Area Income,Z3,-1.1983609618239002
+latent_projection,TDLAVOA,3,0,Avg. Area House Age,Z1,0.7952056595683265
+latent_projection,TDLAVOA,3,0,Avg. Area House Age,Z2,1.157850273677056
+latent_projection,TDLAVOA,3,0,Avg. Area House Age,Z3,1.1516971639444271
+latent_projection,TDLAVOA,3,0,Avg. Area Number of Rooms,Z1,0.4460254724817465
+latent_projection,TDLAVOA,3,0,Avg. Area Number of Rooms,Z2,0.7770714871966865
+latent_projection,TDLAVOA,3,0,Avg. Area Number of Rooms,Z3,0.2942320370660398
+latent_projection,TDLAVOA,3,0,Avg. Area Number of Bedrooms,Z1,-0.12211109940046382
+latent_projection,TDLAVOA,3,0,Avg. Area Number of Bedrooms,Z2,0.5739291684786824
+latent_projection,TDLAVOA,3,0,Avg. Area Number of Bedrooms,Z3,0.013445268327533873
+latent_projection,TDLAVOA,3,0,Area Population,Z1,0.6946431156272294
+latent_projection,TDLAVOA,3,0,Area Population,Z2,-0.7343188262842727
+latent_projection,TDLAVOA,3,0,Area Population,Z3,-0.8074129903017685
+latent_projection,TDLAVOA,3,1,Avg. Area Income,Z1,-0.37926748206779076
+latent_projection,TDLAVOA,3,1,Avg. Area Income,Z2,0.21403458807573428
+latent_projection,TDLAVOA,3,1,Avg. Area Income,Z3,0.40929205389695694
+latent_projection,TDLAVOA,3,1,Avg. Area House Age,Z1,-0.36600174153473924
+latent_projection,TDLAVOA,3,1,Avg. Area House Age,Z2,-0.34137760848076
+latent_projection,TDLAVOA,3,1,Avg. Area House Age,Z3,-0.3032412832764184
+latent_projection,TDLAVOA,3,1,Avg. Area Number of Rooms,Z1,-0.13027434281100095
+latent_projection,TDLAVOA,3,1,Avg. Area Number of Rooms,Z2,-0.3039564805844351
+latent_projection,TDLAVOA,3,1,Avg. Area Number of Rooms,Z3,-0.1298589652085323
+latent_projection,TDLAVOA,3,1,Avg. Area Number of Bedrooms,Z1,0.05885867782007099
+latent_projection,TDLAVOA,3,1,Avg. Area Number of Bedrooms,Z2,-0.12756215897752113
+latent_projection,TDLAVOA,3,1,Avg. Area Number of Bedrooms,Z3,-0.046790924676333195
+latent_projection,TDLAVOA,3,1,Area Population,Z1,-0.3814828553517161
+latent_projection,TDLAVOA,3,1,Area Population,Z2,0.2962451743199855
+latent_projection,TDLAVOA,3,1,Area Population,Z3,0.2793739999970665
+latent_projection,TDLAVOA,3,2,Avg. Area Income,Z1,-1.7671346944108597
+latent_projection,TDLAVOA,3,2,Avg. Area Income,Z2,0.7324503028821566
+latent_projection,TDLAVOA,3,2,Avg. Area Income,Z3,1.6976318687088712
+latent_projection,TDLAVOA,3,2,Avg. Area House Age,Z1,-1.2359444229747023
+latent_projection,TDLAVOA,3,2,Avg. Area House Age,Z2,-1.3431631749583364
+latent_projection,TDLAVOA,3,2,Avg. Area House Age,Z3,-0.9784255743151227
+latent_projection,TDLAVOA,3,2,Avg. Area Number of Rooms,Z1,-0.2650816690880845
+latent_projection,TDLAVOA,3,2,Avg. Area Number of Rooms,Z2,-1.6396928037362446
+latent_projection,TDLAVOA,3,2,Avg. Area Number of Rooms,Z3,-0.4038375060276094
+latent_projection,TDLAVOA,3,2,Avg. Area Number of Bedrooms,Z1,0.18186280445062802
+latent_projection,TDLAVOA,3,2,Avg. Area Number of Bedrooms,Z2,-0.6072488348938655
+latent_projection,TDLAVOA,3,2,Avg. Area Number of Bedrooms,Z3,-0.1542899064008689
+latent_projection,TDLAVOA,3,2,Area Population,Z1,-1.5572262025191141
+latent_projection,TDLAVOA,3,2,Area Population,Z2,1.0528074008259078
+latent_projection,TDLAVOA,3,2,Area Population,Z3,0.9872019600365106
+latent_projection,TDLAVOA,5,0,Avg. Area Income,Z1,-1.628050567600726
+latent_projection,TDLAVOA,5,0,Avg. Area Income,Z2,0.8343054274283215
+latent_projection,TDLAVOA,5,0,Avg. Area Income,Z3,1.8844377738552776
+latent_projection,TDLAVOA,5,0,Avg. Area House Age,Z1,-1.079469215029169
+latent_projection,TDLAVOA,5,0,Avg. Area House Age,Z2,-1.213554504995608
+latent_projection,TDLAVOA,5,0,Avg. Area House Age,Z3,-1.316393592089563
+latent_projection,TDLAVOA,5,0,Avg. Area Number of Rooms,Z1,-0.6969398546446374
+latent_projection,TDLAVOA,5,0,Avg. Area Number of Rooms,Z2,-1.2982245702705164
+latent_projection,TDLAVOA,5,0,Avg. Area Number of Rooms,Z3,-0.44566974350804095
+latent_projection,TDLAVOA,5,0,Avg. Area Number of Bedrooms,Z1,0.06340709547631643
+latent_projection,TDLAVOA,5,0,Avg. Area Number of Bedrooms,Z2,-0.6704754981114546
+latent_projection,TDLAVOA,5,0,Avg. Area Number of Bedrooms,Z3,-0.09758585438428977
+latent_projection,TDLAVOA,5,0,Area Population,Z1,-1.3020165362666807
+latent_projection,TDLAVOA,5,0,Area Population,Z2,1.1734443022731915
+latent_projection,TDLAVOA,5,0,Area Population,Z3,0.9474253514303773
+latent_projection,TDLAVOA,5,1,Avg. Area Income,Z1,-1.6929056987523883
+latent_projection,TDLAVOA,5,1,Avg. Area Income,Z2,-0.0916032815374118
+latent_projection,TDLAVOA,5,1,Avg. Area Income,Z3,1.5625036630976135
+latent_projection,TDLAVOA,5,1,Avg. Area House Age,Z1,-0.8611502045559912
+latent_projection,TDLAVOA,5,1,Avg. Area House Age,Z2,-0.655024788827263
+latent_projection,TDLAVOA,5,1,Avg. Area House Age,Z3,0.15277847754338733
+latent_projection,TDLAVOA,5,1,Avg. Area Number of Rooms,Z1,0.012560780098336465
+latent_projection,TDLAVOA,5,1,Avg. Area Number of Rooms,Z2,-1.473419815870866
+latent_projection,TDLAVOA,5,1,Avg. Area Number of Rooms,Z3,0.139635608122963
+latent_projection,TDLAVOA,5,1,Avg. Area Number of Bedrooms,Z1,-0.16947795134507826
+latent_projection,TDLAVOA,5,1,Avg. Area Number of Bedrooms,Z2,0.16593923379420905
+latent_projection,TDLAVOA,5,1,Avg. Area Number of Bedrooms,Z3,0.16486086424289734
+latent_projection,TDLAVOA,5,1,Area Population,Z1,-1.1882324232442703
+latent_projection,TDLAVOA,5,1,Area Population,Z2,0.18371329705937328
+latent_projection,TDLAVOA,5,1,Area Population,Z3,0.20278157203758276
+latent_projection,TDLAVOA,5,2,Avg. Area Income,Z1,-1.2861110936349953
+latent_projection,TDLAVOA,5,2,Avg. Area Income,Z2,0.6331106946951907
+latent_projection,TDLAVOA,5,2,Avg. Area Income,Z3,1.3649789223110973
+latent_projection,TDLAVOA,5,2,Avg. Area House Age,Z1,-0.9454204745589501
+latent_projection,TDLAVOA,5,2,Avg. Area House Age,Z2,-1.0131524313191433
+latent_projection,TDLAVOA,5,2,Avg. Area House Age,Z3,-0.9064790235009434
+latent_projection,TDLAVOA,5,2,Avg. Area Number of Rooms,Z1,-0.26936411726893633
+latent_projection,TDLAVOA,5,2,Avg. Area Number of Rooms,Z2,-1.2087034296922818
+latent_projection,TDLAVOA,5,2,Avg. Area Number of Rooms,Z3,-0.27825646947570387
+latent_projection,TDLAVOA,5,2,Avg. Area Number of Bedrooms,Z1,0.16440999819953123
+latent_projection,TDLAVOA,5,2,Avg. Area Number of Bedrooms,Z2,-0.49624998206755006
+latent_projection,TDLAVOA,5,2,Avg. Area Number of Bedrooms,Z3,-0.06525065500939638
+latent_projection,TDLAVOA,5,2,Area Population,Z1,-1.1112132286016294
+latent_projection,TDLAVOA,5,2,Area Population,Z2,0.82059518626405
+latent_projection,TDLAVOA,5,2,Area Population,Z3,0.7642465867778667
+latent_projection,TDLAVOA,7,0,Avg. Area Income,Z1,-1.11389431314947
+latent_projection,TDLAVOA,7,0,Avg. Area Income,Z2,0.6769762635086407
+latent_projection,TDLAVOA,7,0,Avg. Area Income,Z3,1.2888252238952829
+latent_projection,TDLAVOA,7,0,Avg. Area House Age,Z1,-0.9479360083337909
+latent_projection,TDLAVOA,7,0,Avg. Area House Age,Z2,-1.219078125852504
+latent_projection,TDLAVOA,7,0,Avg. Area House Age,Z3,-1.0990818250835717
+latent_projection,TDLAVOA,7,0,Avg. Area Number of Rooms,Z1,-0.6183009169807021
+latent_projection,TDLAVOA,7,0,Avg. Area Number of Rooms,Z2,-0.9913317920742101
+latent_projection,TDLAVOA,7,0,Avg. Area Number of Rooms,Z3,-0.32359372405385556
+latent_projection,TDLAVOA,7,0,Avg. Area Number of Bedrooms,Z1,0.2166548749708249
+latent_projection,TDLAVOA,7,0,Avg. Area Number of Bedrooms,Z2,-0.5239468371667949
+latent_projection,TDLAVOA,7,0,Avg. Area Number of Bedrooms,Z3,0.038852681507659685
+latent_projection,TDLAVOA,7,0,Area Population,Z1,-0.9339940802342941
+latent_projection,TDLAVOA,7,0,Area Population,Z2,0.9203288547261116
+latent_projection,TDLAVOA,7,0,Area Population,Z3,0.643647985783194
+latent_projection,TDLAVOA,7,1,Avg. Area Income,Z1,-0.9783142925578799
+latent_projection,TDLAVOA,7,1,Avg. Area Income,Z2,0.24381105271770648
+latent_projection,TDLAVOA,7,1,Avg. Area Income,Z3,0.8958706532515066
+latent_projection,TDLAVOA,7,1,Avg. Area House Age,Z1,-0.5167560687185234
+latent_projection,TDLAVOA,7,1,Avg. Area House Age,Z2,-0.6648352148933325
+latent_projection,TDLAVOA,7,1,Avg. Area House Age,Z3,-0.3812614636892766
+latent_projection,TDLAVOA,7,1,Avg. Area Number of Rooms,Z1,-0.13630294720387184
+latent_projection,TDLAVOA,7,1,Avg. Area Number of Rooms,Z2,-0.7401337471956093
+latent_projection,TDLAVOA,7,1,Avg. Area Number of Rooms,Z3,-0.1965656778646424
+latent_projection,TDLAVOA,7,1,Avg. Area Number of Bedrooms,Z1,0.06095200557357367
+latent_projection,TDLAVOA,7,1,Avg. Area Number of Bedrooms,Z2,-0.15605449790254508
+latent_projection,TDLAVOA,7,1,Avg. Area Number of Bedrooms,Z3,-0.0666725999925688
+latent_projection,TDLAVOA,7,1,Area Population,Z1,-0.8572386711741476
+latent_projection,TDLAVOA,7,1,Area Population,Z2,0.49081894682722954
+latent_projection,TDLAVOA,7,1,Area Population,Z3,0.47959584492847523
+latent_projection,TDLAVOA,7,2,Avg. Area Income,Z1,1.9781776713418842
+latent_projection,TDLAVOA,7,2,Avg. Area Income,Z2,-0.5290646244395032
+latent_projection,TDLAVOA,7,2,Avg. Area Income,Z3,-1.0404793300044113
+latent_projection,TDLAVOA,7,2,Avg. Area House Age,Z1,0.8709630762906333
+latent_projection,TDLAVOA,7,2,Avg. Area House Age,Z2,1.4596997654724129
+latent_projection,TDLAVOA,7,2,Avg. Area House Age,Z3,1.2192909513152699
+latent_projection,TDLAVOA,7,2,Avg. Area Number of Rooms,Z1,0.4978564935336465
+latent_projection,TDLAVOA,7,2,Avg. Area Number of Rooms,Z2,0.9824768185553894
+latent_projection,TDLAVOA,7,2,Avg. Area Number of Rooms,Z3,0.45562595992584193
+latent_projection,TDLAVOA,7,2,Avg. Area Number of Bedrooms,Z1,-0.4333476221937445
+latent_projection,TDLAVOA,7,2,Avg. Area Number of Bedrooms,Z2,0.46904659787007164
+latent_projection,TDLAVOA,7,2,Avg. Area Number of Bedrooms,Z3,0.04393607506290759
+latent_projection,TDLAVOA,7,2,Area Population,Z1,1.7556851501324113
+latent_projection,TDLAVOA,7,2,Area Population,Z2,-1.1465023366546485
+latent_projection,TDLAVOA,7,2,Area Population,Z3,-1.0654519049486768
+latent_projection,TDLAVOA,9,0,Avg. Area Income,Z1,-0.9989111059069905
+latent_projection,TDLAVOA,9,0,Avg. Area Income,Z2,0.5369744926125981
+latent_projection,TDLAVOA,9,0,Avg. Area Income,Z3,1.1409920631891404
+latent_projection,TDLAVOA,9,0,Avg. Area House Age,Z1,-0.7795098489567748
+latent_projection,TDLAVOA,9,0,Avg. Area House Age,Z2,-0.8282320567292849
+latent_projection,TDLAVOA,9,0,Avg. Area House Age,Z3,-0.7982985195371705
+latent_projection,TDLAVOA,9,0,Avg. Area Number of Rooms,Z1,-0.36156650827428327
+latent_projection,TDLAVOA,9,0,Avg. Area Number of Rooms,Z2,-0.9925132052239037
+latent_projection,TDLAVOA,9,0,Avg. Area Number of Rooms,Z3,-0.30354320864968615
+latent_projection,TDLAVOA,9,0,Avg. Area Number of Bedrooms,Z1,0.17160641806612337
+latent_projection,TDLAVOA,9,0,Avg. Area Number of Bedrooms,Z2,-0.5117016617014646
+latent_projection,TDLAVOA,9,0,Avg. Area Number of Bedrooms,Z3,-0.07633451654900682
+latent_projection,TDLAVOA,9,0,Area Population,Z1,-0.8814934673704035
+latent_projection,TDLAVOA,9,0,Area Population,Z2,0.7968387851782774
+latent_projection,TDLAVOA,9,0,Area Population,Z3,0.6792323353131147
+latent_projection,TDLAVOA,9,1,Avg. Area Income,Z1,1.1691376924144041
+latent_projection,TDLAVOA,9,1,Avg. Area Income,Z2,-0.2616092367568248
+latent_projection,TDLAVOA,9,1,Avg. Area Income,Z3,-0.7105013965274226
+latent_projection,TDLAVOA,9,1,Avg. Area House Age,Z1,0.5648752652571187
+latent_projection,TDLAVOA,9,1,Avg. Area House Age,Z2,0.7297240769446638
+latent_projection,TDLAVOA,9,1,Avg. Area House Age,Z3,0.42662616944196563
+latent_projection,TDLAVOA,9,1,Avg. Area Number of Rooms,Z1,0.034278767175853674
+latent_projection,TDLAVOA,9,1,Avg. Area Number of Rooms,Z2,1.077835954508789
+latent_projection,TDLAVOA,9,1,Avg. Area Number of Rooms,Z3,0.11209861527626239
+latent_projection,TDLAVOA,9,1,Avg. Area Number of Bedrooms,Z1,-0.05309916644643482
+latent_projection,TDLAVOA,9,1,Avg. Area Number of Bedrooms,Z2,0.06754584997920504
+latent_projection,TDLAVOA,9,1,Avg. Area Number of Bedrooms,Z3,-0.007125443418458419
+latent_projection,TDLAVOA,9,1,Area Population,Z1,0.9789906130338394
+latent_projection,TDLAVOA,9,1,Area Population,Z2,-0.47758914117275186
+latent_projection,TDLAVOA,9,1,Area Population,Z3,-0.24760595257855045
+latent_projection,TDLAVOA,9,2,Avg. Area Income,Z1,-1.571822948337386
+latent_projection,TDLAVOA,9,2,Avg. Area Income,Z2,0.5248446043985393
+latent_projection,TDLAVOA,9,2,Avg. Area Income,Z3,1.5749069254146246
+latent_projection,TDLAVOA,9,2,Avg. Area House Age,Z1,-1.0116831820511405
+latent_projection,TDLAVOA,9,2,Avg. Area House Age,Z2,-1.0810773676955618
+latent_projection,TDLAVOA,9,2,Avg. Area House Age,Z3,-0.8246192302201276
+latent_projection,TDLAVOA,9,2,Avg. Area Number of Rooms,Z1,-0.48973890818893195
+latent_projection,TDLAVOA,9,2,Avg. Area Number of Rooms,Z2,-1.182333805720105
+latent_projection,TDLAVOA,9,2,Avg. Area Number of Rooms,Z3,-0.3187337334504827
+latent_projection,TDLAVOA,9,2,Avg. Area Number of Bedrooms,Z1,0.08956314501472541
+latent_projection,TDLAVOA,9,2,Avg. Area Number of Bedrooms,Z2,-0.440404232103184
+latent_projection,TDLAVOA,9,2,Avg. Area Number of Bedrooms,Z3,-0.20471556590631804
+latent_projection,TDLAVOA,9,2,Area Population,Z1,-1.2883346307137724
+latent_projection,TDLAVOA,9,2,Area Population,Z2,0.9161700340194233
+latent_projection,TDLAVOA,9,2,Area Population,Z3,0.7529216187672022
+latent_projection,TDLAVOA,11,0,Avg. Area Income,Z1,-1.5667020138375207
+latent_projection,TDLAVOA,11,0,Avg. Area Income,Z2,0.8568018736645309
+latent_projection,TDLAVOA,11,0,Avg. Area Income,Z3,1.7330761393498035
+latent_projection,TDLAVOA,11,0,Avg. Area House Age,Z1,-1.2180890059450793
+latent_projection,TDLAVOA,11,0,Avg. Area House Age,Z2,-1.2136742074970115
+latent_projection,TDLAVOA,11,0,Avg. Area House Age,Z3,-1.2427553762155927
+latent_projection,TDLAVOA,11,0,Avg. Area Number of Rooms,Z1,-0.6756986947963773
+latent_projection,TDLAVOA,11,0,Avg. Area Number of Rooms,Z2,-1.4358596614070154
+latent_projection,TDLAVOA,11,0,Avg. Area Number of Rooms,Z3,-0.46297093028680736
+latent_projection,TDLAVOA,11,0,Avg. Area Number of Bedrooms,Z1,0.1627867213673655
+latent_projection,TDLAVOA,11,0,Avg. Area Number of Bedrooms,Z2,-0.8146721169013366
+latent_projection,TDLAVOA,11,0,Avg. Area Number of Bedrooms,Z3,-0.1770050456583487
+latent_projection,TDLAVOA,11,0,Area Population,Z1,-1.2761601644896043
+latent_projection,TDLAVOA,11,0,Area Population,Z2,1.2111599729549054
+latent_projection,TDLAVOA,11,0,Area Population,Z3,1.0047121063490851
+latent_projection,TDLAVOA,11,1,Avg. Area Income,Z1,-0.9617677689387497
+latent_projection,TDLAVOA,11,1,Avg. Area Income,Z2,0.23074174280326942
+latent_projection,TDLAVOA,11,1,Avg. Area Income,Z3,0.5027966017969853
+latent_projection,TDLAVOA,11,1,Avg. Area House Age,Z1,-0.34210688665259126
+latent_projection,TDLAVOA,11,1,Avg. Area House Age,Z2,-0.594667107846803
+latent_projection,TDLAVOA,11,1,Avg. Area House Age,Z3,-0.41137786421409167
+latent_projection,TDLAVOA,11,1,Avg. Area Number of Rooms,Z1,-0.1360071884658259
+latent_projection,TDLAVOA,11,1,Avg. Area Number of Rooms,Z2,-0.4753717204427022
+latent_projection,TDLAVOA,11,1,Avg. Area Number of Rooms,Z3,-0.18742827436222606
+latent_projection,TDLAVOA,11,1,Avg. Area Number of Bedrooms,Z1,0.11973049541252265
+latent_projection,TDLAVOA,11,1,Avg. Area Number of Bedrooms,Z2,-0.26376639091660486
+latent_projection,TDLAVOA,11,1,Avg. Area Number of Bedrooms,Z3,-0.09351036014621934
+latent_projection,TDLAVOA,11,1,Area Population,Z1,-0.8367304499236665
+latent_projection,TDLAVOA,11,1,Area Population,Z2,0.5309355338711426
+latent_projection,TDLAVOA,11,1,Area Population,Z3,0.5281472096557139
+latent_projection,TDLAVOA,11,2,Avg. Area Income,Z1,-1.523052170920195
+latent_projection,TDLAVOA,11,2,Avg. Area Income,Z2,0.6073038383435274
+latent_projection,TDLAVOA,11,2,Avg. Area Income,Z3,1.4996375046350159
+latent_projection,TDLAVOA,11,2,Avg. Area House Age,Z1,-1.080160066578534
+latent_projection,TDLAVOA,11,2,Avg. Area House Age,Z2,-1.142096992765422
+latent_projection,TDLAVOA,11,2,Avg. Area House Age,Z3,-0.8696453903107583
+latent_projection,TDLAVOA,11,2,Avg. Area Number of Rooms,Z1,-0.31051843549609925
+latent_projection,TDLAVOA,11,2,Avg. Area Number of Rooms,Z2,-1.393491303474148
+latent_projection,TDLAVOA,11,2,Avg. Area Number of Rooms,Z3,-0.4142585062261057
+latent_projection,TDLAVOA,11,2,Avg. Area Number of Bedrooms,Z1,0.19337432669733418
+latent_projection,TDLAVOA,11,2,Avg. Area Number of Bedrooms,Z2,-0.5123567406719457
+latent_projection,TDLAVOA,11,2,Avg. Area Number of Bedrooms,Z3,-0.1515911079076822
+latent_projection,TDLAVOA,11,2,Area Population,Z1,-1.331255388501441
+latent_projection,TDLAVOA,11,2,Area Population,Z2,0.9674509179267707
+latent_projection,TDLAVOA,11,2,Area Population,Z3,0.9032337761374513
+latent_projection,TDLAVOA,13,0,Avg. Area Income,Z1,1.272919274300752
+latent_projection,TDLAVOA,13,0,Avg. Area Income,Z2,-0.6969249013074482
+latent_projection,TDLAVOA,13,0,Avg. Area Income,Z3,-1.5306729499445706
+latent_projection,TDLAVOA,13,0,Avg. Area House Age,Z1,0.9931878272791934
+latent_projection,TDLAVOA,13,0,Avg. Area House Age,Z2,1.0188149471757624
+latent_projection,TDLAVOA,13,0,Avg. Area House Age,Z3,0.9155419489260694
+latent_projection,TDLAVOA,13,0,Avg. Area Number of Rooms,Z1,0.5973400980656299
+latent_projection,TDLAVOA,13,0,Avg. Area Number of Rooms,Z2,0.9686418499977806
+latent_projection,TDLAVOA,13,0,Avg. Area Number of Rooms,Z3,0.29797327223287823
+latent_projection,TDLAVOA,13,0,Avg. Area Number of Bedrooms,Z1,-0.03779455904771387
+latent_projection,TDLAVOA,13,0,Avg. Area Number of Bedrooms,Z2,0.6545404805222216
+latent_projection,TDLAVOA,13,0,Avg. Area Number of Bedrooms,Z3,0.15585200881693645
+latent_projection,TDLAVOA,13,0,Area Population,Z1,0.966632702693963
+latent_projection,TDLAVOA,13,0,Area Population,Z2,-0.9150443587467288
+latent_projection,TDLAVOA,13,0,Area Population,Z3,-0.6624309503715243
+latent_projection,TDLAVOA,13,1,Avg. Area Income,Z1,1.270076742826851
+latent_projection,TDLAVOA,13,1,Avg. Area Income,Z2,-0.13379912019099888
+latent_projection,TDLAVOA,13,1,Avg. Area Income,Z3,-0.5493346563940115
+latent_projection,TDLAVOA,13,1,Avg. Area House Age,Z1,0.4240073898535132
+latent_projection,TDLAVOA,13,1,Avg. Area House Age,Z2,0.7835799269498926
+latent_projection,TDLAVOA,13,1,Avg. Area House Age,Z3,0.44623442771520766
+latent_projection,TDLAVOA,13,1,Avg. Area Number of Rooms,Z1,0.16152798592317777
+latent_projection,TDLAVOA,13,1,Avg. Area Number of Rooms,Z2,0.7330839960928588
+latent_projection,TDLAVOA,13,1,Avg. Area Number of Rooms,Z3,0.08982732488741385
+latent_projection,TDLAVOA,13,1,Avg. Area Number of Bedrooms,Z1,-0.07055570581620375
+latent_projection,TDLAVOA,13,1,Avg. Area Number of Bedrooms,Z2,0.18050344251897105
+latent_projection,TDLAVOA,13,1,Avg. Area Number of Bedrooms,Z3,0.044775673657914454
+latent_projection,TDLAVOA,13,1,Area Population,Z1,1.030938446835809
+latent_projection,TDLAVOA,13,1,Area Population,Z2,-0.4523580767476175
+latent_projection,TDLAVOA,13,1,Area Population,Z3,-0.4987751589427658
+latent_projection,TDLAVOA,13,2,Avg. Area Income,Z1,-1.6904977447405005
+latent_projection,TDLAVOA,13,2,Avg. Area Income,Z2,0.7329700992149187
+latent_projection,TDLAVOA,13,2,Avg. Area Income,Z3,1.7015808660516498
+latent_projection,TDLAVOA,13,2,Avg. Area House Age,Z1,-1.2006145669975787
+latent_projection,TDLAVOA,13,2,Avg. Area House Age,Z2,-1.2178325730354538
+latent_projection,TDLAVOA,13,2,Avg. Area House Age,Z3,-0.9872475491792321
+latent_projection,TDLAVOA,13,2,Avg. Area Number of Rooms,Z1,-0.4496367213498303
+latent_projection,TDLAVOA,13,2,Avg. Area Number of Rooms,Z2,-1.3634940380710205
+latent_projection,TDLAVOA,13,2,Avg. Area Number of Rooms,Z3,-0.37440407689668237
+latent_projection,TDLAVOA,13,2,Avg. Area Number of Bedrooms,Z1,0.19016768163591638
+latent_projection,TDLAVOA,13,2,Avg. Area Number of Bedrooms,Z2,-0.4674816963278365
+latent_projection,TDLAVOA,13,2,Avg. Area Number of Bedrooms,Z3,-0.23931552445210033
+latent_projection,TDLAVOA,13,2,Area Population,Z1,-1.4059214083243248
+latent_projection,TDLAVOA,13,2,Area Population,Z2,1.0391670457113642
+latent_projection,TDLAVOA,13,2,Area Population,Z3,0.9321648311201949
+latent_projection,TDLAVOA,15,0,Avg. Area Income,Z1,-1.3657348863012586
+latent_projection,TDLAVOA,15,0,Avg. Area Income,Z2,0.8430120830496948
+latent_projection,TDLAVOA,15,0,Avg. Area Income,Z3,1.8091965472245752
+latent_projection,TDLAVOA,15,0,Avg. Area House Age,Z1,-1.006957792017106
+latent_projection,TDLAVOA,15,0,Avg. Area House Age,Z2,-1.0905153112658819
+latent_projection,TDLAVOA,15,0,Avg. Area House Age,Z3,-1.2384155072016652
+latent_projection,TDLAVOA,15,0,Avg. Area Number of Rooms,Z1,-0.5178862460408605
+latent_projection,TDLAVOA,15,0,Avg. Area Number of Rooms,Z2,-1.2772842076559177
+latent_projection,TDLAVOA,15,0,Avg. Area Number of Rooms,Z3,-0.3947761777381467
+latent_projection,TDLAVOA,15,0,Avg. Area Number of Bedrooms,Z1,0.13093344788466255
+latent_projection,TDLAVOA,15,0,Avg. Area Number of Bedrooms,Z2,-0.6705292897730122
+latent_projection,TDLAVOA,15,0,Avg. Area Number of Bedrooms,Z3,-0.03402487822437169
+latent_projection,TDLAVOA,15,0,Area Population,Z1,-1.1496927696266772
+latent_projection,TDLAVOA,15,0,Area Population,Z2,1.1081109758578764
+latent_projection,TDLAVOA,15,0,Area Population,Z3,0.9314523899912901
+latent_projection,TDLAVOA,15,1,Avg. Area Income,Z1,-1.0015294241715145
+latent_projection,TDLAVOA,15,1,Avg. Area Income,Z2,0.1979379578146894
+latent_projection,TDLAVOA,15,1,Avg. Area Income,Z3,0.6124119403660373
+latent_projection,TDLAVOA,15,1,Avg. Area House Age,Z1,-0.37898145481556583
+latent_projection,TDLAVOA,15,1,Avg. Area House Age,Z2,-0.5058573851858609
+latent_projection,TDLAVOA,15,1,Avg. Area House Age,Z3,-0.34718972535697556
+latent_projection,TDLAVOA,15,1,Avg. Area Number of Rooms,Z1,-0.07455293963501738
+latent_projection,TDLAVOA,15,1,Avg. Area Number of Rooms,Z2,-0.5840764797381803
+latent_projection,TDLAVOA,15,1,Avg. Area Number of Rooms,Z3,-0.18040460196146962
+latent_projection,TDLAVOA,15,1,Avg. Area Number of Bedrooms,Z1,0.08504412818815461
+latent_projection,TDLAVOA,15,1,Avg. Area Number of Bedrooms,Z2,-0.22016508819528802
+latent_projection,TDLAVOA,15,1,Avg. Area Number of Bedrooms,Z3,-0.11670766326135955
+latent_projection,TDLAVOA,15,1,Area Population,Z1,-0.871274586924135
+latent_projection,TDLAVOA,15,1,Area Population,Z2,0.4766840317110589
+latent_projection,TDLAVOA,15,1,Area Population,Z3,0.5284163158672653
+latent_projection,TDLAVOA,15,2,Avg. Area Income,Z1,0.9243834726068954
+latent_projection,TDLAVOA,15,2,Avg. Area Income,Z2,-0.2162241501362099
+latent_projection,TDLAVOA,15,2,Avg. Area Income,Z3,-0.8902203888953454
+latent_projection,TDLAVOA,15,2,Avg. Area House Age,Z1,0.4951164300301043
+latent_projection,TDLAVOA,15,2,Avg. Area House Age,Z2,0.5377761422772257
+latent_projection,TDLAVOA,15,2,Avg. Area House Age,Z3,0.3391542188555083
+latent_projection,TDLAVOA,15,2,Avg. Area Number of Rooms,Z1,0.06268891419934065
+latent_projection,TDLAVOA,15,2,Avg. Area Number of Rooms,Z2,0.75184225510792
+latent_projection,TDLAVOA,15,2,Avg. Area Number of Rooms,Z3,0.13234950910358903
+latent_projection,TDLAVOA,15,2,Avg. Area Number of Bedrooms,Z1,-0.09990885446788766
+latent_projection,TDLAVOA,15,2,Avg. Area Number of Bedrooms,Z2,0.15864972747443712
+latent_projection,TDLAVOA,15,2,Avg. Area Number of Bedrooms,Z3,0.08089943891870119
+latent_projection,TDLAVOA,15,2,Area Population,Z1,0.776456342943699
+latent_projection,TDLAVOA,15,2,Area Population,Z2,-0.34314413054619436
+latent_projection,TDLAVOA,15,2,Area Population,Z3,-0.4573337518011195
+latent_projection,TDLAVOA,17,0,Avg. Area Income,Z1,0.10478336848176864
+latent_projection,TDLAVOA,17,0,Avg. Area Income,Z2,-0.03689631154494997
+latent_projection,TDLAVOA,17,0,Avg. Area Income,Z3,-0.09988377011211029
+latent_projection,TDLAVOA,17,0,Avg. Area House Age,Z1,0.07074525547045094
+latent_projection,TDLAVOA,17,0,Avg. Area House Age,Z2,0.07257510641314711
+latent_projection,TDLAVOA,17,0,Avg. Area House Age,Z3,0.06779152012334635
+latent_projection,TDLAVOA,17,0,Avg. Area Number of Rooms,Z1,0.045122583372929494
+latent_projection,TDLAVOA,17,0,Avg. Area Number of Rooms,Z2,0.06866178250813693
+latent_projection,TDLAVOA,17,0,Avg. Area Number of Rooms,Z3,0.029208431473855552
+latent_projection,TDLAVOA,17,0,Avg. Area Number of Bedrooms,Z1,-0.006207222180061988
+latent_projection,TDLAVOA,17,0,Avg. Area Number of Bedrooms,Z2,0.03810236498310961
+latent_projection,TDLAVOA,17,0,Avg. Area Number of Bedrooms,Z3,0.010520646810141742
+latent_projection,TDLAVOA,17,0,Area Population,Z1,0.07996727010653036
+latent_projection,TDLAVOA,17,0,Area Population,Z2,-0.06367586308377378
+latent_projection,TDLAVOA,17,0,Area Population,Z3,-0.05809919870168209
+latent_projection,TDLAVOA,17,1,Avg. Area Income,Z1,0.4634722078936311
+latent_projection,TDLAVOA,17,1,Avg. Area Income,Z2,-0.11730183097969167
+latent_projection,TDLAVOA,17,1,Avg. Area Income,Z3,-0.2571409809454428
+latent_projection,TDLAVOA,17,1,Avg. Area House Age,Z1,0.18629841486222043
+latent_projection,TDLAVOA,17,1,Avg. Area House Age,Z2,0.27099947577391703
+latent_projection,TDLAVOA,17,1,Avg. Area House Age,Z3,0.14945749790099483
+latent_projection,TDLAVOA,17,1,Avg. Area Number of Rooms,Z1,0.04199504110851487
+latent_projection,TDLAVOA,17,1,Avg. Area Number of Rooms,Z2,0.37120872418181533
+latent_projection,TDLAVOA,17,1,Avg. Area Number of Rooms,Z3,0.027980141275091398
+latent_projection,TDLAVOA,17,1,Avg. Area Number of Bedrooms,Z1,-0.008892123984553817
+latent_projection,TDLAVOA,17,1,Avg. Area Number of Bedrooms,Z2,0.008116521731142766
+latent_projection,TDLAVOA,17,1,Avg. Area Number of Bedrooms,Z3,-0.0049861955191657
+latent_projection,TDLAVOA,17,1,Area Population,Z1,0.3282230221168774
+latent_projection,TDLAVOA,17,1,Area Population,Z2,-0.1545255118321181
+latent_projection,TDLAVOA,17,1,Area Population,Z3,-0.05479693660843891
+latent_projection,TDLAVOA,17,2,Avg. Area Income,Z1,-1.814256536982341
+latent_projection,TDLAVOA,17,2,Avg. Area Income,Z2,0.6237540651683154
+latent_projection,TDLAVOA,17,2,Avg. Area Income,Z3,1.7920015660252702
+latent_projection,TDLAVOA,17,2,Avg. Area House Age,Z1,-1.3017536128555982
+latent_projection,TDLAVOA,17,2,Avg. Area House Age,Z2,-1.3685909257955455
+latent_projection,TDLAVOA,17,2,Avg. Area House Age,Z3,-0.9376098980618646
+latent_projection,TDLAVOA,17,2,Avg. Area Number of Rooms,Z1,-0.40510096838604653
+latent_projection,TDLAVOA,17,2,Avg. Area Number of Rooms,Z2,-1.5931649098699838
+latent_projection,TDLAVOA,17,2,Avg. Area Number of Rooms,Z3,-0.2951689650874736
+latent_projection,TDLAVOA,17,2,Avg. Area Number of Bedrooms,Z1,0.20253457262852237
+latent_projection,TDLAVOA,17,2,Avg. Area Number of Bedrooms,Z2,-0.45924197140019773
+latent_projection,TDLAVOA,17,2,Avg. Area Number of Bedrooms,Z3,-0.22097511519456023
+latent_projection,TDLAVOA,17,2,Area Population,Z1,-1.5824203360039113
+latent_projection,TDLAVOA,17,2,Area Population,Z2,1.005320544536124
+latent_projection,TDLAVOA,17,2,Area Population,Z3,0.9655995866887301
+latent_projection,TDLAVOA,19,0,Avg. Area Income,Z1,-1.6810536690997242
+latent_projection,TDLAVOA,19,0,Avg. Area Income,Z2,0.37902619271343496
+latent_projection,TDLAVOA,19,0,Avg. Area Income,Z3,1.6500467941627759
+latent_projection,TDLAVOA,19,0,Avg. Area House Age,Z1,-0.8974527393042918
+latent_projection,TDLAVOA,19,0,Avg. Area House Age,Z2,-1.1978127762417512
+latent_projection,TDLAVOA,19,0,Avg. Area House Age,Z3,-0.4866963731417367
+latent_projection,TDLAVOA,19,0,Avg. Area Number of Rooms,Z1,-0.5446439250700207
+latent_projection,TDLAVOA,19,0,Avg. Area Number of Rooms,Z2,-0.8889881039654645
+latent_projection,TDLAVOA,19,0,Avg. Area Number of Rooms,Z3,-0.12118041796292835
+latent_projection,TDLAVOA,19,0,Avg. Area Number of Bedrooms,Z1,-0.03001981661062523
+latent_projection,TDLAVOA,19,0,Avg. Area Number of Bedrooms,Z2,-0.1184458553843139
+latent_projection,TDLAVOA,19,0,Avg. Area Number of Bedrooms,Z3,-0.05164374367022448
+latent_projection,TDLAVOA,19,0,Area Population,Z1,-1.2889103335206764
+latent_projection,TDLAVOA,19,0,Area Population,Z2,0.3992627348731044
+latent_projection,TDLAVOA,19,0,Area Population,Z3,0.7286820565451748
+latent_projection,TDLAVOA,19,1,Avg. Area Income,Z1,-1.6064779090753964
+latent_projection,TDLAVOA,19,1,Avg. Area Income,Z2,-0.08412309920513598
+latent_projection,TDLAVOA,19,1,Avg. Area Income,Z3,0.7935541700107712
+latent_projection,TDLAVOA,19,1,Avg. Area House Age,Z1,-0.5037948451393469
+latent_projection,TDLAVOA,19,1,Avg. Area House Age,Z2,-0.6908705703755157
+latent_projection,TDLAVOA,19,1,Avg. Area House Age,Z3,-0.16978502568944812
+latent_projection,TDLAVOA,19,1,Avg. Area Number of Rooms,Z1,-0.07629367962432494
+latent_projection,TDLAVOA,19,1,Avg. Area Number of Rooms,Z2,-0.776330813879504
+latent_projection,TDLAVOA,19,1,Avg. Area Number of Rooms,Z3,-0.18637154804954464
+latent_projection,TDLAVOA,19,1,Avg. Area Number of Bedrooms,Z1,0.021280994049214165
+latent_projection,TDLAVOA,19,1,Avg. Area Number of Bedrooms,Z2,-0.021918885218764908
+latent_projection,TDLAVOA,19,1,Avg. Area Number of Bedrooms,Z3,-0.06302365395574686
+latent_projection,TDLAVOA,19,1,Area Population,Z1,-1.5656188054608526
+latent_projection,TDLAVOA,19,1,Area Population,Z2,0.5207395331979016
+latent_projection,TDLAVOA,19,1,Area Population,Z3,0.5787783829351696
+latent_projection,TDLAVOA,19,2,Avg. Area Income,Z1,-1.5008314691624969
+latent_projection,TDLAVOA,19,2,Avg. Area Income,Z2,0.3555505565231807
+latent_projection,TDLAVOA,19,2,Avg. Area Income,Z3,1.4609266657105895
+latent_projection,TDLAVOA,19,2,Avg. Area House Age,Z1,-0.8605551484497298
+latent_projection,TDLAVOA,19,2,Avg. Area House Age,Z2,-0.9686807276004781
+latent_projection,TDLAVOA,19,2,Avg. Area House Age,Z3,-0.5716318848638949
+latent_projection,TDLAVOA,19,2,Avg. Area Number of Rooms,Z1,-0.3830070258713341
+latent_projection,TDLAVOA,19,2,Avg. Area Number of Rooms,Z2,-1.17182731713155
+latent_projection,TDLAVOA,19,2,Avg. Area Number of Rooms,Z3,-0.23412157051787177
+latent_projection,TDLAVOA,19,2,Avg. Area Number of Bedrooms,Z1,0.07838852472740696
+latent_projection,TDLAVOA,19,2,Avg. Area Number of Bedrooms,Z2,-0.2512795902786978
+latent_projection,TDLAVOA,19,2,Avg. Area Number of Bedrooms,Z3,-0.16877313376106737
+latent_projection,TDLAVOA,19,2,Area Population,Z1,-1.272740699248304
+latent_projection,TDLAVOA,19,2,Area Population,Z2,0.6586156736891764
+latent_projection,TDLAVOA,19,2,Area Population,Z3,0.5500472986960424
+latent_projection,TDLAVOA,21,0,Avg. Area Income,Z1,-0.05284023573027641
+latent_projection,TDLAVOA,21,0,Avg. Area Income,Z2,0.024150640158585996
+latent_projection,TDLAVOA,21,0,Avg. Area Income,Z3,0.051956867400881075
+latent_projection,TDLAVOA,21,0,Avg. Area House Age,Z1,-0.045479393928396845
+latent_projection,TDLAVOA,21,0,Avg. Area House Age,Z2,-0.052626121653929984
+latent_projection,TDLAVOA,21,0,Avg. Area House Age,Z3,-0.030596507357048174
+latent_projection,TDLAVOA,21,0,Avg. Area Number of Rooms,Z1,-0.030415882081681216
+latent_projection,TDLAVOA,21,0,Avg. Area Number of Rooms,Z2,-0.03402621187016536
+latent_projection,TDLAVOA,21,0,Avg. Area Number of Rooms,Z3,-0.0064396151443921745
+latent_projection,TDLAVOA,21,0,Avg. Area Number of Bedrooms,Z1,0.003221269017392965
+latent_projection,TDLAVOA,21,0,Avg. Area Number of Bedrooms,Z2,-0.018048213342527476
+latent_projection,TDLAVOA,21,0,Avg. Area Number of Bedrooms,Z3,-0.0028191606794148965
+latent_projection,TDLAVOA,21,0,Area Population,Z1,-0.04322842194358264
+latent_projection,TDLAVOA,21,0,Area Population,Z2,0.02478056167688209
+latent_projection,TDLAVOA,21,0,Area Population,Z3,0.013014143739111892
+latent_projection,TDLAVOA,21,1,Avg. Area Income,Z1,-1.1703465489161375
+latent_projection,TDLAVOA,21,1,Avg. Area Income,Z2,0.32445818589641007
+latent_projection,TDLAVOA,21,1,Avg. Area Income,Z3,1.1456645489806734
+latent_projection,TDLAVOA,21,1,Avg. Area House Age,Z1,-0.7816027134385847
+latent_projection,TDLAVOA,21,1,Avg. Area House Age,Z2,-0.763620047003776
+latent_projection,TDLAVOA,21,1,Avg. Area House Age,Z3,-0.4878350738111335
+latent_projection,TDLAVOA,21,1,Avg. Area Number of Rooms,Z1,-0.26053355195908096
+latent_projection,TDLAVOA,21,1,Avg. Area Number of Rooms,Z2,-0.9889095990667355
+latent_projection,TDLAVOA,21,1,Avg. Area Number of Rooms,Z3,-0.22546173701472855
+latent_projection,TDLAVOA,21,1,Avg. Area Number of Bedrooms,Z1,0.0814306724219114
+latent_projection,TDLAVOA,21,1,Avg. Area Number of Bedrooms,Z2,-0.3465032968725684
+latent_projection,TDLAVOA,21,1,Avg. Area Number of Bedrooms,Z3,-0.1220819070628859
+latent_projection,TDLAVOA,21,1,Area Population,Z1,-1.0084154451479064
+latent_projection,TDLAVOA,21,1,Area Population,Z2,0.598124331192529
+latent_projection,TDLAVOA,21,1,Area Population,Z3,0.4861509439695223
+latent_projection,TDLAVOA,21,2,Avg. Area Income,Z1,0.5968367331018194
+latent_projection,TDLAVOA,21,2,Avg. Area Income,Z2,-0.10731597924239344
+latent_projection,TDLAVOA,21,2,Avg. Area Income,Z3,-0.5350057365460545
+latent_projection,TDLAVOA,21,2,Avg. Area House Age,Z1,0.33594580839961036
+latent_projection,TDLAVOA,21,2,Avg. Area House Age,Z2,0.3817168488865915
+latent_projection,TDLAVOA,21,2,Avg. Area House Age,Z3,0.1667311055130906
+latent_projection,TDLAVOA,21,2,Avg. Area Number of Rooms,Z1,0.14387289350304294
+latent_projection,TDLAVOA,21,2,Avg. Area Number of Rooms,Z2,0.451450654539721
+latent_projection,TDLAVOA,21,2,Avg. Area Number of Rooms,Z3,0.07883732222330933
+latent_projection,TDLAVOA,21,2,Avg. Area Number of Bedrooms,Z1,-0.021765520921950793
+latent_projection,TDLAVOA,21,2,Avg. Area Number of Bedrooms,Z2,0.09127731675140134
+latent_projection,TDLAVOA,21,2,Avg. Area Number of Bedrooms,Z3,0.06439207513738796
+latent_projection,TDLAVOA,21,2,Area Population,Z1,0.5068362476694678
+latent_projection,TDLAVOA,21,2,Area Population,Z2,-0.24015741059014495
+latent_projection,TDLAVOA,21,2,Area Population,Z3,-0.206684994615492

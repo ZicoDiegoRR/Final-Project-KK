@@ -6,29 +6,23 @@ from sklearn.model_selection import KFold, cross_val_score
 from sklearn.neighbors import KNeighborsRegressor
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import RobustScaler
-
 from data_loader import compute_metrics, load_housing_data, run_basic_eda
 
 
 # ==========================================
-# 1. KONFIGURASI EKSPERIMEN (SESUAIKAN TIM)
+# 1. KONFIGURASI EKSPERIMEN
 # ==========================================
-# Pilih: "california_housing_price_log_transformed.csv" atau "california_housing_price.csv"
 DATA_FILENAME = "california_housing_price_log_transformed.csv"
 TEST_SIZE = 0.2
 RANDOM_STATE = 42
 N_NEIGHBORS = 5
-
 # Kandidat seleksi fitur dibangkitkan otomatis dari ranking Mutual Information di X_train
 AUTO_MI_TOP_K = [3, 4, 5, 6]
-
 # Opsional: tambahkan kandidat manual/kustom jika ingin dibandingkan di CV
 EXTRA_CANDIDATE_SETS = {}
-
 # Jika ingin mengunci jumlah komponen PCA tertentu, isi angka (misal 3 atau 7).
 # Jika None, otomatis memilih jumlah komponen reduksi terbaik (1 s/d jumlah_fitur - 1).
 FIXED_PCA_COMPONENTS = None
-
 # Jumlah komponen pembanding tambahan (misal 3 untuk ruang laten 3D)
 COMPARE_PCA_COMPONENTS = 3
 

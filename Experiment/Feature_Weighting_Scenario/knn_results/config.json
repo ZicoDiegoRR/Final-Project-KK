@@ -1,6 +1,6 @@
 {
   "master_seed": 42,
-  "data_path": "california_housing_price_log_transformed.csv",
+  "data_path": "/home/zico/Documents/py/kk/Final-Project-KK/data/preprocessed/california_housing_price_log_transformed.csv",
   "target": "MedHouseVal (Target)",
   "test_size": 0.2,
   "train_subsample": null,

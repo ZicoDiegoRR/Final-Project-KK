@@ -5,18 +5,41 @@ from sklearn.metrics import mean_absolute_error, mean_squared_error
 from sklearn.model_selection import train_test_split
 
 
+def _resolve_data_path(filename: str) -> Path:
+    """Mencari file CSV di folder umum maupun subfolder di dalam data/."""
+    here = Path(__file__).resolve()
+    search_roots = [
+        here.parent.parent / "data",
+        here.parent / "data",
+        here.parent,
+        Path.cwd() / "data",
+        Path.cwd(),
+    ]
+    checked = []
+
+    for root in search_roots:
+        direct = root / filename
+        checked.append(str(direct))
+        if direct.exists() and direct.is_file():
+            return direct
+
+        if root.exists() and root.is_dir():
+            for match in root.rglob(filename):
+                if match.is_file():
+                    return match
+
+    raise FileNotFoundError(
+        f"File '{filename}' tidak ditemukan. Lokasi yang dicek: {checked}"
+    )
+
+
 def load_housing_data(
     filename: str = "california_housing_price_log_transformed.csv",
     test_size: float = 0.2,
     random_state: int = 42,
 ):
     """Memuat dataset, membersihkan kolom index, dan melakukan train-test split."""
-    base_dir = Path(__file__).resolve().parent.parent
-    data_path = base_dir / "data" / filename
-
-    if not data_path.exists():
-        raise FileNotFoundError(f"File tidak ditemukan: {data_path}")
-
+    data_path = _resolve_data_path(filename)
     df = pd.read_csv(data_path)
 
     # Hapus kolom index sisa ekspor CSV jika ada

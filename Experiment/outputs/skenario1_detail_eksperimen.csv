@@ -1,0 +1,13 @@
+Kategori,Tahap,Detail,CV_5Fold_Train_RMSE,Test_RMSE,Test_MAE,Test_MSE
+Baseline,Baseline KNN,All 8 features + RobustScaler (K=5),0.6470560273841583,0.6305182511767893,0.43926256492248056,0.39755326506703675
+Feature Selection Candidate,FS Candidate (MI_Top3),"Fitur: Longitude, MedInc, Latitude",0.5835878446650369,0.5920530251178296,0.3958593570736434,0.3505267845511734
+Feature Selection Candidate,FS Candidate (MI_Top4),"Fitur: Longitude, MedInc, Latitude, AveRooms",0.6769391307498533,,,
+Feature Selection Candidate,FS Candidate (MI_Top5),"Fitur: Longitude, MedInc, Latitude, AveRooms, AveOccup",0.6274141068670434,,,
+Feature Selection Candidate,FS Candidate (MI_Top6),"Fitur: Longitude, MedInc, Latitude, AveRooms, AveOccup, HouseAge",0.6157463811257482,,,
+PCA Candidate,PCA (n_components=1),"RobustScaler + PCA(1), ExpVar=58.98%",1.2561610306132576,,,
+PCA Candidate,PCA (n_components=2),"RobustScaler + PCA(2), ExpVar=70.39%",1.2319989658501613,,,
+PCA Candidate,PCA (n_components=3),"RobustScaler + PCA(3), ExpVar=80.92%",0.9669518818754266,,,
+PCA Candidate,PCA (n_components=4),"RobustScaler + PCA(4), ExpVar=88.84%",0.9223106944723305,,,
+PCA Candidate,PCA (n_components=5),"RobustScaler + PCA(5), ExpVar=94.65%",0.8248061034450181,,,
+PCA Candidate,PCA (n_components=6),"RobustScaler + PCA(6), ExpVar=98.38%",0.7395732856967793,,,
+PCA Candidate,PCA (n_components=7),"RobustScaler + PCA(7), ExpVar=99.84%",0.6649358922476412,0.6535803696012515,0.45807036821705427,0.4271672995281085

@@ -1,0 +1,2501 @@
+dataset,model,run,algorithm,feature,weight
+USA_Housing_log_transformed,DecisionTree,0,PSO,Unnamed: 0,1.289343894526416
+USA_Housing_log_transformed,DecisionTree,0,PSO,Avg. Area Income,1.5982379346628393
+USA_Housing_log_transformed,DecisionTree,0,PSO,Avg. Area House Age,1.2913857469990138
+USA_Housing_log_transformed,DecisionTree,0,PSO,Avg. Area Number of Rooms,0.42137782078274555
+USA_Housing_log_transformed,DecisionTree,0,PSO,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,DecisionTree,0,PSO,Area Population,0.7206881711061556
+USA_Housing_log_transformed,DecisionTree,0,GWO,Unnamed: 0,0.9042889995790802
+USA_Housing_log_transformed,DecisionTree,0,GWO,Avg. Area Income,0.7450733551332309
+USA_Housing_log_transformed,DecisionTree,0,GWO,Avg. Area House Age,1.4893370509584545
+USA_Housing_log_transformed,DecisionTree,0,GWO,Avg. Area Number of Rooms,1.073750692743972
+USA_Housing_log_transformed,DecisionTree,0,GWO,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,DecisionTree,0,GWO,Area Population,0.6360655952521125
+USA_Housing_log_transformed,DecisionTree,0,WOA,Unnamed: 0,0.6491236362591305
+USA_Housing_log_transformed,DecisionTree,0,WOA,Avg. Area Income,1.9519898360286472
+USA_Housing_log_transformed,DecisionTree,0,WOA,Avg. Area House Age,1.9519898360286472
+USA_Housing_log_transformed,DecisionTree,0,WOA,Avg. Area Number of Rooms,0.9471418228539278
+USA_Housing_log_transformed,DecisionTree,0,WOA,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,DecisionTree,0,WOA,Area Population,0.4103002800513711
+USA_Housing_log_transformed,DecisionTree,0,TDLAVOA,Unnamed: 0,2.0
+USA_Housing_log_transformed,DecisionTree,0,TDLAVOA,Avg. Area Income,1.8321811062170115
+USA_Housing_log_transformed,DecisionTree,0,TDLAVOA,Avg. Area House Age,0.07132464774618219
+USA_Housing_log_transformed,DecisionTree,0,TDLAVOA,Avg. Area Number of Rooms,0.6776094050750556
+USA_Housing_log_transformed,DecisionTree,0,TDLAVOA,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,DecisionTree,0,TDLAVOA,Area Population,1.190842806110744
+USA_Housing_log_transformed,DecisionTree,1,PSO,Unnamed: 0,0.28169860570349836
+USA_Housing_log_transformed,DecisionTree,1,PSO,Avg. Area Income,0.47786864869178836
+USA_Housing_log_transformed,DecisionTree,1,PSO,Avg. Area House Age,1.2289884126694761
+USA_Housing_log_transformed,DecisionTree,1,PSO,Avg. Area Number of Rooms,0.6570072001226025
+USA_Housing_log_transformed,DecisionTree,1,PSO,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,DecisionTree,1,PSO,Area Population,1.1902835177825875
+USA_Housing_log_transformed,DecisionTree,1,GWO,Unnamed: 0,1.6630413991471673
+USA_Housing_log_transformed,DecisionTree,1,GWO,Avg. Area Income,1.6001465273623516
+USA_Housing_log_transformed,DecisionTree,1,GWO,Avg. Area House Age,1.0972739040153912
+USA_Housing_log_transformed,DecisionTree,1,GWO,Avg. Area Number of Rooms,0.8065442637928045
+USA_Housing_log_transformed,DecisionTree,1,GWO,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,DecisionTree,1,GWO,Area Population,1.210878974697284
+USA_Housing_log_transformed,DecisionTree,1,WOA,Unnamed: 0,0.5082841542794327
+USA_Housing_log_transformed,DecisionTree,1,WOA,Avg. Area Income,0.741679130354421
+USA_Housing_log_transformed,DecisionTree,1,WOA,Avg. Area House Age,0.7051471018594654
+USA_Housing_log_transformed,DecisionTree,1,WOA,Avg. Area Number of Rooms,0.9805932623108857
+USA_Housing_log_transformed,DecisionTree,1,WOA,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,DecisionTree,1,WOA,Area Population,1.8911691429475288
+USA_Housing_log_transformed,DecisionTree,1,TDLAVOA,Unnamed: 0,2.0
+USA_Housing_log_transformed,DecisionTree,1,TDLAVOA,Avg. Area Income,1.0800112398159727
+USA_Housing_log_transformed,DecisionTree,1,TDLAVOA,Avg. Area House Age,1.4013863316828423
+USA_Housing_log_transformed,DecisionTree,1,TDLAVOA,Avg. Area Number of Rooms,0.6432589910236517
+USA_Housing_log_transformed,DecisionTree,1,TDLAVOA,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,DecisionTree,1,TDLAVOA,Area Population,0.3883791949650981
+USA_Housing_log_transformed,DecisionTree,2,PSO,Unnamed: 0,0.9254408015952066
+USA_Housing_log_transformed,DecisionTree,2,PSO,Avg. Area Income,0.6191311017554646
+USA_Housing_log_transformed,DecisionTree,2,PSO,Avg. Area House Age,0.28481420154468595
+USA_Housing_log_transformed,DecisionTree,2,PSO,Avg. Area Number of Rooms,1.4073988957712227
+USA_Housing_log_transformed,DecisionTree,2,PSO,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,DecisionTree,2,PSO,Area Population,1.400768265201143
+USA_Housing_log_transformed,DecisionTree,2,GWO,Unnamed: 0,0.5201683225304811
+USA_Housing_log_transformed,DecisionTree,2,GWO,Avg. Area Income,1.0491065782101423
+USA_Housing_log_transformed,DecisionTree,2,GWO,Avg. Area House Age,1.3522568142902527
+USA_Housing_log_transformed,DecisionTree,2,GWO,Avg. Area Number of Rooms,0.8648139677373408
+USA_Housing_log_transformed,DecisionTree,2,GWO,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,DecisionTree,2,GWO,Area Population,0.34045752334286034
+USA_Housing_log_transformed,DecisionTree,2,WOA,Unnamed: 0,0.9384037041271837
+USA_Housing_log_transformed,DecisionTree,2,WOA,Avg. Area Income,0.11229449693630442
+USA_Housing_log_transformed,DecisionTree,2,WOA,Avg. Area House Age,0.2505016603245739
+USA_Housing_log_transformed,DecisionTree,2,WOA,Avg. Area Number of Rooms,0.41797714535742514
+USA_Housing_log_transformed,DecisionTree,2,WOA,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,DecisionTree,2,WOA,Area Population,0.3986567007204038
+USA_Housing_log_transformed,DecisionTree,2,TDLAVOA,Unnamed: 0,1.6216101436591666
+USA_Housing_log_transformed,DecisionTree,2,TDLAVOA,Avg. Area Income,1.3528970464031391
+USA_Housing_log_transformed,DecisionTree,2,TDLAVOA,Avg. Area House Age,2.0
+USA_Housing_log_transformed,DecisionTree,2,TDLAVOA,Avg. Area Number of Rooms,1.1250852568090646
+USA_Housing_log_transformed,DecisionTree,2,TDLAVOA,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,DecisionTree,2,TDLAVOA,Area Population,0.08263721839327687
+USA_Housing_log_transformed,DecisionTree,3,PSO,Unnamed: 0,0.8584258027805495
+USA_Housing_log_transformed,DecisionTree,3,PSO,Avg. Area Income,1.3534968692424982
+USA_Housing_log_transformed,DecisionTree,3,PSO,Avg. Area House Age,0.45888997697478684
+USA_Housing_log_transformed,DecisionTree,3,PSO,Avg. Area Number of Rooms,1.1114603283609514
+USA_Housing_log_transformed,DecisionTree,3,PSO,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,DecisionTree,3,PSO,Area Population,0.0002517948165975175
+USA_Housing_log_transformed,DecisionTree,3,GWO,Unnamed: 0,0.0
+USA_Housing_log_transformed,DecisionTree,3,GWO,Avg. Area Income,2.0
+USA_Housing_log_transformed,DecisionTree,3,GWO,Avg. Area House Age,1.1103113378693823
+USA_Housing_log_transformed,DecisionTree,3,GWO,Avg. Area Number of Rooms,1.4293641486293758
+USA_Housing_log_transformed,DecisionTree,3,GWO,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,DecisionTree,3,GWO,Area Population,0.13696181033453877
+USA_Housing_log_transformed,DecisionTree,3,WOA,Unnamed: 0,0.0
+USA_Housing_log_transformed,DecisionTree,3,WOA,Avg. Area Income,0.00047967293722856613
+USA_Housing_log_transformed,DecisionTree,3,WOA,Avg. Area House Age,0.00015463255432144875
+USA_Housing_log_transformed,DecisionTree,3,WOA,Avg. Area Number of Rooms,2.1146945113564417e-05
+USA_Housing_log_transformed,DecisionTree,3,WOA,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,DecisionTree,3,WOA,Area Population,0.002106020740100044
+USA_Housing_log_transformed,DecisionTree,3,TDLAVOA,Unnamed: 0,1.9956990202784535
+USA_Housing_log_transformed,DecisionTree,3,TDLAVOA,Avg. Area Income,1.9967644571454595
+USA_Housing_log_transformed,DecisionTree,3,TDLAVOA,Avg. Area House Age,2.0
+USA_Housing_log_transformed,DecisionTree,3,TDLAVOA,Avg. Area Number of Rooms,2.0
+USA_Housing_log_transformed,DecisionTree,3,TDLAVOA,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,DecisionTree,3,TDLAVOA,Area Population,2.0
+USA_Housing_log_transformed,DecisionTree,4,PSO,Unnamed: 0,0.0
+USA_Housing_log_transformed,DecisionTree,4,PSO,Avg. Area Income,0.7997987112315464
+USA_Housing_log_transformed,DecisionTree,4,PSO,Avg. Area House Age,1.5127575380956757
+USA_Housing_log_transformed,DecisionTree,4,PSO,Avg. Area Number of Rooms,1.530676146713645
+USA_Housing_log_transformed,DecisionTree,4,PSO,Avg. Area Number of Bedrooms,1.553046523400176
+USA_Housing_log_transformed,DecisionTree,4,PSO,Area Population,0.47112986468709184
+USA_Housing_log_transformed,DecisionTree,4,GWO,Unnamed: 0,0.0
+USA_Housing_log_transformed,DecisionTree,4,GWO,Avg. Area Income,0.7159507377859763
+USA_Housing_log_transformed,DecisionTree,4,GWO,Avg. Area House Age,1.35953395996299
+USA_Housing_log_transformed,DecisionTree,4,GWO,Avg. Area Number of Rooms,1.3118205376377567
+USA_Housing_log_transformed,DecisionTree,4,GWO,Avg. Area Number of Bedrooms,1.445707882112331
+USA_Housing_log_transformed,DecisionTree,4,GWO,Area Population,1.2291604688644868
+USA_Housing_log_transformed,DecisionTree,4,WOA,Unnamed: 0,0.0
+USA_Housing_log_transformed,DecisionTree,4,WOA,Avg. Area Income,0.6053945289744875
+USA_Housing_log_transformed,DecisionTree,4,WOA,Avg. Area House Age,0.23497607300820883
+USA_Housing_log_transformed,DecisionTree,4,WOA,Avg. Area Number of Rooms,1.4974346012752084
+USA_Housing_log_transformed,DecisionTree,4,WOA,Avg. Area Number of Bedrooms,1.3179114306453792
+USA_Housing_log_transformed,DecisionTree,4,WOA,Area Population,0.29335855065473343
+USA_Housing_log_transformed,DecisionTree,4,TDLAVOA,Unnamed: 0,0.0
+USA_Housing_log_transformed,DecisionTree,4,TDLAVOA,Avg. Area Income,1.9598192942287702
+USA_Housing_log_transformed,DecisionTree,4,TDLAVOA,Avg. Area House Age,1.0088845660111976
+USA_Housing_log_transformed,DecisionTree,4,TDLAVOA,Avg. Area Number of Rooms,1.8769369322374354
+USA_Housing_log_transformed,DecisionTree,4,TDLAVOA,Avg. Area Number of Bedrooms,1.8723098965296365
+USA_Housing_log_transformed,DecisionTree,4,TDLAVOA,Area Population,1.4651321641844104
+USA_Housing_log_transformed,KNN,0,PSO,Unnamed: 0,0.401672142897838
+USA_Housing_log_transformed,KNN,0,PSO,Avg. Area Income,2.0
+USA_Housing_log_transformed,KNN,0,PSO,Avg. Area House Age,1.3613980188527108
+USA_Housing_log_transformed,KNN,0,PSO,Avg. Area Number of Rooms,1.0109647148215593
+USA_Housing_log_transformed,KNN,0,PSO,Avg. Area Number of Bedrooms,0.21389035608198434
+USA_Housing_log_transformed,KNN,0,PSO,Area Population,1.9765682897619936
+USA_Housing_log_transformed,KNN,0,GWO,Unnamed: 0,0.22061531800487977
+USA_Housing_log_transformed,KNN,0,GWO,Avg. Area Income,2.0
+USA_Housing_log_transformed,KNN,0,GWO,Avg. Area House Age,1.0315800793529364
+USA_Housing_log_transformed,KNN,0,GWO,Avg. Area Number of Rooms,1.0375033624388346
+USA_Housing_log_transformed,KNN,0,GWO,Avg. Area Number of Bedrooms,0.3537921988489339
+USA_Housing_log_transformed,KNN,0,GWO,Area Population,0.9763218545703274
+USA_Housing_log_transformed,KNN,0,WOA,Unnamed: 0,0.0181334667422697
+USA_Housing_log_transformed,KNN,0,WOA,Avg. Area Income,1.9990418719715273
+USA_Housing_log_transformed,KNN,0,WOA,Avg. Area House Age,0.9386846505272428
+USA_Housing_log_transformed,KNN,0,WOA,Avg. Area Number of Rooms,0.9483580679364597
+USA_Housing_log_transformed,KNN,0,WOA,Avg. Area Number of Bedrooms,0.17239430115180798
+USA_Housing_log_transformed,KNN,0,WOA,Area Population,0.8465855842302208
+USA_Housing_log_transformed,KNN,0,TDLAVOA,Unnamed: 0,0.5478835906374644
+USA_Housing_log_transformed,KNN,0,TDLAVOA,Avg. Area Income,1.835595939551047
+USA_Housing_log_transformed,KNN,0,TDLAVOA,Avg. Area House Age,1.074528013842733
+USA_Housing_log_transformed,KNN,0,TDLAVOA,Avg. Area Number of Rooms,1.10241561677823
+USA_Housing_log_transformed,KNN,0,TDLAVOA,Avg. Area Number of Bedrooms,0.3296324676177234
+USA_Housing_log_transformed,KNN,0,TDLAVOA,Area Population,1.450654598261429
+USA_Housing_log_transformed,KNN,1,PSO,Unnamed: 0,0.0
+USA_Housing_log_transformed,KNN,1,PSO,Avg. Area Income,1.7413499240247394
+USA_Housing_log_transformed,KNN,1,PSO,Avg. Area House Age,1.3408829195263279
+USA_Housing_log_transformed,KNN,1,PSO,Avg. Area Number of Rooms,0.8180601205424923
+USA_Housing_log_transformed,KNN,1,PSO,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,KNN,1,PSO,Area Population,0.7342640882762839
+USA_Housing_log_transformed,KNN,1,GWO,Unnamed: 0,0.016507611198105055
+USA_Housing_log_transformed,KNN,1,GWO,Avg. Area Income,2.0
+USA_Housing_log_transformed,KNN,1,GWO,Avg. Area House Age,1.6150520906248482
+USA_Housing_log_transformed,KNN,1,GWO,Avg. Area Number of Rooms,0.9420458050491178
+USA_Housing_log_transformed,KNN,1,GWO,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,KNN,1,GWO,Area Population,0.9816700107676773
+USA_Housing_log_transformed,KNN,1,WOA,Unnamed: 0,0.0
+USA_Housing_log_transformed,KNN,1,WOA,Avg. Area Income,0.14213742234184767
+USA_Housing_log_transformed,KNN,1,WOA,Avg. Area House Age,0.10606637296661195
+USA_Housing_log_transformed,KNN,1,WOA,Avg. Area Number of Rooms,0.06651970142383988
+USA_Housing_log_transformed,KNN,1,WOA,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,KNN,1,WOA,Area Population,0.060769771856090435
+USA_Housing_log_transformed,KNN,1,TDLAVOA,Unnamed: 0,0.05659553663587966
+USA_Housing_log_transformed,KNN,1,TDLAVOA,Avg. Area Income,1.7522809754075495
+USA_Housing_log_transformed,KNN,1,TDLAVOA,Avg. Area House Age,1.9791966411351105
+USA_Housing_log_transformed,KNN,1,TDLAVOA,Avg. Area Number of Rooms,1.338613837166455
+USA_Housing_log_transformed,KNN,1,TDLAVOA,Avg. Area Number of Bedrooms,0.004469100923203967
+USA_Housing_log_transformed,KNN,1,TDLAVOA,Area Population,0.9789936664571064
+USA_Housing_log_transformed,KNN,2,PSO,Unnamed: 0,0.0
+USA_Housing_log_transformed,KNN,2,PSO,Avg. Area Income,2.0
+USA_Housing_log_transformed,KNN,2,PSO,Avg. Area House Age,1.2700619824090311
+USA_Housing_log_transformed,KNN,2,PSO,Avg. Area Number of Rooms,0.7493835541180401
+USA_Housing_log_transformed,KNN,2,PSO,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,KNN,2,PSO,Area Population,0.8481592273580114
+USA_Housing_log_transformed,KNN,2,GWO,Unnamed: 0,0.005224183886116128
+USA_Housing_log_transformed,KNN,2,GWO,Avg. Area Income,1.891475687306657
+USA_Housing_log_transformed,KNN,2,GWO,Avg. Area House Age,1.3338667840491458
+USA_Housing_log_transformed,KNN,2,GWO,Avg. Area Number of Rooms,0.7554574837535467
+USA_Housing_log_transformed,KNN,2,GWO,Avg. Area Number of Bedrooms,0.02498556641956649
+USA_Housing_log_transformed,KNN,2,GWO,Area Population,0.8153862341709273
+USA_Housing_log_transformed,KNN,2,WOA,Unnamed: 0,0.011641671243946617
+USA_Housing_log_transformed,KNN,2,WOA,Avg. Area Income,1.2162802414685785
+USA_Housing_log_transformed,KNN,2,WOA,Avg. Area House Age,0.84773112161769
+USA_Housing_log_transformed,KNN,2,WOA,Avg. Area Number of Rooms,0.4688537165850355
+USA_Housing_log_transformed,KNN,2,WOA,Avg. Area Number of Bedrooms,0.01050231530393626
+USA_Housing_log_transformed,KNN,2,WOA,Area Population,0.5234261170921564
+USA_Housing_log_transformed,KNN,2,TDLAVOA,Unnamed: 0,0.11308498264437859
+USA_Housing_log_transformed,KNN,2,TDLAVOA,Avg. Area Income,1.6886811796267198
+USA_Housing_log_transformed,KNN,2,TDLAVOA,Avg. Area House Age,0.9767272499929116
+USA_Housing_log_transformed,KNN,2,TDLAVOA,Avg. Area Number of Rooms,0.789851638577552
+USA_Housing_log_transformed,KNN,2,TDLAVOA,Avg. Area Number of Bedrooms,0.031380410103032795
+USA_Housing_log_transformed,KNN,2,TDLAVOA,Area Population,0.8350445268192662
+USA_Housing_log_transformed,KNN,3,PSO,Unnamed: 0,0.0
+USA_Housing_log_transformed,KNN,3,PSO,Avg. Area Income,1.6783982625161
+USA_Housing_log_transformed,KNN,3,PSO,Avg. Area House Age,1.8416733452962846
+USA_Housing_log_transformed,KNN,3,PSO,Avg. Area Number of Rooms,1.539048817985985
+USA_Housing_log_transformed,KNN,3,PSO,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,KNN,3,PSO,Area Population,1.5531599148252058
+USA_Housing_log_transformed,KNN,3,GWO,Unnamed: 0,0.1684766902925383
+USA_Housing_log_transformed,KNN,3,GWO,Avg. Area Income,2.0
+USA_Housing_log_transformed,KNN,3,GWO,Avg. Area House Age,1.9117350843712548
+USA_Housing_log_transformed,KNN,3,GWO,Avg. Area Number of Rooms,2.0
+USA_Housing_log_transformed,KNN,3,GWO,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,KNN,3,GWO,Area Population,2.0
+USA_Housing_log_transformed,KNN,3,WOA,Unnamed: 0,0.0006968222574273073
+USA_Housing_log_transformed,KNN,3,WOA,Avg. Area Income,0.006777092677104386
+USA_Housing_log_transformed,KNN,3,WOA,Avg. Area House Age,0.006685241563302121
+USA_Housing_log_transformed,KNN,3,WOA,Avg. Area Number of Rooms,0.0069059951430082075
+USA_Housing_log_transformed,KNN,3,WOA,Avg. Area Number of Bedrooms,0.00012263205589831068
+USA_Housing_log_transformed,KNN,3,WOA,Area Population,0.006698633302832393
+USA_Housing_log_transformed,KNN,3,TDLAVOA,Unnamed: 0,0.16911330937628674
+USA_Housing_log_transformed,KNN,3,TDLAVOA,Avg. Area Income,1.9999850598575064
+USA_Housing_log_transformed,KNN,3,TDLAVOA,Avg. Area House Age,1.9999999785040607
+USA_Housing_log_transformed,KNN,3,TDLAVOA,Avg. Area Number of Rooms,1.996483385947637
+USA_Housing_log_transformed,KNN,3,TDLAVOA,Avg. Area Number of Bedrooms,0.05407679761449878
+USA_Housing_log_transformed,KNN,3,TDLAVOA,Area Population,1.9299744333899846
+USA_Housing_log_transformed,KNN,4,PSO,Unnamed: 0,0.0
+USA_Housing_log_transformed,KNN,4,PSO,Avg. Area Income,2.0
+USA_Housing_log_transformed,KNN,4,PSO,Avg. Area House Age,1.2959836473522162
+USA_Housing_log_transformed,KNN,4,PSO,Avg. Area Number of Rooms,0.8368458558234644
+USA_Housing_log_transformed,KNN,4,PSO,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,KNN,4,PSO,Area Population,1.2406899781619205
+USA_Housing_log_transformed,KNN,4,GWO,Unnamed: 0,0.44349689336975834
+USA_Housing_log_transformed,KNN,4,GWO,Avg. Area Income,2.0
+USA_Housing_log_transformed,KNN,4,GWO,Avg. Area House Age,1.2159362897916661
+USA_Housing_log_transformed,KNN,4,GWO,Avg. Area Number of Rooms,0.6622507607876499
+USA_Housing_log_transformed,KNN,4,GWO,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,KNN,4,GWO,Area Population,1.2053438422814176
+USA_Housing_log_transformed,KNN,4,WOA,Unnamed: 0,0.005994288002904877
+USA_Housing_log_transformed,KNN,4,WOA,Avg. Area Income,0.02568647966120502
+USA_Housing_log_transformed,KNN,4,WOA,Avg. Area House Age,0.014773876924743929
+USA_Housing_log_transformed,KNN,4,WOA,Avg. Area Number of Rooms,0.008841803027248898
+USA_Housing_log_transformed,KNN,4,WOA,Avg. Area Number of Bedrooms,0.001404600549694665
+USA_Housing_log_transformed,KNN,4,WOA,Area Population,0.022057734672238545
+USA_Housing_log_transformed,KNN,4,TDLAVOA,Unnamed: 0,1.1041694528159776
+USA_Housing_log_transformed,KNN,4,TDLAVOA,Avg. Area Income,1.9607339437241271
+USA_Housing_log_transformed,KNN,4,TDLAVOA,Avg. Area House Age,1.956548403203916
+USA_Housing_log_transformed,KNN,4,TDLAVOA,Avg. Area Number of Rooms,1.5857540992998709
+USA_Housing_log_transformed,KNN,4,TDLAVOA,Avg. Area Number of Bedrooms,0.2783881008012339
+USA_Housing_log_transformed,KNN,4,TDLAVOA,Area Population,1.9694283259064127
+USA_Housing_log_transformed,Lasso,0,PSO,Unnamed: 0,0.5031404370126702
+USA_Housing_log_transformed,Lasso,0,PSO,Avg. Area Income,0.9524037421023692
+USA_Housing_log_transformed,Lasso,0,PSO,Avg. Area House Age,0.6113160102892505
+USA_Housing_log_transformed,Lasso,0,PSO,Avg. Area Number of Rooms,0.0019038748298729152
+USA_Housing_log_transformed,Lasso,0,PSO,Avg. Area Number of Bedrooms,0.9994888622532867
+USA_Housing_log_transformed,Lasso,0,PSO,Area Population,1.5293677813836868
+USA_Housing_log_transformed,Lasso,0,GWO,Unnamed: 0,2.0
+USA_Housing_log_transformed,Lasso,0,GWO,Avg. Area Income,1.4426480278059062
+USA_Housing_log_transformed,Lasso,0,GWO,Avg. Area House Age,0.047550262851911516
+USA_Housing_log_transformed,Lasso,0,GWO,Avg. Area Number of Rooms,0.0019304162500620916
+USA_Housing_log_transformed,Lasso,0,GWO,Avg. Area Number of Bedrooms,1.9049968027199249
+USA_Housing_log_transformed,Lasso,0,GWO,Area Population,2.0
+USA_Housing_log_transformed,Lasso,0,WOA,Unnamed: 0,2.0
+USA_Housing_log_transformed,Lasso,0,WOA,Avg. Area Income,2.0
+USA_Housing_log_transformed,Lasso,0,WOA,Avg. Area House Age,0.014328233765416691
+USA_Housing_log_transformed,Lasso,0,WOA,Avg. Area Number of Rooms,0.0019344120599671878
+USA_Housing_log_transformed,Lasso,0,WOA,Avg. Area Number of Bedrooms,2.0
+USA_Housing_log_transformed,Lasso,0,WOA,Area Population,2.0
+USA_Housing_log_transformed,Lasso,0,TDLAVOA,Unnamed: 0,2.0
+USA_Housing_log_transformed,Lasso,0,TDLAVOA,Avg. Area Income,2.0
+USA_Housing_log_transformed,Lasso,0,TDLAVOA,Avg. Area House Age,2.0
+USA_Housing_log_transformed,Lasso,0,TDLAVOA,Avg. Area Number of Rooms,0.0019065643753114051
+USA_Housing_log_transformed,Lasso,0,TDLAVOA,Avg. Area Number of Bedrooms,2.0
+USA_Housing_log_transformed,Lasso,0,TDLAVOA,Area Population,2.0
+USA_Housing_log_transformed,Lasso,1,PSO,Unnamed: 0,2.0
+USA_Housing_log_transformed,Lasso,1,PSO,Avg. Area Income,0.0010404970772310666
+USA_Housing_log_transformed,Lasso,1,PSO,Avg. Area House Age,1.845004510227504
+USA_Housing_log_transformed,Lasso,1,PSO,Avg. Area Number of Rooms,1.4560234451273102
+USA_Housing_log_transformed,Lasso,1,PSO,Avg. Area Number of Bedrooms,0.4914228554207809
+USA_Housing_log_transformed,Lasso,1,PSO,Area Population,1.0759462595759781
+USA_Housing_log_transformed,Lasso,1,GWO,Unnamed: 0,0.9999490931582713
+USA_Housing_log_transformed,Lasso,1,GWO,Avg. Area Income,0.0010531413243550093
+USA_Housing_log_transformed,Lasso,1,GWO,Avg. Area House Age,2.0
+USA_Housing_log_transformed,Lasso,1,GWO,Avg. Area Number of Rooms,2.0
+USA_Housing_log_transformed,Lasso,1,GWO,Avg. Area Number of Bedrooms,0.3853822243166985
+USA_Housing_log_transformed,Lasso,1,GWO,Area Population,1.650036419221455
+USA_Housing_log_transformed,Lasso,1,WOA,Unnamed: 0,0.2692239905347305
+USA_Housing_log_transformed,Lasso,1,WOA,Avg. Area Income,0.0010537566132607548
+USA_Housing_log_transformed,Lasso,1,WOA,Avg. Area House Age,0.5000456500080996
+USA_Housing_log_transformed,Lasso,1,WOA,Avg. Area Number of Rooms,2.0
+USA_Housing_log_transformed,Lasso,1,WOA,Avg. Area Number of Bedrooms,2.0
+USA_Housing_log_transformed,Lasso,1,WOA,Area Population,0.8443579382110288
+USA_Housing_log_transformed,Lasso,1,TDLAVOA,Unnamed: 0,1.9604283936870286
+USA_Housing_log_transformed,Lasso,1,TDLAVOA,Avg. Area Income,0.0010343274336262224
+USA_Housing_log_transformed,Lasso,1,TDLAVOA,Avg. Area House Age,1.9894562578725534
+USA_Housing_log_transformed,Lasso,1,TDLAVOA,Avg. Area Number of Rooms,1.9999996924697927
+USA_Housing_log_transformed,Lasso,1,TDLAVOA,Avg. Area Number of Bedrooms,1.9999986236760783
+USA_Housing_log_transformed,Lasso,1,TDLAVOA,Area Population,1.999299723583282
+USA_Housing_log_transformed,Lasso,2,PSO,Unnamed: 0,1.6582900473656406
+USA_Housing_log_transformed,Lasso,2,PSO,Avg. Area Income,0.0021145218712638604
+USA_Housing_log_transformed,Lasso,2,PSO,Avg. Area House Age,0.047767709557072546
+USA_Housing_log_transformed,Lasso,2,PSO,Avg. Area Number of Rooms,1.77245129717393
+USA_Housing_log_transformed,Lasso,2,PSO,Avg. Area Number of Bedrooms,1.582258746014918
+USA_Housing_log_transformed,Lasso,2,PSO,Area Population,0.8607592844204218
+USA_Housing_log_transformed,Lasso,2,GWO,Unnamed: 0,0.2805680049974847
+USA_Housing_log_transformed,Lasso,2,GWO,Avg. Area Income,0.0024042886331046673
+USA_Housing_log_transformed,Lasso,2,GWO,Avg. Area House Age,0.11058884721381668
+USA_Housing_log_transformed,Lasso,2,GWO,Avg. Area Number of Rooms,0.0007135988911097093
+USA_Housing_log_transformed,Lasso,2,GWO,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,Lasso,2,GWO,Area Population,1.4472671020204093
+USA_Housing_log_transformed,Lasso,2,WOA,Unnamed: 0,0.1261913270162103
+USA_Housing_log_transformed,Lasso,2,WOA,Avg. Area Income,0.00511139636449506
+USA_Housing_log_transformed,Lasso,2,WOA,Avg. Area House Age,2.0
+USA_Housing_log_transformed,Lasso,2,WOA,Avg. Area Number of Rooms,0.0006942004543944553
+USA_Housing_log_transformed,Lasso,2,WOA,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,Lasso,2,WOA,Area Population,0.08938276371285767
+USA_Housing_log_transformed,Lasso,2,TDLAVOA,Unnamed: 0,0.12153788420434454
+USA_Housing_log_transformed,Lasso,2,TDLAVOA,Avg. Area Income,1.4995184956472014
+USA_Housing_log_transformed,Lasso,2,TDLAVOA,Avg. Area House Age,0.1949253583862125
+USA_Housing_log_transformed,Lasso,2,TDLAVOA,Avg. Area Number of Rooms,0.0008401209996936402
+USA_Housing_log_transformed,Lasso,2,TDLAVOA,Avg. Area Number of Bedrooms,0.0011863317019236608
+USA_Housing_log_transformed,Lasso,2,TDLAVOA,Area Population,1.9990819664604722
+USA_Housing_log_transformed,Lasso,3,PSO,Unnamed: 0,0.0
+USA_Housing_log_transformed,Lasso,3,PSO,Avg. Area Income,2.0
+USA_Housing_log_transformed,Lasso,3,PSO,Avg. Area House Age,2.0
+USA_Housing_log_transformed,Lasso,3,PSO,Avg. Area Number of Rooms,2.0
+USA_Housing_log_transformed,Lasso,3,PSO,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,Lasso,3,PSO,Area Population,2.0
+USA_Housing_log_transformed,Lasso,3,GWO,Unnamed: 0,0.017042442640211212
+USA_Housing_log_transformed,Lasso,3,GWO,Avg. Area Income,2.0
+USA_Housing_log_transformed,Lasso,3,GWO,Avg. Area House Age,2.0
+USA_Housing_log_transformed,Lasso,3,GWO,Avg. Area Number of Rooms,2.0
+USA_Housing_log_transformed,Lasso,3,GWO,Avg. Area Number of Bedrooms,0.006590581935244813
+USA_Housing_log_transformed,Lasso,3,GWO,Area Population,2.0
+USA_Housing_log_transformed,Lasso,3,WOA,Unnamed: 0,0.0
+USA_Housing_log_transformed,Lasso,3,WOA,Avg. Area Income,2.0
+USA_Housing_log_transformed,Lasso,3,WOA,Avg. Area House Age,2.0
+USA_Housing_log_transformed,Lasso,3,WOA,Avg. Area Number of Rooms,2.0
+USA_Housing_log_transformed,Lasso,3,WOA,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,Lasso,3,WOA,Area Population,2.0
+USA_Housing_log_transformed,Lasso,3,TDLAVOA,Unnamed: 0,0.017219925989726617
+USA_Housing_log_transformed,Lasso,3,TDLAVOA,Avg. Area Income,2.0
+USA_Housing_log_transformed,Lasso,3,TDLAVOA,Avg. Area House Age,2.0
+USA_Housing_log_transformed,Lasso,3,TDLAVOA,Avg. Area Number of Rooms,2.0
+USA_Housing_log_transformed,Lasso,3,TDLAVOA,Avg. Area Number of Bedrooms,2.0
+USA_Housing_log_transformed,Lasso,3,TDLAVOA,Area Population,2.0
+USA_Housing_log_transformed,Lasso,4,PSO,Unnamed: 0,2.0
+USA_Housing_log_transformed,Lasso,4,PSO,Avg. Area Income,0.9447377777676198
+USA_Housing_log_transformed,Lasso,4,PSO,Avg. Area House Age,1.5130344563409472
+USA_Housing_log_transformed,Lasso,4,PSO,Avg. Area Number of Rooms,1.4687262524040032
+USA_Housing_log_transformed,Lasso,4,PSO,Avg. Area Number of Bedrooms,1.162755334045611
+USA_Housing_log_transformed,Lasso,4,PSO,Area Population,0.00021654762611986216
+USA_Housing_log_transformed,Lasso,4,GWO,Unnamed: 0,0.0031850369375438455
+USA_Housing_log_transformed,Lasso,4,GWO,Avg. Area Income,1.9307902671584454
+USA_Housing_log_transformed,Lasso,4,GWO,Avg. Area House Age,0.1989003393300505
+USA_Housing_log_transformed,Lasso,4,GWO,Avg. Area Number of Rooms,0.43128173338443393
+USA_Housing_log_transformed,Lasso,4,GWO,Avg. Area Number of Bedrooms,0.21890842668953192
+USA_Housing_log_transformed,Lasso,4,GWO,Area Population,0.00021776820411625517
+USA_Housing_log_transformed,Lasso,4,WOA,Unnamed: 0,0.07080666222163945
+USA_Housing_log_transformed,Lasso,4,WOA,Avg. Area Income,0.5976166314377741
+USA_Housing_log_transformed,Lasso,4,WOA,Avg. Area House Age,0.6356261666904891
+USA_Housing_log_transformed,Lasso,4,WOA,Avg. Area Number of Rooms,0.03422578387829317
+USA_Housing_log_transformed,Lasso,4,WOA,Avg. Area Number of Bedrooms,0.8346263387991201
+USA_Housing_log_transformed,Lasso,4,WOA,Area Population,0.00021725331479277408
+USA_Housing_log_transformed,Lasso,4,TDLAVOA,Unnamed: 0,0.04663336815632138
+USA_Housing_log_transformed,Lasso,4,TDLAVOA,Avg. Area Income,1.966971863941646
+USA_Housing_log_transformed,Lasso,4,TDLAVOA,Avg. Area House Age,1.9999690159622499
+USA_Housing_log_transformed,Lasso,4,TDLAVOA,Avg. Area Number of Rooms,1.9999836217472955
+USA_Housing_log_transformed,Lasso,4,TDLAVOA,Avg. Area Number of Bedrooms,1.89603011129496
+USA_Housing_log_transformed,Lasso,4,TDLAVOA,Area Population,0.00021722141167651853
+USA_Housing_log_transformed,NystroemRidge,0,PSO,Unnamed: 0,0.2668664220348347
+USA_Housing_log_transformed,NystroemRidge,0,PSO,Avg. Area Income,0.523859030022274
+USA_Housing_log_transformed,NystroemRidge,0,PSO,Avg. Area House Age,0.43639154341439096
+USA_Housing_log_transformed,NystroemRidge,0,PSO,Avg. Area Number of Rooms,1.3428815090845692
+USA_Housing_log_transformed,NystroemRidge,0,PSO,Avg. Area Number of Bedrooms,0.030024385667187292
+USA_Housing_log_transformed,NystroemRidge,0,PSO,Area Population,0.47350237770158127
+USA_Housing_log_transformed,NystroemRidge,0,GWO,Unnamed: 0,0.18023298294070608
+USA_Housing_log_transformed,NystroemRidge,0,GWO,Avg. Area Income,0.5230914613071637
+USA_Housing_log_transformed,NystroemRidge,0,GWO,Avg. Area House Age,0.44845852303422856
+USA_Housing_log_transformed,NystroemRidge,0,GWO,Avg. Area Number of Rooms,2.0
+USA_Housing_log_transformed,NystroemRidge,0,GWO,Avg. Area Number of Bedrooms,0.03123628390612633
+USA_Housing_log_transformed,NystroemRidge,0,GWO,Area Population,0.4844358578704225
+USA_Housing_log_transformed,NystroemRidge,0,WOA,Unnamed: 0,0.375942005494902
+USA_Housing_log_transformed,NystroemRidge,0,WOA,Avg. Area Income,0.4858507689222629
+USA_Housing_log_transformed,NystroemRidge,0,WOA,Avg. Area House Age,0.41725203721555265
+USA_Housing_log_transformed,NystroemRidge,0,WOA,Avg. Area Number of Rooms,1.665519561320904
+USA_Housing_log_transformed,NystroemRidge,0,WOA,Avg. Area Number of Bedrooms,0.30573270674875447
+USA_Housing_log_transformed,NystroemRidge,0,WOA,Area Population,0.4082863189505942
+USA_Housing_log_transformed,NystroemRidge,0,TDLAVOA,Unnamed: 0,0.31346563384841647
+USA_Housing_log_transformed,NystroemRidge,0,TDLAVOA,Avg. Area Income,0.5693996757614542
+USA_Housing_log_transformed,NystroemRidge,0,TDLAVOA,Avg. Area House Age,0.48792246999094835
+USA_Housing_log_transformed,NystroemRidge,0,TDLAVOA,Avg. Area Number of Rooms,0.9412089989723169
+USA_Housing_log_transformed,NystroemRidge,0,TDLAVOA,Avg. Area Number of Bedrooms,0.03386664972255933
+USA_Housing_log_transformed,NystroemRidge,0,TDLAVOA,Area Population,0.4848466389696052
+USA_Housing_log_transformed,NystroemRidge,1,PSO,Unnamed: 0,0.3160199877918327
+USA_Housing_log_transformed,NystroemRidge,1,PSO,Avg. Area Income,0.9826328792058953
+USA_Housing_log_transformed,NystroemRidge,1,PSO,Avg. Area House Age,2.0
+USA_Housing_log_transformed,NystroemRidge,1,PSO,Avg. Area Number of Rooms,0.3116854120148472
+USA_Housing_log_transformed,NystroemRidge,1,PSO,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,NystroemRidge,1,PSO,Area Population,0.7498324236488977
+USA_Housing_log_transformed,NystroemRidge,1,GWO,Unnamed: 0,0.26007972376750205
+USA_Housing_log_transformed,NystroemRidge,1,GWO,Avg. Area Income,1.0799563059342547
+USA_Housing_log_transformed,NystroemRidge,1,GWO,Avg. Area House Age,2.0
+USA_Housing_log_transformed,NystroemRidge,1,GWO,Avg. Area Number of Rooms,0.3347946993030184
+USA_Housing_log_transformed,NystroemRidge,1,GWO,Avg. Area Number of Bedrooms,0.004180983959935676
+USA_Housing_log_transformed,NystroemRidge,1,GWO,Area Population,0.671023910624213
+USA_Housing_log_transformed,NystroemRidge,1,WOA,Unnamed: 0,0.3115269850559055
+USA_Housing_log_transformed,NystroemRidge,1,WOA,Avg. Area Income,0.9115260558704523
+USA_Housing_log_transformed,NystroemRidge,1,WOA,Avg. Area House Age,1.5761113654288659
+USA_Housing_log_transformed,NystroemRidge,1,WOA,Avg. Area Number of Rooms,0.30662427964950995
+USA_Housing_log_transformed,NystroemRidge,1,WOA,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,NystroemRidge,1,WOA,Area Population,0.9726199747899072
+USA_Housing_log_transformed,NystroemRidge,1,TDLAVOA,Unnamed: 0,0.23795339322803913
+USA_Housing_log_transformed,NystroemRidge,1,TDLAVOA,Avg. Area Income,0.8885887439278509
+USA_Housing_log_transformed,NystroemRidge,1,TDLAVOA,Avg. Area House Age,1.1328858879723571
+USA_Housing_log_transformed,NystroemRidge,1,TDLAVOA,Avg. Area Number of Rooms,0.3225988130972725
+USA_Housing_log_transformed,NystroemRidge,1,TDLAVOA,Avg. Area Number of Bedrooms,0.2849815558898011
+USA_Housing_log_transformed,NystroemRidge,1,TDLAVOA,Area Population,1.28670790408616
+USA_Housing_log_transformed,NystroemRidge,2,PSO,Unnamed: 0,0.2826156752491688
+USA_Housing_log_transformed,NystroemRidge,2,PSO,Avg. Area Income,1.0456942786254506
+USA_Housing_log_transformed,NystroemRidge,2,PSO,Avg. Area House Age,0.4044805797592259
+USA_Housing_log_transformed,NystroemRidge,2,PSO,Avg. Area Number of Rooms,0.7064919881911104
+USA_Housing_log_transformed,NystroemRidge,2,PSO,Avg. Area Number of Bedrooms,0.08835196416583377
+USA_Housing_log_transformed,NystroemRidge,2,PSO,Area Population,1.3528520841573868
+USA_Housing_log_transformed,NystroemRidge,2,GWO,Unnamed: 0,0.2971046927828808
+USA_Housing_log_transformed,NystroemRidge,2,GWO,Avg. Area Income,1.124085156417997
+USA_Housing_log_transformed,NystroemRidge,2,GWO,Avg. Area House Age,0.3911760093399879
+USA_Housing_log_transformed,NystroemRidge,2,GWO,Avg. Area Number of Rooms,0.6698306329167444
+USA_Housing_log_transformed,NystroemRidge,2,GWO,Avg. Area Number of Bedrooms,0.005832144604824654
+USA_Housing_log_transformed,NystroemRidge,2,GWO,Area Population,1.5416165936540869
+USA_Housing_log_transformed,NystroemRidge,2,WOA,Unnamed: 0,0.35653625667410566
+USA_Housing_log_transformed,NystroemRidge,2,WOA,Avg. Area Income,0.42869844568191584
+USA_Housing_log_transformed,NystroemRidge,2,WOA,Avg. Area House Age,0.2923480001852172
+USA_Housing_log_transformed,NystroemRidge,2,WOA,Avg. Area Number of Rooms,0.6466044579343476
+USA_Housing_log_transformed,NystroemRidge,2,WOA,Avg. Area Number of Bedrooms,0.6246633781421418
+USA_Housing_log_transformed,NystroemRidge,2,WOA,Area Population,0.8731015542953937
+USA_Housing_log_transformed,NystroemRidge,2,TDLAVOA,Unnamed: 0,0.3997088334482361
+USA_Housing_log_transformed,NystroemRidge,2,TDLAVOA,Avg. Area Income,1.0909183160663447
+USA_Housing_log_transformed,NystroemRidge,2,TDLAVOA,Avg. Area House Age,0.35530400768803744
+USA_Housing_log_transformed,NystroemRidge,2,TDLAVOA,Avg. Area Number of Rooms,0.5868251072812253
+USA_Housing_log_transformed,NystroemRidge,2,TDLAVOA,Avg. Area Number of Bedrooms,0.17395631384326257
+USA_Housing_log_transformed,NystroemRidge,2,TDLAVOA,Area Population,1.3604202526822151
+USA_Housing_log_transformed,NystroemRidge,3,PSO,Unnamed: 0,1.06806169837713
+USA_Housing_log_transformed,NystroemRidge,3,PSO,Avg. Area Income,0.2767285471433093
+USA_Housing_log_transformed,NystroemRidge,3,PSO,Avg. Area House Age,0.3091243821735676
+USA_Housing_log_transformed,NystroemRidge,3,PSO,Avg. Area Number of Rooms,0.6991677254797467
+USA_Housing_log_transformed,NystroemRidge,3,PSO,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,NystroemRidge,3,PSO,Area Population,0.6068408091108999
+USA_Housing_log_transformed,NystroemRidge,3,GWO,Unnamed: 0,0.7277705855730323
+USA_Housing_log_transformed,NystroemRidge,3,GWO,Avg. Area Income,0.2540825713256622
+USA_Housing_log_transformed,NystroemRidge,3,GWO,Avg. Area House Age,0.330517403642493
+USA_Housing_log_transformed,NystroemRidge,3,GWO,Avg. Area Number of Rooms,0.890635792261636
+USA_Housing_log_transformed,NystroemRidge,3,GWO,Avg. Area Number of Bedrooms,0.20630272343776798
+USA_Housing_log_transformed,NystroemRidge,3,GWO,Area Population,0.5118000305674285
+USA_Housing_log_transformed,NystroemRidge,3,WOA,Unnamed: 0,1.01326584908931
+USA_Housing_log_transformed,NystroemRidge,3,WOA,Avg. Area Income,0.26394880455591774
+USA_Housing_log_transformed,NystroemRidge,3,WOA,Avg. Area House Age,0.3329881528791293
+USA_Housing_log_transformed,NystroemRidge,3,WOA,Avg. Area Number of Rooms,0.5663224750183055
+USA_Housing_log_transformed,NystroemRidge,3,WOA,Avg. Area Number of Bedrooms,0.23717786829868526
+USA_Housing_log_transformed,NystroemRidge,3,WOA,Area Population,0.4878228072125035
+USA_Housing_log_transformed,NystroemRidge,3,TDLAVOA,Unnamed: 0,1.9737214372923528
+USA_Housing_log_transformed,NystroemRidge,3,TDLAVOA,Avg. Area Income,0.2995145672126866
+USA_Housing_log_transformed,NystroemRidge,3,TDLAVOA,Avg. Area House Age,1.8346691806264126
+USA_Housing_log_transformed,NystroemRidge,3,TDLAVOA,Avg. Area Number of Rooms,0.7756739872967494
+USA_Housing_log_transformed,NystroemRidge,3,TDLAVOA,Avg. Area Number of Bedrooms,0.0012158834727142695
+USA_Housing_log_transformed,NystroemRidge,3,TDLAVOA,Area Population,0.6769543177665575
+USA_Housing_log_transformed,NystroemRidge,4,PSO,Unnamed: 0,0.1260957204343199
+USA_Housing_log_transformed,NystroemRidge,4,PSO,Avg. Area Income,0.4790464254016408
+USA_Housing_log_transformed,NystroemRidge,4,PSO,Avg. Area House Age,0.6173169080255603
+USA_Housing_log_transformed,NystroemRidge,4,PSO,Avg. Area Number of Rooms,0.2765740857918726
+USA_Housing_log_transformed,NystroemRidge,4,PSO,Avg. Area Number of Bedrooms,1.0051605659556717
+USA_Housing_log_transformed,NystroemRidge,4,PSO,Area Population,0.7021776381523489
+USA_Housing_log_transformed,NystroemRidge,4,GWO,Unnamed: 0,0.023911920828794484
+USA_Housing_log_transformed,NystroemRidge,4,GWO,Avg. Area Income,0.5953124537318764
+USA_Housing_log_transformed,NystroemRidge,4,GWO,Avg. Area House Age,1.6011269476548513
+USA_Housing_log_transformed,NystroemRidge,4,GWO,Avg. Area Number of Rooms,0.22908532927043837
+USA_Housing_log_transformed,NystroemRidge,4,GWO,Avg. Area Number of Bedrooms,0.0628087917748158
+USA_Housing_log_transformed,NystroemRidge,4,GWO,Area Population,0.7518623041088413
+USA_Housing_log_transformed,NystroemRidge,4,WOA,Unnamed: 0,0.20036027350277938
+USA_Housing_log_transformed,NystroemRidge,4,WOA,Avg. Area Income,0.3345148449430996
+USA_Housing_log_transformed,NystroemRidge,4,WOA,Avg. Area House Age,0.8826842045658931
+USA_Housing_log_transformed,NystroemRidge,4,WOA,Avg. Area Number of Rooms,1.7361420598896764
+USA_Housing_log_transformed,NystroemRidge,4,WOA,Avg. Area Number of Bedrooms,1.9487187583985106
+USA_Housing_log_transformed,NystroemRidge,4,WOA,Area Population,0.7675333335611108
+USA_Housing_log_transformed,NystroemRidge,4,TDLAVOA,Unnamed: 0,0.14408663756594176
+USA_Housing_log_transformed,NystroemRidge,4,TDLAVOA,Avg. Area Income,0.44670090182669786
+USA_Housing_log_transformed,NystroemRidge,4,TDLAVOA,Avg. Area House Age,0.6528783159954894
+USA_Housing_log_transformed,NystroemRidge,4,TDLAVOA,Avg. Area Number of Rooms,1.6042621721814572
+USA_Housing_log_transformed,NystroemRidge,4,TDLAVOA,Avg. Area Number of Bedrooms,1.2645280915489288
+USA_Housing_log_transformed,NystroemRidge,4,TDLAVOA,Area Population,0.7838272374046314
+USA_Housing_log_transformed,Ridge,0,PSO,Unnamed: 0,0.9693341304456351
+USA_Housing_log_transformed,Ridge,0,PSO,Avg. Area Income,2.0
+USA_Housing_log_transformed,Ridge,0,PSO,Avg. Area House Age,1.3966505962469409
+USA_Housing_log_transformed,Ridge,0,PSO,Avg. Area Number of Rooms,0.3231489351692025
+USA_Housing_log_transformed,Ridge,0,PSO,Avg. Area Number of Bedrooms,2.0
+USA_Housing_log_transformed,Ridge,0,PSO,Area Population,2.0
+USA_Housing_log_transformed,Ridge,0,GWO,Unnamed: 0,0.6720407372957822
+USA_Housing_log_transformed,Ridge,0,GWO,Avg. Area Income,2.0
+USA_Housing_log_transformed,Ridge,0,GWO,Avg. Area House Age,1.3356337675645886
+USA_Housing_log_transformed,Ridge,0,GWO,Avg. Area Number of Rooms,0.3300582421304819
+USA_Housing_log_transformed,Ridge,0,GWO,Avg. Area Number of Bedrooms,2.0
+USA_Housing_log_transformed,Ridge,0,GWO,Area Population,2.0
+USA_Housing_log_transformed,Ridge,0,WOA,Unnamed: 0,2.0
+USA_Housing_log_transformed,Ridge,0,WOA,Avg. Area Income,2.0
+USA_Housing_log_transformed,Ridge,0,WOA,Avg. Area House Age,2.0
+USA_Housing_log_transformed,Ridge,0,WOA,Avg. Area Number of Rooms,0.3226375180570377
+USA_Housing_log_transformed,Ridge,0,WOA,Avg. Area Number of Bedrooms,2.0
+USA_Housing_log_transformed,Ridge,0,WOA,Area Population,2.0
+USA_Housing_log_transformed,Ridge,0,TDLAVOA,Unnamed: 0,1.9671828949383652
+USA_Housing_log_transformed,Ridge,0,TDLAVOA,Avg. Area Income,2.0
+USA_Housing_log_transformed,Ridge,0,TDLAVOA,Avg. Area House Age,1.2218333653550981
+USA_Housing_log_transformed,Ridge,0,TDLAVOA,Avg. Area Number of Rooms,0.3190232367187874
+USA_Housing_log_transformed,Ridge,0,TDLAVOA,Avg. Area Number of Bedrooms,1.9502682614403575
+USA_Housing_log_transformed,Ridge,0,TDLAVOA,Area Population,1.999966906797167
+USA_Housing_log_transformed,Ridge,1,PSO,Unnamed: 0,1.248554094438044
+USA_Housing_log_transformed,Ridge,1,PSO,Avg. Area Income,0.3238807384625432
+USA_Housing_log_transformed,Ridge,1,PSO,Avg. Area House Age,2.0
+USA_Housing_log_transformed,Ridge,1,PSO,Avg. Area Number of Rooms,2.0
+USA_Housing_log_transformed,Ridge,1,PSO,Avg. Area Number of Bedrooms,0.616246028087072
+USA_Housing_log_transformed,Ridge,1,PSO,Area Population,2.0
+USA_Housing_log_transformed,Ridge,1,GWO,Unnamed: 0,2.0
+USA_Housing_log_transformed,Ridge,1,GWO,Avg. Area Income,0.32157550461900664
+USA_Housing_log_transformed,Ridge,1,GWO,Avg. Area House Age,2.0
+USA_Housing_log_transformed,Ridge,1,GWO,Avg. Area Number of Rooms,2.0
+USA_Housing_log_transformed,Ridge,1,GWO,Avg. Area Number of Bedrooms,1.4341336396727151
+USA_Housing_log_transformed,Ridge,1,GWO,Area Population,2.0
+USA_Housing_log_transformed,Ridge,1,WOA,Unnamed: 0,0.8468571091214884
+USA_Housing_log_transformed,Ridge,1,WOA,Avg. Area Income,0.32314419019531326
+USA_Housing_log_transformed,Ridge,1,WOA,Avg. Area House Age,2.0
+USA_Housing_log_transformed,Ridge,1,WOA,Avg. Area Number of Rooms,2.0
+USA_Housing_log_transformed,Ridge,1,WOA,Avg. Area Number of Bedrooms,1.2405426373704367
+USA_Housing_log_transformed,Ridge,1,WOA,Area Population,2.0
+USA_Housing_log_transformed,Ridge,1,TDLAVOA,Unnamed: 0,2.0
+USA_Housing_log_transformed,Ridge,1,TDLAVOA,Avg. Area Income,0.3237347155655928
+USA_Housing_log_transformed,Ridge,1,TDLAVOA,Avg. Area House Age,1.9999992664623045
+USA_Housing_log_transformed,Ridge,1,TDLAVOA,Avg. Area Number of Rooms,1.9999893869718928
+USA_Housing_log_transformed,Ridge,1,TDLAVOA,Avg. Area Number of Bedrooms,1.9946797871581081
+USA_Housing_log_transformed,Ridge,1,TDLAVOA,Area Population,1.9999890121979549
+USA_Housing_log_transformed,Ridge,2,PSO,Unnamed: 0,1.123754097154752
+USA_Housing_log_transformed,Ridge,2,PSO,Avg. Area Income,0.5181981608459983
+USA_Housing_log_transformed,Ridge,2,PSO,Avg. Area House Age,0.8531313555373647
+USA_Housing_log_transformed,Ridge,2,PSO,Avg. Area Number of Rooms,0.18758030759588673
+USA_Housing_log_transformed,Ridge,2,PSO,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,Ridge,2,PSO,Area Population,1.9903417272148491
+USA_Housing_log_transformed,Ridge,2,GWO,Unnamed: 0,0.8923702194107843
+USA_Housing_log_transformed,Ridge,2,GWO,Avg. Area Income,0.5198644979584097
+USA_Housing_log_transformed,Ridge,2,GWO,Avg. Area House Age,2.0
+USA_Housing_log_transformed,Ridge,2,GWO,Avg. Area Number of Rooms,0.18747680853678653
+USA_Housing_log_transformed,Ridge,2,GWO,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,Ridge,2,GWO,Area Population,2.0
+USA_Housing_log_transformed,Ridge,2,WOA,Unnamed: 0,1.5820242948566277
+USA_Housing_log_transformed,Ridge,2,WOA,Avg. Area Income,2.0
+USA_Housing_log_transformed,Ridge,2,WOA,Avg. Area House Age,0.6421379276454069
+USA_Housing_log_transformed,Ridge,2,WOA,Avg. Area Number of Rooms,0.1874180472185956
+USA_Housing_log_transformed,Ridge,2,WOA,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,Ridge,2,WOA,Area Population,2.0
+USA_Housing_log_transformed,Ridge,2,TDLAVOA,Unnamed: 0,0.2708420706762681
+USA_Housing_log_transformed,Ridge,2,TDLAVOA,Avg. Area Income,0.7382319081970995
+USA_Housing_log_transformed,Ridge,2,TDLAVOA,Avg. Area House Age,0.5390150219318356
+USA_Housing_log_transformed,Ridge,2,TDLAVOA,Avg. Area Number of Rooms,0.18277250059441438
+USA_Housing_log_transformed,Ridge,2,TDLAVOA,Avg. Area Number of Bedrooms,0.013400313959351609
+USA_Housing_log_transformed,Ridge,2,TDLAVOA,Area Population,1.2399193465673888
+USA_Housing_log_transformed,Ridge,3,PSO,Unnamed: 0,0.05904604747277514
+USA_Housing_log_transformed,Ridge,3,PSO,Avg. Area Income,2.0
+USA_Housing_log_transformed,Ridge,3,PSO,Avg. Area House Age,2.0
+USA_Housing_log_transformed,Ridge,3,PSO,Avg. Area Number of Rooms,2.0
+USA_Housing_log_transformed,Ridge,3,PSO,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,Ridge,3,PSO,Area Population,2.0
+USA_Housing_log_transformed,Ridge,3,GWO,Unnamed: 0,0.06168371424949925
+USA_Housing_log_transformed,Ridge,3,GWO,Avg. Area Income,2.0
+USA_Housing_log_transformed,Ridge,3,GWO,Avg. Area House Age,2.0
+USA_Housing_log_transformed,Ridge,3,GWO,Avg. Area Number of Rooms,2.0
+USA_Housing_log_transformed,Ridge,3,GWO,Avg. Area Number of Bedrooms,0.007974254838796928
+USA_Housing_log_transformed,Ridge,3,GWO,Area Population,2.0
+USA_Housing_log_transformed,Ridge,3,WOA,Unnamed: 0,0.059663701025099394
+USA_Housing_log_transformed,Ridge,3,WOA,Avg. Area Income,2.0
+USA_Housing_log_transformed,Ridge,3,WOA,Avg. Area House Age,2.0
+USA_Housing_log_transformed,Ridge,3,WOA,Avg. Area Number of Rooms,2.0
+USA_Housing_log_transformed,Ridge,3,WOA,Avg. Area Number of Bedrooms,0.0
+USA_Housing_log_transformed,Ridge,3,WOA,Area Population,2.0
+USA_Housing_log_transformed,Ridge,3,TDLAVOA,Unnamed: 0,1.9989744399025002
+USA_Housing_log_transformed,Ridge,3,TDLAVOA,Avg. Area Income,2.0
+USA_Housing_log_transformed,Ridge,3,TDLAVOA,Avg. Area House Age,2.0
+USA_Housing_log_transformed,Ridge,3,TDLAVOA,Avg. Area Number of Rooms,2.0
+USA_Housing_log_transformed,Ridge,3,TDLAVOA,Avg. Area Number of Bedrooms,0.015970332284862224
+USA_Housing_log_transformed,Ridge,3,TDLAVOA,Area Population,2.0
+USA_Housing_log_transformed,Ridge,4,PSO,Unnamed: 0,0.8591670273420893
+USA_Housing_log_transformed,Ridge,4,PSO,Avg. Area Income,1.9413451984296528
+USA_Housing_log_transformed,Ridge,4,PSO,Avg. Area House Age,1.6023706227731664
+USA_Housing_log_transformed,Ridge,4,PSO,Avg. Area Number of Rooms,1.2230607510276346
+USA_Housing_log_transformed,Ridge,4,PSO,Avg. Area Number of Bedrooms,0.6650044598693989
+USA_Housing_log_transformed,Ridge,4,PSO,Area Population,0.09397800616750114
+USA_Housing_log_transformed,Ridge,4,GWO,Unnamed: 0,0.04511488211917849
+USA_Housing_log_transformed,Ridge,4,GWO,Avg. Area Income,2.0
+USA_Housing_log_transformed,Ridge,4,GWO,Avg. Area House Age,1.6051366233325133
+USA_Housing_log_transformed,Ridge,4,GWO,Avg. Area Number of Rooms,1.119668400772474
+USA_Housing_log_transformed,Ridge,4,GWO,Avg. Area Number of Bedrooms,1.0351182536578716
+USA_Housing_log_transformed,Ridge,4,GWO,Area Population,0.09349219325879295
+USA_Housing_log_transformed,Ridge,4,WOA,Unnamed: 0,1.0775017257833526
+USA_Housing_log_transformed,Ridge,4,WOA,Avg. Area Income,0.7321419293523408
+USA_Housing_log_transformed,Ridge,4,WOA,Avg. Area House Age,0.9480195839770871
+USA_Housing_log_transformed,Ridge,4,WOA,Avg. Area Number of Rooms,1.0775057931278191
+USA_Housing_log_transformed,Ridge,4,WOA,Avg. Area Number of Bedrooms,0.2867809976779178
+USA_Housing_log_transformed,Ridge,4,WOA,Area Population,0.09424531136594419
+USA_Housing_log_transformed,Ridge,4,TDLAVOA,Unnamed: 0,1.9750135507371696
+USA_Housing_log_transformed,Ridge,4,TDLAVOA,Avg. Area Income,1.9999438316716922
+USA_Housing_log_transformed,Ridge,4,TDLAVOA,Avg. Area House Age,1.728731562397372
+USA_Housing_log_transformed,Ridge,4,TDLAVOA,Avg. Area Number of Rooms,1.9676863869816303
+USA_Housing_log_transformed,Ridge,4,TDLAVOA,Avg. Area Number of Bedrooms,1.99657203511216
+USA_Housing_log_transformed,Ridge,4,TDLAVOA,Area Population,0.0938055774033478
+california_housing_price_log_transformed,DecisionTree,0,PSO,Unnamed: 0,1.5310030104707302
+california_housing_price_log_transformed,DecisionTree,0,PSO,MedInc,0.07277051044912267
+california_housing_price_log_transformed,DecisionTree,0,PSO,HouseAge,0.0
+california_housing_price_log_transformed,DecisionTree,0,PSO,AveRooms,0.0
+california_housing_price_log_transformed,DecisionTree,0,PSO,AveBedrms,0.0
+california_housing_price_log_transformed,DecisionTree,0,PSO,Population,1.4117686011883384
+california_housing_price_log_transformed,DecisionTree,0,PSO,AveOccup,1.7008741072534113
+california_housing_price_log_transformed,DecisionTree,0,PSO,Latitude,0.8592786337068095
+california_housing_price_log_transformed,DecisionTree,0,PSO,Longitude,1.2122954146687628
+california_housing_price_log_transformed,DecisionTree,0,GWO,Unnamed: 0,6.41446203738017e-05
+california_housing_price_log_transformed,DecisionTree,0,GWO,MedInc,0.5550400838062033
+california_housing_price_log_transformed,DecisionTree,0,GWO,HouseAge,1.4719035287873001
+california_housing_price_log_transformed,DecisionTree,0,GWO,AveRooms,0.0
+california_housing_price_log_transformed,DecisionTree,0,GWO,AveBedrms,1.1552354926344517
+california_housing_price_log_transformed,DecisionTree,0,GWO,Population,0.5150602436738911
+california_housing_price_log_transformed,DecisionTree,0,GWO,AveOccup,0.8912423453872984
+california_housing_price_log_transformed,DecisionTree,0,GWO,Latitude,0.9686795353868921
+california_housing_price_log_transformed,DecisionTree,0,GWO,Longitude,1.5891782668217287
+california_housing_price_log_transformed,DecisionTree,0,WOA,Unnamed: 0,1.2914351574503824
+california_housing_price_log_transformed,DecisionTree,0,WOA,MedInc,1.0904321670456643
+california_housing_price_log_transformed,DecisionTree,0,WOA,HouseAge,1.0745782186121247
+california_housing_price_log_transformed,DecisionTree,0,WOA,AveRooms,1.2451849770463326
+california_housing_price_log_transformed,DecisionTree,0,WOA,AveBedrms,1.3972247801977002
+california_housing_price_log_transformed,DecisionTree,0,WOA,Population,1.4106312651832775
+california_housing_price_log_transformed,DecisionTree,0,WOA,AveOccup,1.1949105908310595
+california_housing_price_log_transformed,DecisionTree,0,WOA,Latitude,0.552548869604521
+california_housing_price_log_transformed,DecisionTree,0,WOA,Longitude,1.3253978053410518
+california_housing_price_log_transformed,DecisionTree,0,TDLAVOA,Unnamed: 0,2.0
+california_housing_price_log_transformed,DecisionTree,0,TDLAVOA,MedInc,1.8555950935319554
+california_housing_price_log_transformed,DecisionTree,0,TDLAVOA,HouseAge,2.0
+california_housing_price_log_transformed,DecisionTree,0,TDLAVOA,AveRooms,0.0
+california_housing_price_log_transformed,DecisionTree,0,TDLAVOA,AveBedrms,1.3745312370860456
+california_housing_price_log_transformed,DecisionTree,0,TDLAVOA,Population,1.2658023144014572
+california_housing_price_log_transformed,DecisionTree,0,TDLAVOA,AveOccup,0.0
+california_housing_price_log_transformed,DecisionTree,0,TDLAVOA,Latitude,0.8075798388107951
+california_housing_price_log_transformed,DecisionTree,0,TDLAVOA,Longitude,1.775863600425779
+california_housing_price_log_transformed,DecisionTree,1,PSO,Unnamed: 0,2.0
+california_housing_price_log_transformed,DecisionTree,1,PSO,MedInc,0.7164967327613908
+california_housing_price_log_transformed,DecisionTree,1,PSO,HouseAge,0.6081673301847484
+california_housing_price_log_transformed,DecisionTree,1,PSO,AveRooms,2.0
+california_housing_price_log_transformed,DecisionTree,1,PSO,AveBedrms,1.4752053592792376
+california_housing_price_log_transformed,DecisionTree,1,PSO,Population,0.0
+california_housing_price_log_transformed,DecisionTree,1,PSO,AveOccup,3.0098033129481163e-06
+california_housing_price_log_transformed,DecisionTree,1,PSO,Latitude,0.09593433686003705
+california_housing_price_log_transformed,DecisionTree,1,PSO,Longitude,1.4429592909920683
+california_housing_price_log_transformed,DecisionTree,1,GWO,Unnamed: 0,0.4829554345227951
+california_housing_price_log_transformed,DecisionTree,1,GWO,MedInc,1.0873666871936758
+california_housing_price_log_transformed,DecisionTree,1,GWO,HouseAge,0.0
+california_housing_price_log_transformed,DecisionTree,1,GWO,AveRooms,0.0
+california_housing_price_log_transformed,DecisionTree,1,GWO,AveBedrms,0.02630597276993965
+california_housing_price_log_transformed,DecisionTree,1,GWO,Population,0.0
+california_housing_price_log_transformed,DecisionTree,1,GWO,AveOccup,0.0
+california_housing_price_log_transformed,DecisionTree,1,GWO,Latitude,1.4454922153710197
+california_housing_price_log_transformed,DecisionTree,1,GWO,Longitude,0.7895021689007455
+california_housing_price_log_transformed,DecisionTree,1,WOA,Unnamed: 0,0.5651703552199732
+california_housing_price_log_transformed,DecisionTree,1,WOA,MedInc,1.451986222311827
+california_housing_price_log_transformed,DecisionTree,1,WOA,HouseAge,0.0
+california_housing_price_log_transformed,DecisionTree,1,WOA,AveRooms,0.0
+california_housing_price_log_transformed,DecisionTree,1,WOA,AveBedrms,0.13847792636476042
+california_housing_price_log_transformed,DecisionTree,1,WOA,Population,0.0
+california_housing_price_log_transformed,DecisionTree,1,WOA,AveOccup,0.0
+california_housing_price_log_transformed,DecisionTree,1,WOA,Latitude,0.5547000055707079
+california_housing_price_log_transformed,DecisionTree,1,WOA,Longitude,0.07955040036642295
+california_housing_price_log_transformed,DecisionTree,1,TDLAVOA,Unnamed: 0,0.027286714876130234
+california_housing_price_log_transformed,DecisionTree,1,TDLAVOA,MedInc,0.0010460193027807907
+california_housing_price_log_transformed,DecisionTree,1,TDLAVOA,HouseAge,2.2516307999462492e-11
+california_housing_price_log_transformed,DecisionTree,1,TDLAVOA,AveRooms,1.6852816097987572e-11
+california_housing_price_log_transformed,DecisionTree,1,TDLAVOA,AveBedrms,3.1776974294636205e-06
+california_housing_price_log_transformed,DecisionTree,1,TDLAVOA,Population,0.0
+california_housing_price_log_transformed,DecisionTree,1,TDLAVOA,AveOccup,7.619510252599261e-07
+california_housing_price_log_transformed,DecisionTree,1,TDLAVOA,Latitude,0.0003984790986627049
+california_housing_price_log_transformed,DecisionTree,1,TDLAVOA,Longitude,0.0101905389669519
+california_housing_price_log_transformed,DecisionTree,2,PSO,Unnamed: 0,1.8011388807247501
+california_housing_price_log_transformed,DecisionTree,2,PSO,MedInc,0.5159766342955562
+california_housing_price_log_transformed,DecisionTree,2,PSO,HouseAge,1.7319563419302013
+california_housing_price_log_transformed,DecisionTree,2,PSO,AveRooms,0.8482620942477064
+california_housing_price_log_transformed,DecisionTree,2,PSO,AveBedrms,0.7293654218335547
+california_housing_price_log_transformed,DecisionTree,2,PSO,Population,0.8611360938649235
+california_housing_price_log_transformed,DecisionTree,2,PSO,AveOccup,1.3891874131703605
+california_housing_price_log_transformed,DecisionTree,2,PSO,Latitude,1.1294034232985397
+california_housing_price_log_transformed,DecisionTree,2,PSO,Longitude,0.8974918116502123
+california_housing_price_log_transformed,DecisionTree,2,GWO,Unnamed: 0,1.4844476382056506
+california_housing_price_log_transformed,DecisionTree,2,GWO,MedInc,1.7369385953556205
+california_housing_price_log_transformed,DecisionTree,2,GWO,HouseAge,0.0
+california_housing_price_log_transformed,DecisionTree,2,GWO,AveRooms,0.2505791678244968
+california_housing_price_log_transformed,DecisionTree,2,GWO,AveBedrms,1.9573523805760054
+california_housing_price_log_transformed,DecisionTree,2,GWO,Population,0.7794396791440327
+california_housing_price_log_transformed,DecisionTree,2,GWO,AveOccup,0.6178776485490728
+california_housing_price_log_transformed,DecisionTree,2,GWO,Latitude,0.11995560499535644
+california_housing_price_log_transformed,DecisionTree,2,GWO,Longitude,0.8164930044445953
+california_housing_price_log_transformed,DecisionTree,2,WOA,Unnamed: 0,0.6503291663784818
+california_housing_price_log_transformed,DecisionTree,2,WOA,MedInc,0.5705714229032484
+california_housing_price_log_transformed,DecisionTree,2,WOA,HouseAge,0.05958446826123362
+california_housing_price_log_transformed,DecisionTree,2,WOA,AveRooms,0.0
+california_housing_price_log_transformed,DecisionTree,2,WOA,AveBedrms,0.06475475284135813
+california_housing_price_log_transformed,DecisionTree,2,WOA,Population,0.0
+california_housing_price_log_transformed,DecisionTree,2,WOA,AveOccup,0.0
+california_housing_price_log_transformed,DecisionTree,2,WOA,Latitude,0.24374469584719127
+california_housing_price_log_transformed,DecisionTree,2,WOA,Longitude,0.36012483101297843
+california_housing_price_log_transformed,DecisionTree,2,TDLAVOA,Unnamed: 0,0.49999291050708683
+california_housing_price_log_transformed,DecisionTree,2,TDLAVOA,MedInc,6.315028745292543e-06
+california_housing_price_log_transformed,DecisionTree,2,TDLAVOA,HouseAge,0.0
+california_housing_price_log_transformed,DecisionTree,2,TDLAVOA,AveRooms,1.0328513245504705
+california_housing_price_log_transformed,DecisionTree,2,TDLAVOA,AveBedrms,0.37906043445556337
+california_housing_price_log_transformed,DecisionTree,2,TDLAVOA,Population,0.34475469236141865
+california_housing_price_log_transformed,DecisionTree,2,TDLAVOA,AveOccup,1.7207421397209108e-06
+california_housing_price_log_transformed,DecisionTree,2,TDLAVOA,Latitude,0.02235309087713737
+california_housing_price_log_transformed,DecisionTree,2,TDLAVOA,Longitude,0.6657448503877688
+california_housing_price_log_transformed,DecisionTree,3,PSO,Unnamed: 0,0.9910720802311165
+california_housing_price_log_transformed,DecisionTree,3,PSO,MedInc,0.0
+california_housing_price_log_transformed,DecisionTree,3,PSO,HouseAge,0.9615965334263713
+california_housing_price_log_transformed,DecisionTree,3,PSO,AveRooms,2.0
+california_housing_price_log_transformed,DecisionTree,3,PSO,AveBedrms,1.6537861033693966
+california_housing_price_log_transformed,DecisionTree,3,PSO,Population,0.0
+california_housing_price_log_transformed,DecisionTree,3,PSO,AveOccup,0.8303140766949907
+california_housing_price_log_transformed,DecisionTree,3,PSO,Latitude,0.18231599830651957
+california_housing_price_log_transformed,DecisionTree,3,PSO,Longitude,2.0
+california_housing_price_log_transformed,DecisionTree,3,GWO,Unnamed: 0,0.012621689710405467
+california_housing_price_log_transformed,DecisionTree,3,GWO,MedInc,0.09433017275138102
+california_housing_price_log_transformed,DecisionTree,3,GWO,HouseAge,0.0
+california_housing_price_log_transformed,DecisionTree,3,GWO,AveRooms,0.0
+california_housing_price_log_transformed,DecisionTree,3,GWO,AveBedrms,0.0
+california_housing_price_log_transformed,DecisionTree,3,GWO,Population,0.0
+california_housing_price_log_transformed,DecisionTree,3,GWO,AveOccup,0.0
+california_housing_price_log_transformed,DecisionTree,3,GWO,Latitude,0.6507060252150725
+california_housing_price_log_transformed,DecisionTree,3,GWO,Longitude,0.5612262113851488
+california_housing_price_log_transformed,DecisionTree,3,WOA,Unnamed: 0,0.030475871151042645
+california_housing_price_log_transformed,DecisionTree,3,WOA,MedInc,0.0035543726872227874
+california_housing_price_log_transformed,DecisionTree,3,WOA,HouseAge,0.19910906171281006
+california_housing_price_log_transformed,DecisionTree,3,WOA,AveRooms,0.0
+california_housing_price_log_transformed,DecisionTree,3,WOA,AveBedrms,0.019711595621212934
+california_housing_price_log_transformed,DecisionTree,3,WOA,Population,1.5159655353851054
+california_housing_price_log_transformed,DecisionTree,3,WOA,AveOccup,0.20492382585846344
+california_housing_price_log_transformed,DecisionTree,3,WOA,Latitude,0.04757419276710028
+california_housing_price_log_transformed,DecisionTree,3,WOA,Longitude,1.555452298272316e-05
+california_housing_price_log_transformed,DecisionTree,3,TDLAVOA,Unnamed: 0,0.9977163420266063
+california_housing_price_log_transformed,DecisionTree,3,TDLAVOA,MedInc,0.00023262205949815928
+california_housing_price_log_transformed,DecisionTree,3,TDLAVOA,HouseAge,1.9947442676496008
+california_housing_price_log_transformed,DecisionTree,3,TDLAVOA,AveRooms,1.7662452942141913
+california_housing_price_log_transformed,DecisionTree,3,TDLAVOA,AveBedrms,1.702036334661091
+california_housing_price_log_transformed,DecisionTree,3,TDLAVOA,Population,0.0010602329585455961
+california_housing_price_log_transformed,DecisionTree,3,TDLAVOA,AveOccup,1.9991492525752224
+california_housing_price_log_transformed,DecisionTree,3,TDLAVOA,Latitude,1.9982148472097092
+california_housing_price_log_transformed,DecisionTree,3,TDLAVOA,Longitude,1.9905172391433994
+california_housing_price_log_transformed,DecisionTree,4,PSO,Unnamed: 0,0.9808148344868094
+california_housing_price_log_transformed,DecisionTree,4,PSO,MedInc,1.4515488327346144
+california_housing_price_log_transformed,DecisionTree,4,PSO,HouseAge,1.623747326150578
+california_housing_price_log_transformed,DecisionTree,4,PSO,AveRooms,0.0
+california_housing_price_log_transformed,DecisionTree,4,PSO,AveBedrms,1.1239174062338604
+california_housing_price_log_transformed,DecisionTree,4,PSO,Population,1.9489533972352382
+california_housing_price_log_transformed,DecisionTree,4,PSO,AveOccup,0.0
+california_housing_price_log_transformed,DecisionTree,4,PSO,Latitude,1.2369288250842176
+california_housing_price_log_transformed,DecisionTree,4,PSO,Longitude,1.2147042071437744
+california_housing_price_log_transformed,DecisionTree,4,GWO,Unnamed: 0,0.8220422761245351
+california_housing_price_log_transformed,DecisionTree,4,GWO,MedInc,1.0178436668540078
+california_housing_price_log_transformed,DecisionTree,4,GWO,HouseAge,0.0
+california_housing_price_log_transformed,DecisionTree,4,GWO,AveRooms,0.42983308502739703
+california_housing_price_log_transformed,DecisionTree,4,GWO,AveBedrms,0.0
+california_housing_price_log_transformed,DecisionTree,4,GWO,Population,0.831402893419012
+california_housing_price_log_transformed,DecisionTree,4,GWO,AveOccup,0.0
+california_housing_price_log_transformed,DecisionTree,4,GWO,Latitude,1.5503003778426745
+california_housing_price_log_transformed,DecisionTree,4,GWO,Longitude,1.2760878767895063
+california_housing_price_log_transformed,DecisionTree,4,WOA,Unnamed: 0,0.11541165703557128
+california_housing_price_log_transformed,DecisionTree,4,WOA,MedInc,0.0
+california_housing_price_log_transformed,DecisionTree,4,WOA,HouseAge,0.0
+california_housing_price_log_transformed,DecisionTree,4,WOA,AveRooms,0.5009712785517823
+california_housing_price_log_transformed,DecisionTree,4,WOA,AveBedrms,0.0
+california_housing_price_log_transformed,DecisionTree,4,WOA,Population,0.2923695318704616
+california_housing_price_log_transformed,DecisionTree,4,WOA,AveOccup,1.0500002581897157
+california_housing_price_log_transformed,DecisionTree,4,WOA,Latitude,1.5760942274652499
+california_housing_price_log_transformed,DecisionTree,4,WOA,Longitude,0.14436637101320215
+california_housing_price_log_transformed,DecisionTree,4,TDLAVOA,Unnamed: 0,0.037322223680496466
+california_housing_price_log_transformed,DecisionTree,4,TDLAVOA,MedInc,2.6086611137889963e-06
+california_housing_price_log_transformed,DecisionTree,4,TDLAVOA,HouseAge,0.0012056887476245815
+california_housing_price_log_transformed,DecisionTree,4,TDLAVOA,AveRooms,0.021314185854894394
+california_housing_price_log_transformed,DecisionTree,4,TDLAVOA,AveBedrms,4.397586316303418e-07
+california_housing_price_log_transformed,DecisionTree,4,TDLAVOA,Population,0.0012499998107768208
+california_housing_price_log_transformed,DecisionTree,4,TDLAVOA,AveOccup,0.0
+california_housing_price_log_transformed,DecisionTree,4,TDLAVOA,Latitude,0.00895798870696286
+california_housing_price_log_transformed,DecisionTree,4,TDLAVOA,Longitude,0.03165190331987219
+california_housing_price_log_transformed,KNN,0,PSO,Unnamed: 0,2.0
+california_housing_price_log_transformed,KNN,0,PSO,MedInc,0.10962250614660493
+california_housing_price_log_transformed,KNN,0,PSO,HouseAge,0.05385538951119378
+california_housing_price_log_transformed,KNN,0,PSO,AveRooms,0.07833594904300885
+california_housing_price_log_transformed,KNN,0,PSO,AveBedrms,0.0
+california_housing_price_log_transformed,KNN,0,PSO,Population,0.0
+california_housing_price_log_transformed,KNN,0,PSO,AveOccup,0.07182655843231862
+california_housing_price_log_transformed,KNN,0,PSO,Latitude,2.0
+california_housing_price_log_transformed,KNN,0,PSO,Longitude,2.0
+california_housing_price_log_transformed,KNN,0,GWO,Unnamed: 0,1.1068508706276836
+california_housing_price_log_transformed,KNN,0,GWO,MedInc,0.07999946941161812
+california_housing_price_log_transformed,KNN,0,GWO,HouseAge,0.051839129016093506
+california_housing_price_log_transformed,KNN,0,GWO,AveRooms,0.06971574466900253
+california_housing_price_log_transformed,KNN,0,GWO,AveBedrms,3.451663471703636e-05
+california_housing_price_log_transformed,KNN,0,GWO,Population,0.0013343362511582958
+california_housing_price_log_transformed,KNN,0,GWO,AveOccup,0.0440403894753763
+california_housing_price_log_transformed,KNN,0,GWO,Latitude,2.0
+california_housing_price_log_transformed,KNN,0,GWO,Longitude,2.0
+california_housing_price_log_transformed,KNN,0,WOA,Unnamed: 0,1.9647676636990603
+california_housing_price_log_transformed,KNN,0,WOA,MedInc,0.04234668686238395
+california_housing_price_log_transformed,KNN,0,WOA,HouseAge,0.015598900107826812
+california_housing_price_log_transformed,KNN,0,WOA,AveRooms,0.03302814164954539
+california_housing_price_log_transformed,KNN,0,WOA,AveBedrms,0.0
+california_housing_price_log_transformed,KNN,0,WOA,Population,0.0
+california_housing_price_log_transformed,KNN,0,WOA,AveOccup,0.02377866577873149
+california_housing_price_log_transformed,KNN,0,WOA,Latitude,0.034300916119500355
+california_housing_price_log_transformed,KNN,0,WOA,Longitude,0.8429525309666871
+california_housing_price_log_transformed,KNN,0,TDLAVOA,Unnamed: 0,0.044783045169984194
+california_housing_price_log_transformed,KNN,0,TDLAVOA,MedInc,0.03536731406305212
+california_housing_price_log_transformed,KNN,0,TDLAVOA,HouseAge,0.02498013663022441
+california_housing_price_log_transformed,KNN,0,TDLAVOA,AveRooms,0.06009949459240506
+california_housing_price_log_transformed,KNN,0,TDLAVOA,AveBedrms,0.014669608306121936
+california_housing_price_log_transformed,KNN,0,TDLAVOA,Population,0.0024057018672855404
+california_housing_price_log_transformed,KNN,0,TDLAVOA,AveOccup,0.05255690156208787
+california_housing_price_log_transformed,KNN,0,TDLAVOA,Latitude,1.4114011239662976
+california_housing_price_log_transformed,KNN,0,TDLAVOA,Longitude,0.6485602289688603
+california_housing_price_log_transformed,KNN,1,PSO,Unnamed: 0,2.0
+california_housing_price_log_transformed,KNN,1,PSO,MedInc,0.06996596191643181
+california_housing_price_log_transformed,KNN,1,PSO,HouseAge,0.0
+california_housing_price_log_transformed,KNN,1,PSO,AveRooms,0.044439721342779966
+california_housing_price_log_transformed,KNN,1,PSO,AveBedrms,0.0
+california_housing_price_log_transformed,KNN,1,PSO,Population,0.0
+california_housing_price_log_transformed,KNN,1,PSO,AveOccup,0.0248249446889435
+california_housing_price_log_transformed,KNN,1,PSO,Latitude,1.7934118499814111
+california_housing_price_log_transformed,KNN,1,PSO,Longitude,1.2714288487621248
+california_housing_price_log_transformed,KNN,1,GWO,Unnamed: 0,2.0
+california_housing_price_log_transformed,KNN,1,GWO,MedInc,0.07544469118767633
+california_housing_price_log_transformed,KNN,1,GWO,HouseAge,0.009029045520159153
+california_housing_price_log_transformed,KNN,1,GWO,AveRooms,0.03825368971240095
+california_housing_price_log_transformed,KNN,1,GWO,AveBedrms,0.004387137093334332
+california_housing_price_log_transformed,KNN,1,GWO,Population,0.0012127452696985676
+california_housing_price_log_transformed,KNN,1,GWO,AveOccup,0.02536042217821628
+california_housing_price_log_transformed,KNN,1,GWO,Latitude,1.7782329068089961
+california_housing_price_log_transformed,KNN,1,GWO,Longitude,1.4084950040212847
+california_housing_price_log_transformed,KNN,1,WOA,Unnamed: 0,1.7571022377849508
+california_housing_price_log_transformed,KNN,1,WOA,MedInc,0.13081242981384616
+california_housing_price_log_transformed,KNN,1,WOA,HouseAge,0.02917792280745503
+california_housing_price_log_transformed,KNN,1,WOA,AveRooms,0.0
+california_housing_price_log_transformed,KNN,1,WOA,AveBedrms,0.0
+california_housing_price_log_transformed,KNN,1,WOA,Population,0.0
+california_housing_price_log_transformed,KNN,1,WOA,AveOccup,0.03354761258350742
+california_housing_price_log_transformed,KNN,1,WOA,Latitude,1.8017655541062176
+california_housing_price_log_transformed,KNN,1,WOA,Longitude,1.8017655541062176
+california_housing_price_log_transformed,KNN,1,TDLAVOA,Unnamed: 0,1.4872845910221852
+california_housing_price_log_transformed,KNN,1,TDLAVOA,MedInc,0.44708311829651526
+california_housing_price_log_transformed,KNN,1,TDLAVOA,HouseAge,0.1679563337038391
+california_housing_price_log_transformed,KNN,1,TDLAVOA,AveRooms,0.7317632197284948
+california_housing_price_log_transformed,KNN,1,TDLAVOA,AveBedrms,0.034903615853766584
+california_housing_price_log_transformed,KNN,1,TDLAVOA,Population,0.08101703823694964
+california_housing_price_log_transformed,KNN,1,TDLAVOA,AveOccup,0.2593492563879351
+california_housing_price_log_transformed,KNN,1,TDLAVOA,Latitude,1.5547091333698937
+california_housing_price_log_transformed,KNN,1,TDLAVOA,Longitude,1.8205745320756468
+california_housing_price_log_transformed,KNN,2,PSO,Unnamed: 0,1.9367425389038748
+california_housing_price_log_transformed,KNN,2,PSO,MedInc,0.01713298040428691
+california_housing_price_log_transformed,KNN,2,PSO,HouseAge,0.0
+california_housing_price_log_transformed,KNN,2,PSO,AveRooms,0.01334024319636261
+california_housing_price_log_transformed,KNN,2,PSO,AveBedrms,0.0
+california_housing_price_log_transformed,KNN,2,PSO,Population,0.0
+california_housing_price_log_transformed,KNN,2,PSO,AveOccup,0.008992511528321685
+california_housing_price_log_transformed,KNN,2,PSO,Latitude,1.6689652838146043
+california_housing_price_log_transformed,KNN,2,PSO,Longitude,0.5962085810583996
+california_housing_price_log_transformed,KNN,2,GWO,Unnamed: 0,1.6860526774091271
+california_housing_price_log_transformed,KNN,2,GWO,MedInc,0.05521738426982987
+california_housing_price_log_transformed,KNN,2,GWO,HouseAge,0.022231562041481235
+california_housing_price_log_transformed,KNN,2,GWO,AveRooms,0.025050509736794836
+california_housing_price_log_transformed,KNN,2,GWO,AveBedrms,0.0009712321462428934
+california_housing_price_log_transformed,KNN,2,GWO,Population,0.010189309884893237
+california_housing_price_log_transformed,KNN,2,GWO,AveOccup,0.02301966861253632
+california_housing_price_log_transformed,KNN,2,GWO,Latitude,2.0
+california_housing_price_log_transformed,KNN,2,GWO,Longitude,1.4838402619539979
+california_housing_price_log_transformed,KNN,2,WOA,Unnamed: 0,9.216284594885741e-05
+california_housing_price_log_transformed,KNN,2,WOA,MedInc,1.4935645733069765e-06
+california_housing_price_log_transformed,KNN,2,WOA,HouseAge,0.0
+california_housing_price_log_transformed,KNN,2,WOA,AveRooms,4.7378774352325606e-07
+california_housing_price_log_transformed,KNN,2,WOA,AveBedrms,8.242363530978861e-08
+california_housing_price_log_transformed,KNN,2,WOA,Population,0.0
+california_housing_price_log_transformed,KNN,2,WOA,AveOccup,0.0
+california_housing_price_log_transformed,KNN,2,WOA,Latitude,8.574984455062537e-05
+california_housing_price_log_transformed,KNN,2,WOA,Longitude,8.756718532978869e-05
+california_housing_price_log_transformed,KNN,2,TDLAVOA,Unnamed: 0,0.05417067966522549
+california_housing_price_log_transformed,KNN,2,TDLAVOA,MedInc,0.03598397852506984
+california_housing_price_log_transformed,KNN,2,TDLAVOA,HouseAge,0.015201388483299634
+california_housing_price_log_transformed,KNN,2,TDLAVOA,AveRooms,0.04148838498820734
+california_housing_price_log_transformed,KNN,2,TDLAVOA,AveBedrms,0.00047414739399429104
+california_housing_price_log_transformed,KNN,2,TDLAVOA,Population,0.005696740473694747
+california_housing_price_log_transformed,KNN,2,TDLAVOA,AveOccup,0.012705840458129527
+california_housing_price_log_transformed,KNN,2,TDLAVOA,Latitude,1.9971908991430727
+california_housing_price_log_transformed,KNN,2,TDLAVOA,Longitude,1.9953014648617735
+california_housing_price_log_transformed,KNN,3,PSO,Unnamed: 0,0.8732549105433626
+california_housing_price_log_transformed,KNN,3,PSO,MedInc,0.04383565488441685
+california_housing_price_log_transformed,KNN,3,PSO,HouseAge,0.0
+california_housing_price_log_transformed,KNN,3,PSO,AveRooms,0.023871190519083235
+california_housing_price_log_transformed,KNN,3,PSO,AveBedrms,0.0
+california_housing_price_log_transformed,KNN,3,PSO,Population,0.0
+california_housing_price_log_transformed,KNN,3,PSO,AveOccup,0.01095324143868396
+california_housing_price_log_transformed,KNN,3,PSO,Latitude,2.0
+california_housing_price_log_transformed,KNN,3,PSO,Longitude,2.0
+california_housing_price_log_transformed,KNN,3,GWO,Unnamed: 0,0.0004484859097452657
+california_housing_price_log_transformed,KNN,3,GWO,MedInc,0.018639378924618085
+california_housing_price_log_transformed,KNN,3,GWO,HouseAge,0.008952286487499496
+california_housing_price_log_transformed,KNN,3,GWO,AveRooms,0.02665563662844279
+california_housing_price_log_transformed,KNN,3,GWO,AveBedrms,3.241467953322983e-07
+california_housing_price_log_transformed,KNN,3,GWO,Population,5.9694497566199676e-05
+california_housing_price_log_transformed,KNN,3,GWO,AveOccup,0.011439282439378829
+california_housing_price_log_transformed,KNN,3,GWO,Latitude,2.0
+california_housing_price_log_transformed,KNN,3,GWO,Longitude,1.2111807420054022
+california_housing_price_log_transformed,KNN,3,WOA,Unnamed: 0,1.261049452253966
+california_housing_price_log_transformed,KNN,3,WOA,MedInc,0.018277916054772542
+california_housing_price_log_transformed,KNN,3,WOA,HouseAge,0.009432173178674412
+california_housing_price_log_transformed,KNN,3,WOA,AveRooms,0.023963003715848655
+california_housing_price_log_transformed,KNN,3,WOA,AveBedrms,0.0
+california_housing_price_log_transformed,KNN,3,WOA,Population,2.4698793341028307e-06
+california_housing_price_log_transformed,KNN,3,WOA,AveOccup,0.015762956266780512
+california_housing_price_log_transformed,KNN,3,WOA,Latitude,0.899294449961244
+california_housing_price_log_transformed,KNN,3,WOA,Longitude,0.12550228143532982
+california_housing_price_log_transformed,KNN,3,TDLAVOA,Unnamed: 0,0.44975048793669575
+california_housing_price_log_transformed,KNN,3,TDLAVOA,MedInc,0.05004452176562223
+california_housing_price_log_transformed,KNN,3,TDLAVOA,HouseAge,0.024356888657404877
+california_housing_price_log_transformed,KNN,3,TDLAVOA,AveRooms,0.05322914084139292
+california_housing_price_log_transformed,KNN,3,TDLAVOA,AveBedrms,0.006078338211030019
+california_housing_price_log_transformed,KNN,3,TDLAVOA,Population,0.015876734912793313
+california_housing_price_log_transformed,KNN,3,TDLAVOA,AveOccup,0.01648111583848559
+california_housing_price_log_transformed,KNN,3,TDLAVOA,Latitude,1.9729909302699014
+california_housing_price_log_transformed,KNN,3,TDLAVOA,Longitude,1.9940376211319641
+california_housing_price_log_transformed,KNN,4,PSO,Unnamed: 0,1.0651998437478534
+california_housing_price_log_transformed,KNN,4,PSO,MedInc,0.023786675472335924
+california_housing_price_log_transformed,KNN,4,PSO,HouseAge,0.028833399747834318
+california_housing_price_log_transformed,KNN,4,PSO,AveRooms,0.03731883762999813
+california_housing_price_log_transformed,KNN,4,PSO,AveBedrms,0.0
+california_housing_price_log_transformed,KNN,4,PSO,Population,0.0
+california_housing_price_log_transformed,KNN,4,PSO,AveOccup,0.014640966601702225
+california_housing_price_log_transformed,KNN,4,PSO,Latitude,2.0
+california_housing_price_log_transformed,KNN,4,PSO,Longitude,2.0
+california_housing_price_log_transformed,KNN,4,GWO,Unnamed: 0,0.013723495404087314
+california_housing_price_log_transformed,KNN,4,GWO,MedInc,0.014911499920027188
+california_housing_price_log_transformed,KNN,4,GWO,HouseAge,0.005767980998846922
+california_housing_price_log_transformed,KNN,4,GWO,AveRooms,0.021689158635625455
+california_housing_price_log_transformed,KNN,4,GWO,AveBedrms,0.0
+california_housing_price_log_transformed,KNN,4,GWO,Population,3.1754934774552924e-05
+california_housing_price_log_transformed,KNN,4,GWO,AveOccup,0.010733173838324646
+california_housing_price_log_transformed,KNN,4,GWO,Latitude,1.694850057185346
+california_housing_price_log_transformed,KNN,4,GWO,Longitude,1.2363771897172888
+california_housing_price_log_transformed,KNN,4,WOA,Unnamed: 0,0.021528300541073214
+california_housing_price_log_transformed,KNN,4,WOA,MedInc,0.00010161617936819579
+california_housing_price_log_transformed,KNN,4,WOA,HouseAge,5.389983268794368e-05
+california_housing_price_log_transformed,KNN,4,WOA,AveRooms,9.474829961065583e-05
+california_housing_price_log_transformed,KNN,4,WOA,AveBedrms,6.8707824181770865e-06
+california_housing_price_log_transformed,KNN,4,WOA,Population,0.0
+california_housing_price_log_transformed,KNN,4,WOA,AveOccup,7.242356442561532e-05
+california_housing_price_log_transformed,KNN,4,WOA,Latitude,0.00012314957093359795
+california_housing_price_log_transformed,KNN,4,WOA,Longitude,0.0025681931852370443
+california_housing_price_log_transformed,KNN,4,TDLAVOA,Unnamed: 0,0.950926470523364
+california_housing_price_log_transformed,KNN,4,TDLAVOA,MedInc,0.07236331791421155
+california_housing_price_log_transformed,KNN,4,TDLAVOA,HouseAge,0.387063759200072
+california_housing_price_log_transformed,KNN,4,TDLAVOA,AveRooms,0.28686971254486365
+california_housing_price_log_transformed,KNN,4,TDLAVOA,AveBedrms,0.011235086363413107
+california_housing_price_log_transformed,KNN,4,TDLAVOA,Population,0.07452696002755467
+california_housing_price_log_transformed,KNN,4,TDLAVOA,AveOccup,0.09393598747834633
+california_housing_price_log_transformed,KNN,4,TDLAVOA,Latitude,1.3775222784455872
+california_housing_price_log_transformed,KNN,4,TDLAVOA,Longitude,1.2201665537548503
+california_housing_price_log_transformed,Lasso,0,PSO,Unnamed: 0,1.4248769793603784
+california_housing_price_log_transformed,Lasso,0,PSO,MedInc,2.0
+california_housing_price_log_transformed,Lasso,0,PSO,HouseAge,0.9141272503141489
+california_housing_price_log_transformed,Lasso,0,PSO,AveRooms,2.0
+california_housing_price_log_transformed,Lasso,0,PSO,AveBedrms,0.0030586935028877865
+california_housing_price_log_transformed,Lasso,0,PSO,Population,0.5483370430229777
+california_housing_price_log_transformed,Lasso,0,PSO,AveOccup,1.4442020794473782
+california_housing_price_log_transformed,Lasso,0,PSO,Latitude,1.3977449792621919
+california_housing_price_log_transformed,Lasso,0,PSO,Longitude,0.9637766586381054
+california_housing_price_log_transformed,Lasso,0,GWO,Unnamed: 0,0.3569569629617167
+california_housing_price_log_transformed,Lasso,0,GWO,MedInc,1.9308375820645718
+california_housing_price_log_transformed,Lasso,0,GWO,HouseAge,1.330730335722022
+california_housing_price_log_transformed,Lasso,0,GWO,AveRooms,2.0
+california_housing_price_log_transformed,Lasso,0,GWO,AveBedrms,0.0031697299538823004
+california_housing_price_log_transformed,Lasso,0,GWO,Population,2.0
+california_housing_price_log_transformed,Lasso,0,GWO,AveOccup,2.0
+california_housing_price_log_transformed,Lasso,0,GWO,Latitude,2.0
+california_housing_price_log_transformed,Lasso,0,GWO,Longitude,2.0
+california_housing_price_log_transformed,Lasso,0,WOA,Unnamed: 0,1.631229659119481
+california_housing_price_log_transformed,Lasso,0,WOA,MedInc,2.0
+california_housing_price_log_transformed,Lasso,0,WOA,HouseAge,2.0
+california_housing_price_log_transformed,Lasso,0,WOA,AveRooms,2.0
+california_housing_price_log_transformed,Lasso,0,WOA,AveBedrms,0.0031192843374004435
+california_housing_price_log_transformed,Lasso,0,WOA,Population,2.0
+california_housing_price_log_transformed,Lasso,0,WOA,AveOccup,2.0
+california_housing_price_log_transformed,Lasso,0,WOA,Latitude,2.0
+california_housing_price_log_transformed,Lasso,0,WOA,Longitude,2.0
+california_housing_price_log_transformed,Lasso,0,TDLAVOA,Unnamed: 0,0.6581720784406405
+california_housing_price_log_transformed,Lasso,0,TDLAVOA,MedInc,1.999999817281202
+california_housing_price_log_transformed,Lasso,0,TDLAVOA,HouseAge,0.44587842001907946
+california_housing_price_log_transformed,Lasso,0,TDLAVOA,AveRooms,1.9999998257427287
+california_housing_price_log_transformed,Lasso,0,TDLAVOA,AveBedrms,0.0031923080392002685
+california_housing_price_log_transformed,Lasso,0,TDLAVOA,Population,1.999994568046638
+california_housing_price_log_transformed,Lasso,0,TDLAVOA,AveOccup,1.9999997956897855
+california_housing_price_log_transformed,Lasso,0,TDLAVOA,Latitude,1.9992837895203996
+california_housing_price_log_transformed,Lasso,0,TDLAVOA,Longitude,1.9999997530500815
+california_housing_price_log_transformed,Lasso,1,PSO,Unnamed: 0,0.15386128774577118
+california_housing_price_log_transformed,Lasso,1,PSO,MedInc,0.020833333838979527
+california_housing_price_log_transformed,Lasso,1,PSO,HouseAge,1.3132085949013645
+california_housing_price_log_transformed,Lasso,1,PSO,AveRooms,0.01148088613601939
+california_housing_price_log_transformed,Lasso,1,PSO,AveBedrms,1.3144235826290813
+california_housing_price_log_transformed,Lasso,1,PSO,Population,0.0
+california_housing_price_log_transformed,Lasso,1,PSO,AveOccup,0.001579787460014497
+california_housing_price_log_transformed,Lasso,1,PSO,Latitude,1.5739347016874023
+california_housing_price_log_transformed,Lasso,1,PSO,Longitude,1.748595522109145
+california_housing_price_log_transformed,Lasso,1,GWO,Unnamed: 0,1.832076547626757
+california_housing_price_log_transformed,Lasso,1,GWO,MedInc,0.9776314100952573
+california_housing_price_log_transformed,Lasso,1,GWO,HouseAge,0.5647661166916161
+california_housing_price_log_transformed,Lasso,1,GWO,AveRooms,0.007786322698821703
+california_housing_price_log_transformed,Lasso,1,GWO,AveBedrms,0.010564604171491616
+california_housing_price_log_transformed,Lasso,1,GWO,Population,0.0
+california_housing_price_log_transformed,Lasso,1,GWO,AveOccup,0.0016370751749335123
+california_housing_price_log_transformed,Lasso,1,GWO,Latitude,0.04241891124632019
+california_housing_price_log_transformed,Lasso,1,GWO,Longitude,0.31263796334364685
+california_housing_price_log_transformed,Lasso,1,WOA,Unnamed: 0,0.29472832619114914
+california_housing_price_log_transformed,Lasso,1,WOA,MedInc,0.6946663581765556
+california_housing_price_log_transformed,Lasso,1,WOA,HouseAge,0.7333338984137512
+california_housing_price_log_transformed,Lasso,1,WOA,AveRooms,0.46482357568375804
+california_housing_price_log_transformed,Lasso,1,WOA,AveBedrms,0.04013752947555286
+california_housing_price_log_transformed,Lasso,1,WOA,Population,0.5446733055190234
+california_housing_price_log_transformed,Lasso,1,WOA,AveOccup,0.001626401220434088
+california_housing_price_log_transformed,Lasso,1,WOA,Latitude,0.21086689114438842
+california_housing_price_log_transformed,Lasso,1,WOA,Longitude,0.2367384755539952
+california_housing_price_log_transformed,Lasso,1,TDLAVOA,Unnamed: 0,0.6969107253634464
+california_housing_price_log_transformed,Lasso,1,TDLAVOA,MedInc,1.4516342244334335
+california_housing_price_log_transformed,Lasso,1,TDLAVOA,HouseAge,0.4175182104069084
+california_housing_price_log_transformed,Lasso,1,TDLAVOA,AveRooms,0.07079548932003955
+california_housing_price_log_transformed,Lasso,1,TDLAVOA,AveBedrms,0.0029126151223180445
+california_housing_price_log_transformed,Lasso,1,TDLAVOA,Population,0.0001878289485043879
+california_housing_price_log_transformed,Lasso,1,TDLAVOA,AveOccup,0.001655504622963998
+california_housing_price_log_transformed,Lasso,1,TDLAVOA,Latitude,0.67986712249025
+california_housing_price_log_transformed,Lasso,1,TDLAVOA,Longitude,1.2454729552271304
+california_housing_price_log_transformed,Lasso,2,PSO,Unnamed: 0,1.7975301630026586
+california_housing_price_log_transformed,Lasso,2,PSO,MedInc,0.050397074932035185
+california_housing_price_log_transformed,Lasso,2,PSO,HouseAge,2.0
+california_housing_price_log_transformed,Lasso,2,PSO,AveRooms,1.2234739988535217
+california_housing_price_log_transformed,Lasso,2,PSO,AveBedrms,2.0
+california_housing_price_log_transformed,Lasso,2,PSO,Population,2.0
+california_housing_price_log_transformed,Lasso,2,PSO,AveOccup,2.0
+california_housing_price_log_transformed,Lasso,2,PSO,Latitude,2.0
+california_housing_price_log_transformed,Lasso,2,PSO,Longitude,2.0
+california_housing_price_log_transformed,Lasso,2,GWO,Unnamed: 0,1.106388501572546
+california_housing_price_log_transformed,Lasso,2,GWO,MedInc,0.05083911455319109
+california_housing_price_log_transformed,Lasso,2,GWO,HouseAge,1.9131008043146653
+california_housing_price_log_transformed,Lasso,2,GWO,AveRooms,1.227234823011862
+california_housing_price_log_transformed,Lasso,2,GWO,AveBedrms,2.0
+california_housing_price_log_transformed,Lasso,2,GWO,Population,2.0
+california_housing_price_log_transformed,Lasso,2,GWO,AveOccup,1.7095121349934175
+california_housing_price_log_transformed,Lasso,2,GWO,Latitude,2.0
+california_housing_price_log_transformed,Lasso,2,GWO,Longitude,2.0
+california_housing_price_log_transformed,Lasso,2,WOA,Unnamed: 0,2.0
+california_housing_price_log_transformed,Lasso,2,WOA,MedInc,0.05358694608600831
+california_housing_price_log_transformed,Lasso,2,WOA,HouseAge,2.0
+california_housing_price_log_transformed,Lasso,2,WOA,AveRooms,1.5052189106195242
+california_housing_price_log_transformed,Lasso,2,WOA,AveBedrms,2.0
+california_housing_price_log_transformed,Lasso,2,WOA,Population,2.0
+california_housing_price_log_transformed,Lasso,2,WOA,AveOccup,1.995052263327981
+california_housing_price_log_transformed,Lasso,2,WOA,Latitude,2.0
+california_housing_price_log_transformed,Lasso,2,WOA,Longitude,2.0
+california_housing_price_log_transformed,Lasso,2,TDLAVOA,Unnamed: 0,2.0
+california_housing_price_log_transformed,Lasso,2,TDLAVOA,MedInc,2.0
+california_housing_price_log_transformed,Lasso,2,TDLAVOA,HouseAge,2.0
+california_housing_price_log_transformed,Lasso,2,TDLAVOA,AveRooms,2.0
+california_housing_price_log_transformed,Lasso,2,TDLAVOA,AveBedrms,2.0
+california_housing_price_log_transformed,Lasso,2,TDLAVOA,Population,2.0
+california_housing_price_log_transformed,Lasso,2,TDLAVOA,AveOccup,2.0
+california_housing_price_log_transformed,Lasso,2,TDLAVOA,Latitude,2.0
+california_housing_price_log_transformed,Lasso,2,TDLAVOA,Longitude,2.0
+california_housing_price_log_transformed,Lasso,3,PSO,Unnamed: 0,1.187675705247929
+california_housing_price_log_transformed,Lasso,3,PSO,MedInc,0.9916611506938356
+california_housing_price_log_transformed,Lasso,3,PSO,HouseAge,1.1580274395524834
+california_housing_price_log_transformed,Lasso,3,PSO,AveRooms,0.8047917958104321
+california_housing_price_log_transformed,Lasso,3,PSO,AveBedrms,0.0013831719529538886
+california_housing_price_log_transformed,Lasso,3,PSO,Population,1.3760306902140815
+california_housing_price_log_transformed,Lasso,3,PSO,AveOccup,0.5266142053289875
+california_housing_price_log_transformed,Lasso,3,PSO,Latitude,1.1753879918321701
+california_housing_price_log_transformed,Lasso,3,PSO,Longitude,0.9801060865487555
+california_housing_price_log_transformed,Lasso,3,GWO,Unnamed: 0,1.2890935293048191
+california_housing_price_log_transformed,Lasso,3,GWO,MedInc,1.788921894789295
+california_housing_price_log_transformed,Lasso,3,GWO,HouseAge,1.5538293284166993
+california_housing_price_log_transformed,Lasso,3,GWO,AveRooms,0.006568647306645323
+california_housing_price_log_transformed,Lasso,3,GWO,AveBedrms,0.01923571966074304
+california_housing_price_log_transformed,Lasso,3,GWO,Population,1.4841874375189636
+california_housing_price_log_transformed,Lasso,3,GWO,AveOccup,0.704976799088617
+california_housing_price_log_transformed,Lasso,3,GWO,Latitude,0.1223613727420763
+california_housing_price_log_transformed,Lasso,3,GWO,Longitude,0.06509564655180623
+california_housing_price_log_transformed,Lasso,3,WOA,Unnamed: 0,0.6067471910509133
+california_housing_price_log_transformed,Lasso,3,WOA,MedInc,1.6919129145585807
+california_housing_price_log_transformed,Lasso,3,WOA,HouseAge,0.14722301002487326
+california_housing_price_log_transformed,Lasso,3,WOA,AveRooms,0.005403392814904225
+california_housing_price_log_transformed,Lasso,3,WOA,AveBedrms,0.6994219495183424
+california_housing_price_log_transformed,Lasso,3,WOA,Population,0.46168788491167895
+california_housing_price_log_transformed,Lasso,3,WOA,AveOccup,0.4437086450570242
+california_housing_price_log_transformed,Lasso,3,WOA,Latitude,0.6922216581294974
+california_housing_price_log_transformed,Lasso,3,WOA,Longitude,0.03416837090856654
+california_housing_price_log_transformed,Lasso,3,TDLAVOA,Unnamed: 0,0.9833217977854755
+california_housing_price_log_transformed,Lasso,3,TDLAVOA,MedInc,1.9843603531186562
+california_housing_price_log_transformed,Lasso,3,TDLAVOA,HouseAge,2.0
+california_housing_price_log_transformed,Lasso,3,TDLAVOA,AveRooms,1.9992435442180572
+california_housing_price_log_transformed,Lasso,3,TDLAVOA,AveBedrms,0.0014408280686489213
+california_housing_price_log_transformed,Lasso,3,TDLAVOA,Population,1.7743491876213684
+california_housing_price_log_transformed,Lasso,3,TDLAVOA,AveOccup,1.9997214602079154
+california_housing_price_log_transformed,Lasso,3,TDLAVOA,Latitude,1.6563275389492544
+california_housing_price_log_transformed,Lasso,3,TDLAVOA,Longitude,1.744575894514214
+california_housing_price_log_transformed,Lasso,4,PSO,Unnamed: 0,1.4003113829807052
+california_housing_price_log_transformed,Lasso,4,PSO,MedInc,0.006987593949431751
+california_housing_price_log_transformed,Lasso,4,PSO,HouseAge,1.007942844688102
+california_housing_price_log_transformed,Lasso,4,PSO,AveRooms,1.4248861346533115
+california_housing_price_log_transformed,Lasso,4,PSO,AveBedrms,2.0
+california_housing_price_log_transformed,Lasso,4,PSO,Population,1.4633731734669329
+california_housing_price_log_transformed,Lasso,4,PSO,AveOccup,0.9757081498554774
+california_housing_price_log_transformed,Lasso,4,PSO,Latitude,1.5802386907528234
+california_housing_price_log_transformed,Lasso,4,PSO,Longitude,0.049007549816163364
+california_housing_price_log_transformed,Lasso,4,GWO,Unnamed: 0,2.0
+california_housing_price_log_transformed,Lasso,4,GWO,MedInc,0.007351058148966104
+california_housing_price_log_transformed,Lasso,4,GWO,HouseAge,0.018926359744812146
+california_housing_price_log_transformed,Lasso,4,GWO,AveRooms,1.2722722236464357
+california_housing_price_log_transformed,Lasso,4,GWO,AveBedrms,0.6169613155401117
+california_housing_price_log_transformed,Lasso,4,GWO,Population,1.0702978509841052
+california_housing_price_log_transformed,Lasso,4,GWO,AveOccup,2.0
+california_housing_price_log_transformed,Lasso,4,GWO,Latitude,1.684184885184168
+california_housing_price_log_transformed,Lasso,4,GWO,Longitude,0.04281009864347
+california_housing_price_log_transformed,Lasso,4,WOA,Unnamed: 0,0.51852775270434
+california_housing_price_log_transformed,Lasso,4,WOA,MedInc,0.007678525274504545
+california_housing_price_log_transformed,Lasso,4,WOA,HouseAge,0.25859811809464134
+california_housing_price_log_transformed,Lasso,4,WOA,AveRooms,0.18505820793604852
+california_housing_price_log_transformed,Lasso,4,WOA,AveBedrms,0.11020788977043539
+california_housing_price_log_transformed,Lasso,4,WOA,Population,0.07662612615079535
+california_housing_price_log_transformed,Lasso,4,WOA,AveOccup,0.19008156566591683
+california_housing_price_log_transformed,Lasso,4,WOA,Latitude,0.4534497320316771
+california_housing_price_log_transformed,Lasso,4,WOA,Longitude,0.07904661009083097
+california_housing_price_log_transformed,Lasso,4,TDLAVOA,Unnamed: 0,1.9580890959675121
+california_housing_price_log_transformed,Lasso,4,TDLAVOA,MedInc,0.008523019671635683
+california_housing_price_log_transformed,Lasso,4,TDLAVOA,HouseAge,1.6580396318288755
+california_housing_price_log_transformed,Lasso,4,TDLAVOA,AveRooms,0.2545136028908221
+california_housing_price_log_transformed,Lasso,4,TDLAVOA,AveBedrms,1.9755852756063108
+california_housing_price_log_transformed,Lasso,4,TDLAVOA,Population,1.4361709418131197
+california_housing_price_log_transformed,Lasso,4,TDLAVOA,AveOccup,0.4195457863278725
+california_housing_price_log_transformed,Lasso,4,TDLAVOA,Latitude,1.9865462064556456
+california_housing_price_log_transformed,Lasso,4,TDLAVOA,Longitude,0.42058027185395874
+california_housing_price_log_transformed,NystroemRidge,0,PSO,Unnamed: 0,2.0
+california_housing_price_log_transformed,NystroemRidge,0,PSO,MedInc,1.273596150723001
+california_housing_price_log_transformed,NystroemRidge,0,PSO,HouseAge,0.5857567888248897
+california_housing_price_log_transformed,NystroemRidge,0,PSO,AveRooms,0.3342235794645787
+california_housing_price_log_transformed,NystroemRidge,0,PSO,AveBedrms,0.0
+california_housing_price_log_transformed,NystroemRidge,0,PSO,Population,0.0
+california_housing_price_log_transformed,NystroemRidge,0,PSO,AveOccup,0.6026308343614213
+california_housing_price_log_transformed,NystroemRidge,0,PSO,Latitude,2.0
+california_housing_price_log_transformed,NystroemRidge,0,PSO,Longitude,2.0
+california_housing_price_log_transformed,NystroemRidge,0,GWO,Unnamed: 0,2.0
+california_housing_price_log_transformed,NystroemRidge,0,GWO,MedInc,1.3901055877856219
+california_housing_price_log_transformed,NystroemRidge,0,GWO,HouseAge,0.3786774342234261
+california_housing_price_log_transformed,NystroemRidge,0,GWO,AveRooms,0.2119667286812267
+california_housing_price_log_transformed,NystroemRidge,0,GWO,AveBedrms,0.002565764610417409
+california_housing_price_log_transformed,NystroemRidge,0,GWO,Population,0.05005740553323393
+california_housing_price_log_transformed,NystroemRidge,0,GWO,AveOccup,0.6187705251480811
+california_housing_price_log_transformed,NystroemRidge,0,GWO,Latitude,2.0
+california_housing_price_log_transformed,NystroemRidge,0,GWO,Longitude,1.9929336845311332
+california_housing_price_log_transformed,NystroemRidge,0,WOA,Unnamed: 0,1.4789195890642608
+california_housing_price_log_transformed,NystroemRidge,0,WOA,MedInc,1.1153673748583675
+california_housing_price_log_transformed,NystroemRidge,0,WOA,HouseAge,0.6376772728031354
+california_housing_price_log_transformed,NystroemRidge,0,WOA,AveRooms,1.1000373861587036
+california_housing_price_log_transformed,NystroemRidge,0,WOA,AveBedrms,0.0862236145866577
+california_housing_price_log_transformed,NystroemRidge,0,WOA,Population,0.036075166043676866
+california_housing_price_log_transformed,NystroemRidge,0,WOA,AveOccup,1.1659882910603423
+california_housing_price_log_transformed,NystroemRidge,0,WOA,Latitude,1.159544754954449
+california_housing_price_log_transformed,NystroemRidge,0,WOA,Longitude,1.1426647989637668
+california_housing_price_log_transformed,NystroemRidge,0,TDLAVOA,Unnamed: 0,1.5902518333321911
+california_housing_price_log_transformed,NystroemRidge,0,TDLAVOA,MedInc,1.379844049224274
+california_housing_price_log_transformed,NystroemRidge,0,TDLAVOA,HouseAge,1.5941903681953857
+california_housing_price_log_transformed,NystroemRidge,0,TDLAVOA,AveRooms,0.41329264600059684
+california_housing_price_log_transformed,NystroemRidge,0,TDLAVOA,AveBedrms,0.08198406822656955
+california_housing_price_log_transformed,NystroemRidge,0,TDLAVOA,Population,0.02788755027937515
+california_housing_price_log_transformed,NystroemRidge,0,TDLAVOA,AveOccup,0.816406675619581
+california_housing_price_log_transformed,NystroemRidge,0,TDLAVOA,Latitude,1.9963380742509966
+california_housing_price_log_transformed,NystroemRidge,0,TDLAVOA,Longitude,1.97970220002331
+california_housing_price_log_transformed,NystroemRidge,1,PSO,Unnamed: 0,2.0
+california_housing_price_log_transformed,NystroemRidge,1,PSO,MedInc,1.6289365743461985
+california_housing_price_log_transformed,NystroemRidge,1,PSO,HouseAge,0.21394959262077637
+california_housing_price_log_transformed,NystroemRidge,1,PSO,AveRooms,0.09437847117532788
+california_housing_price_log_transformed,NystroemRidge,1,PSO,AveBedrms,0.048064110561957474
+california_housing_price_log_transformed,NystroemRidge,1,PSO,Population,0.011887490312212572
+california_housing_price_log_transformed,NystroemRidge,1,PSO,AveOccup,1.0574667734262602
+california_housing_price_log_transformed,NystroemRidge,1,PSO,Latitude,2.0
+california_housing_price_log_transformed,NystroemRidge,1,PSO,Longitude,2.0
+california_housing_price_log_transformed,NystroemRidge,1,GWO,Unnamed: 0,2.0
+california_housing_price_log_transformed,NystroemRidge,1,GWO,MedInc,1.5618476734679134
+california_housing_price_log_transformed,NystroemRidge,1,GWO,HouseAge,0.11505570089772321
+california_housing_price_log_transformed,NystroemRidge,1,GWO,AveRooms,0.06841219568735014
+california_housing_price_log_transformed,NystroemRidge,1,GWO,AveBedrms,0.04388735197499822
+california_housing_price_log_transformed,NystroemRidge,1,GWO,Population,0.013924901144388477
+california_housing_price_log_transformed,NystroemRidge,1,GWO,AveOccup,1.0715373008383835
+california_housing_price_log_transformed,NystroemRidge,1,GWO,Latitude,2.0
+california_housing_price_log_transformed,NystroemRidge,1,GWO,Longitude,2.0
+california_housing_price_log_transformed,NystroemRidge,1,WOA,Unnamed: 0,0.07957106542225664
+california_housing_price_log_transformed,NystroemRidge,1,WOA,MedInc,1.9842389759092751
+california_housing_price_log_transformed,NystroemRidge,1,WOA,HouseAge,0.09315543607081357
+california_housing_price_log_transformed,NystroemRidge,1,WOA,AveRooms,0.17291818408543938
+california_housing_price_log_transformed,NystroemRidge,1,WOA,AveBedrms,0.0
+california_housing_price_log_transformed,NystroemRidge,1,WOA,Population,0.3160473251436064
+california_housing_price_log_transformed,NystroemRidge,1,WOA,AveOccup,1.2909510740789747
+california_housing_price_log_transformed,NystroemRidge,1,WOA,Latitude,2.0
+california_housing_price_log_transformed,NystroemRidge,1,WOA,Longitude,2.0
+california_housing_price_log_transformed,NystroemRidge,1,TDLAVOA,Unnamed: 0,1.5001662311210682
+california_housing_price_log_transformed,NystroemRidge,1,TDLAVOA,MedInc,1.4906012468132328
+california_housing_price_log_transformed,NystroemRidge,1,TDLAVOA,HouseAge,0.23885356596365015
+california_housing_price_log_transformed,NystroemRidge,1,TDLAVOA,AveRooms,0.22187829455616936
+california_housing_price_log_transformed,NystroemRidge,1,TDLAVOA,AveBedrms,0.04539496865750405
+california_housing_price_log_transformed,NystroemRidge,1,TDLAVOA,Population,0.5005360602037047
+california_housing_price_log_transformed,NystroemRidge,1,TDLAVOA,AveOccup,1.3033442150027326
+california_housing_price_log_transformed,NystroemRidge,1,TDLAVOA,Latitude,1.3508043275251134
+california_housing_price_log_transformed,NystroemRidge,1,TDLAVOA,Longitude,1.532949047766553
+california_housing_price_log_transformed,NystroemRidge,2,PSO,Unnamed: 0,1.6298945792849622
+california_housing_price_log_transformed,NystroemRidge,2,PSO,MedInc,2.0
+california_housing_price_log_transformed,NystroemRidge,2,PSO,HouseAge,0.3696713625179172
+california_housing_price_log_transformed,NystroemRidge,2,PSO,AveRooms,0.2143841281408344
+california_housing_price_log_transformed,NystroemRidge,2,PSO,AveBedrms,0.22604284931313257
+california_housing_price_log_transformed,NystroemRidge,2,PSO,Population,0.3246530576646296
+california_housing_price_log_transformed,NystroemRidge,2,PSO,AveOccup,1.0140626729969755
+california_housing_price_log_transformed,NystroemRidge,2,PSO,Latitude,2.0
+california_housing_price_log_transformed,NystroemRidge,2,PSO,Longitude,2.0
+california_housing_price_log_transformed,NystroemRidge,2,GWO,Unnamed: 0,1.7481477443459337
+california_housing_price_log_transformed,NystroemRidge,2,GWO,MedInc,1.6960835097233797
+california_housing_price_log_transformed,NystroemRidge,2,GWO,HouseAge,0.41772885480583444
+california_housing_price_log_transformed,NystroemRidge,2,GWO,AveRooms,0.1818479479922858
+california_housing_price_log_transformed,NystroemRidge,2,GWO,AveBedrms,0.23264545634176614
+california_housing_price_log_transformed,NystroemRidge,2,GWO,Population,0.29650167192283755
+california_housing_price_log_transformed,NystroemRidge,2,GWO,AveOccup,1.0699252904117458
+california_housing_price_log_transformed,NystroemRidge,2,GWO,Latitude,2.0
+california_housing_price_log_transformed,NystroemRidge,2,GWO,Longitude,2.0
+california_housing_price_log_transformed,NystroemRidge,2,WOA,Unnamed: 0,2.0
+california_housing_price_log_transformed,NystroemRidge,2,WOA,MedInc,1.8806901815771921
+california_housing_price_log_transformed,NystroemRidge,2,WOA,HouseAge,0.9187114591855472
+california_housing_price_log_transformed,NystroemRidge,2,WOA,AveRooms,0.3255580112692434
+california_housing_price_log_transformed,NystroemRidge,2,WOA,AveBedrms,0.20384510927107977
+california_housing_price_log_transformed,NystroemRidge,2,WOA,Population,0.41113497727202597
+california_housing_price_log_transformed,NystroemRidge,2,WOA,AveOccup,0.9696035005792707
+california_housing_price_log_transformed,NystroemRidge,2,WOA,Latitude,2.0
+california_housing_price_log_transformed,NystroemRidge,2,WOA,Longitude,2.0
+california_housing_price_log_transformed,NystroemRidge,2,TDLAVOA,Unnamed: 0,0.7340229888686834
+california_housing_price_log_transformed,NystroemRidge,2,TDLAVOA,MedInc,1.6011753166035623
+california_housing_price_log_transformed,NystroemRidge,2,TDLAVOA,HouseAge,1.3029790772330931
+california_housing_price_log_transformed,NystroemRidge,2,TDLAVOA,AveRooms,0.1935628959795858
+california_housing_price_log_transformed,NystroemRidge,2,TDLAVOA,AveBedrms,0.3063976976946865
+california_housing_price_log_transformed,NystroemRidge,2,TDLAVOA,Population,0.36960238784979127
+california_housing_price_log_transformed,NystroemRidge,2,TDLAVOA,AveOccup,1.0003480236753766
+california_housing_price_log_transformed,NystroemRidge,2,TDLAVOA,Latitude,1.9978564253894016
+california_housing_price_log_transformed,NystroemRidge,2,TDLAVOA,Longitude,1.9178709969693724
+california_housing_price_log_transformed,NystroemRidge,3,PSO,Unnamed: 0,2.0
+california_housing_price_log_transformed,NystroemRidge,3,PSO,MedInc,1.4336392131715754
+california_housing_price_log_transformed,NystroemRidge,3,PSO,HouseAge,0.5809438517691654
+california_housing_price_log_transformed,NystroemRidge,3,PSO,AveRooms,0.1658491187355473
+california_housing_price_log_transformed,NystroemRidge,3,PSO,AveBedrms,0.033752317504245205
+california_housing_price_log_transformed,NystroemRidge,3,PSO,Population,0.0
+california_housing_price_log_transformed,NystroemRidge,3,PSO,AveOccup,1.2447491503228751
+california_housing_price_log_transformed,NystroemRidge,3,PSO,Latitude,1.999951586244354
+california_housing_price_log_transformed,NystroemRidge,3,PSO,Longitude,2.0
+california_housing_price_log_transformed,NystroemRidge,3,GWO,Unnamed: 0,2.0
+california_housing_price_log_transformed,NystroemRidge,3,GWO,MedInc,1.449035344703337
+california_housing_price_log_transformed,NystroemRidge,3,GWO,HouseAge,0.5105478223514847
+california_housing_price_log_transformed,NystroemRidge,3,GWO,AveRooms,0.16245134055696614
+california_housing_price_log_transformed,NystroemRidge,3,GWO,AveBedrms,0.04806114028441608
+california_housing_price_log_transformed,NystroemRidge,3,GWO,Population,0.03473563037709949
+california_housing_price_log_transformed,NystroemRidge,3,GWO,AveOccup,1.1499814976600735
+california_housing_price_log_transformed,NystroemRidge,3,GWO,Latitude,2.0
+california_housing_price_log_transformed,NystroemRidge,3,GWO,Longitude,2.0
+california_housing_price_log_transformed,NystroemRidge,3,WOA,Unnamed: 0,0.2150643765653412
+california_housing_price_log_transformed,NystroemRidge,3,WOA,MedInc,1.189582219445353
+california_housing_price_log_transformed,NystroemRidge,3,WOA,HouseAge,1.0685143157430783
+california_housing_price_log_transformed,NystroemRidge,3,WOA,AveRooms,0.12026718532409983
+california_housing_price_log_transformed,NystroemRidge,3,WOA,AveBedrms,0.06480394499678878
+california_housing_price_log_transformed,NystroemRidge,3,WOA,Population,0.2699665304901615
+california_housing_price_log_transformed,NystroemRidge,3,WOA,AveOccup,0.8261587101065115
+california_housing_price_log_transformed,NystroemRidge,3,WOA,Latitude,2.0
+california_housing_price_log_transformed,NystroemRidge,3,WOA,Longitude,2.0
+california_housing_price_log_transformed,NystroemRidge,3,TDLAVOA,Unnamed: 0,0.20406372479094437
+california_housing_price_log_transformed,NystroemRidge,3,TDLAVOA,MedInc,1.6076337402848833
+california_housing_price_log_transformed,NystroemRidge,3,TDLAVOA,HouseAge,0.9891133636710434
+california_housing_price_log_transformed,NystroemRidge,3,TDLAVOA,AveRooms,0.24405659502216548
+california_housing_price_log_transformed,NystroemRidge,3,TDLAVOA,AveBedrms,0.5833685815876211
+california_housing_price_log_transformed,NystroemRidge,3,TDLAVOA,Population,0.0324843233817036
+california_housing_price_log_transformed,NystroemRidge,3,TDLAVOA,AveOccup,0.7267015463142893
+california_housing_price_log_transformed,NystroemRidge,3,TDLAVOA,Latitude,1.9999999659547147
+california_housing_price_log_transformed,NystroemRidge,3,TDLAVOA,Longitude,1.4990893299760961
+california_housing_price_log_transformed,NystroemRidge,4,PSO,Unnamed: 0,2.0
+california_housing_price_log_transformed,NystroemRidge,4,PSO,MedInc,0.9624134918860713
+california_housing_price_log_transformed,NystroemRidge,4,PSO,HouseAge,0.3047301667602823
+california_housing_price_log_transformed,NystroemRidge,4,PSO,AveRooms,0.5522355331470804
+california_housing_price_log_transformed,NystroemRidge,4,PSO,AveBedrms,0.25485140603677015
+california_housing_price_log_transformed,NystroemRidge,4,PSO,Population,0.042232576164528676
+california_housing_price_log_transformed,NystroemRidge,4,PSO,AveOccup,1.0276532423214164
+california_housing_price_log_transformed,NystroemRidge,4,PSO,Latitude,2.0
+california_housing_price_log_transformed,NystroemRidge,4,PSO,Longitude,2.0
+california_housing_price_log_transformed,NystroemRidge,4,GWO,Unnamed: 0,1.0459715800835743
+california_housing_price_log_transformed,NystroemRidge,4,GWO,MedInc,1.0885509913455782
+california_housing_price_log_transformed,NystroemRidge,4,GWO,HouseAge,2.0
+california_housing_price_log_transformed,NystroemRidge,4,GWO,AveRooms,0.479933223126201
+california_housing_price_log_transformed,NystroemRidge,4,GWO,AveBedrms,0.36797010989267637
+california_housing_price_log_transformed,NystroemRidge,4,GWO,Population,0.0435332834869341
+california_housing_price_log_transformed,NystroemRidge,4,GWO,AveOccup,0.9560626065441268
+california_housing_price_log_transformed,NystroemRidge,4,GWO,Latitude,2.0
+california_housing_price_log_transformed,NystroemRidge,4,GWO,Longitude,1.8089997604016421
+california_housing_price_log_transformed,NystroemRidge,4,WOA,Unnamed: 0,0.1472594235939335
+california_housing_price_log_transformed,NystroemRidge,4,WOA,MedInc,0.5476351998536522
+california_housing_price_log_transformed,NystroemRidge,4,WOA,HouseAge,0.9752493974292636
+california_housing_price_log_transformed,NystroemRidge,4,WOA,AveRooms,1.2671639761072107
+california_housing_price_log_transformed,NystroemRidge,4,WOA,AveBedrms,0.28920514855588914
+california_housing_price_log_transformed,NystroemRidge,4,WOA,Population,0.3452095813203673
+california_housing_price_log_transformed,NystroemRidge,4,WOA,AveOccup,1.4437036553103413
+california_housing_price_log_transformed,NystroemRidge,4,WOA,Latitude,1.9999982221470913
+california_housing_price_log_transformed,NystroemRidge,4,WOA,Longitude,1.3334262812278492
+california_housing_price_log_transformed,NystroemRidge,4,TDLAVOA,Unnamed: 0,1.3183409454813857
+california_housing_price_log_transformed,NystroemRidge,4,TDLAVOA,MedInc,0.7432322487330243
+california_housing_price_log_transformed,NystroemRidge,4,TDLAVOA,HouseAge,0.8065387942180621
+california_housing_price_log_transformed,NystroemRidge,4,TDLAVOA,AveRooms,0.9462913884890503
+california_housing_price_log_transformed,NystroemRidge,4,TDLAVOA,AveBedrms,0.32642961147160215
+california_housing_price_log_transformed,NystroemRidge,4,TDLAVOA,Population,0.36573492281679243
+california_housing_price_log_transformed,NystroemRidge,4,TDLAVOA,AveOccup,0.9894788096447269
+california_housing_price_log_transformed,NystroemRidge,4,TDLAVOA,Latitude,1.884866935351153
+california_housing_price_log_transformed,NystroemRidge,4,TDLAVOA,Longitude,0.887957851816442
+california_housing_price_log_transformed,Ridge,0,PSO,Unnamed: 0,0.5006484438355812
+california_housing_price_log_transformed,Ridge,0,PSO,MedInc,0.09745018369001755
+california_housing_price_log_transformed,Ridge,0,PSO,HouseAge,2.0
+california_housing_price_log_transformed,Ridge,0,PSO,AveRooms,1.3268545499834254
+california_housing_price_log_transformed,Ridge,0,PSO,AveBedrms,1.0620158099113897
+california_housing_price_log_transformed,Ridge,0,PSO,Population,1.6234276362382598
+california_housing_price_log_transformed,Ridge,0,PSO,AveOccup,2.0
+california_housing_price_log_transformed,Ridge,0,PSO,Latitude,1.9255683110858215
+california_housing_price_log_transformed,Ridge,0,PSO,Longitude,1.7811938720265363
+california_housing_price_log_transformed,Ridge,0,GWO,Unnamed: 0,1.3991060736526617
+california_housing_price_log_transformed,Ridge,0,GWO,MedInc,1.3529333149870435
+california_housing_price_log_transformed,Ridge,0,GWO,HouseAge,0.4836333524173358
+california_housing_price_log_transformed,Ridge,0,GWO,AveRooms,1.4121320218758122
+california_housing_price_log_transformed,Ridge,0,GWO,AveBedrms,0.006893983156936532
+california_housing_price_log_transformed,Ridge,0,GWO,Population,1.4593742590347827
+california_housing_price_log_transformed,Ridge,0,GWO,AveOccup,1.528724493831043
+california_housing_price_log_transformed,Ridge,0,GWO,Latitude,2.0
+california_housing_price_log_transformed,Ridge,0,GWO,Longitude,1.0290033334465873
+california_housing_price_log_transformed,Ridge,0,WOA,Unnamed: 0,2.0
+california_housing_price_log_transformed,Ridge,0,WOA,MedInc,0.09538992075424735
+california_housing_price_log_transformed,Ridge,0,WOA,HouseAge,2.0
+california_housing_price_log_transformed,Ridge,0,WOA,AveRooms,2.0
+california_housing_price_log_transformed,Ridge,0,WOA,AveBedrms,2.0
+california_housing_price_log_transformed,Ridge,0,WOA,Population,0.6059774149097279
+california_housing_price_log_transformed,Ridge,0,WOA,AveOccup,2.0
+california_housing_price_log_transformed,Ridge,0,WOA,Latitude,2.0
+california_housing_price_log_transformed,Ridge,0,WOA,Longitude,2.0
+california_housing_price_log_transformed,Ridge,0,TDLAVOA,Unnamed: 0,1.9999992015058523
+california_housing_price_log_transformed,Ridge,0,TDLAVOA,MedInc,1.9999919196349623
+california_housing_price_log_transformed,Ridge,0,TDLAVOA,HouseAge,1.999027225662018
+california_housing_price_log_transformed,Ridge,0,TDLAVOA,AveRooms,1.9999922293085857
+california_housing_price_log_transformed,Ridge,0,TDLAVOA,AveBedrms,0.006792767144505623
+california_housing_price_log_transformed,Ridge,0,TDLAVOA,Population,1.9999825680708903
+california_housing_price_log_transformed,Ridge,0,TDLAVOA,AveOccup,1.9999887737003073
+california_housing_price_log_transformed,Ridge,0,TDLAVOA,Latitude,1.9644533772734025
+california_housing_price_log_transformed,Ridge,0,TDLAVOA,Longitude,1.9949069385964184
+california_housing_price_log_transformed,Ridge,1,PSO,Unnamed: 0,2.0
+california_housing_price_log_transformed,Ridge,1,PSO,MedInc,0.036404402641867686
+california_housing_price_log_transformed,Ridge,1,PSO,HouseAge,2.0
+california_housing_price_log_transformed,Ridge,1,PSO,AveRooms,0.7310988863344786
+california_housing_price_log_transformed,Ridge,1,PSO,AveBedrms,1.427840178037599
+california_housing_price_log_transformed,Ridge,1,PSO,Population,0.0
+california_housing_price_log_transformed,Ridge,1,PSO,AveOccup,0.008361646324729218
+california_housing_price_log_transformed,Ridge,1,PSO,Latitude,0.09361845118454304
+california_housing_price_log_transformed,Ridge,1,PSO,Longitude,0.8778966042245908
+california_housing_price_log_transformed,Ridge,1,GWO,Unnamed: 0,1.1283949142239826
+california_housing_price_log_transformed,Ridge,1,GWO,MedInc,0.03992191069638668
+california_housing_price_log_transformed,Ridge,1,GWO,HouseAge,0.6854314540727996
+california_housing_price_log_transformed,Ridge,1,GWO,AveRooms,2.0
+california_housing_price_log_transformed,Ridge,1,GWO,AveBedrms,0.18420024160851708
+california_housing_price_log_transformed,Ridge,1,GWO,Population,0.08751346290371487
+california_housing_price_log_transformed,Ridge,1,GWO,AveOccup,0.008060144657694163
+california_housing_price_log_transformed,Ridge,1,GWO,Latitude,0.08829264467946334
+california_housing_price_log_transformed,Ridge,1,GWO,Longitude,2.0
+california_housing_price_log_transformed,Ridge,1,WOA,Unnamed: 0,0.3835677007980205
+california_housing_price_log_transformed,Ridge,1,WOA,MedInc,0.4505644449307709
+california_housing_price_log_transformed,Ridge,1,WOA,HouseAge,0.737041540230079
+california_housing_price_log_transformed,Ridge,1,WOA,AveRooms,0.6091805319859643
+california_housing_price_log_transformed,Ridge,1,WOA,AveBedrms,0.7085222764032076
+california_housing_price_log_transformed,Ridge,1,WOA,Population,0.19741156619216801
+california_housing_price_log_transformed,Ridge,1,WOA,AveOccup,0.008345843603727407
+california_housing_price_log_transformed,Ridge,1,WOA,Latitude,0.5596152858033986
+california_housing_price_log_transformed,Ridge,1,WOA,Longitude,0.21408234777144136
+california_housing_price_log_transformed,Ridge,1,TDLAVOA,Unnamed: 0,0.11045769572056734
+california_housing_price_log_transformed,Ridge,1,TDLAVOA,MedInc,0.039313997776084575
+california_housing_price_log_transformed,Ridge,1,TDLAVOA,HouseAge,1.6679704843179892
+california_housing_price_log_transformed,Ridge,1,TDLAVOA,AveRooms,1.3025544214080311
+california_housing_price_log_transformed,Ridge,1,TDLAVOA,AveBedrms,0.29007424197395093
+california_housing_price_log_transformed,Ridge,1,TDLAVOA,Population,0.9599393697803754
+california_housing_price_log_transformed,Ridge,1,TDLAVOA,AveOccup,0.008664651345464836
+california_housing_price_log_transformed,Ridge,1,TDLAVOA,Latitude,1.4395543318070392
+california_housing_price_log_transformed,Ridge,1,TDLAVOA,Longitude,0.11669929809443645
+california_housing_price_log_transformed,Ridge,2,PSO,Unnamed: 0,1.5668197393109262
+california_housing_price_log_transformed,Ridge,2,PSO,MedInc,0.11258657270531637
+california_housing_price_log_transformed,Ridge,2,PSO,HouseAge,1.2192941787558789
+california_housing_price_log_transformed,Ridge,2,PSO,AveRooms,0.45896238950721946
+california_housing_price_log_transformed,Ridge,2,PSO,AveBedrms,1.618640177445485
+california_housing_price_log_transformed,Ridge,2,PSO,Population,1.336396387429911
+california_housing_price_log_transformed,Ridge,2,PSO,AveOccup,1.4639164600952108
+california_housing_price_log_transformed,Ridge,2,PSO,Latitude,2.0
+california_housing_price_log_transformed,Ridge,2,PSO,Longitude,2.0
+california_housing_price_log_transformed,Ridge,2,GWO,Unnamed: 0,2.0
+california_housing_price_log_transformed,Ridge,2,GWO,MedInc,0.1136267115991955
+california_housing_price_log_transformed,Ridge,2,GWO,HouseAge,2.0
+california_housing_price_log_transformed,Ridge,2,GWO,AveRooms,1.1126569033449314
+california_housing_price_log_transformed,Ridge,2,GWO,AveBedrms,2.0
+california_housing_price_log_transformed,Ridge,2,GWO,Population,1.6816369419661896
+california_housing_price_log_transformed,Ridge,2,GWO,AveOccup,1.2709399740207608
+california_housing_price_log_transformed,Ridge,2,GWO,Latitude,2.0
+california_housing_price_log_transformed,Ridge,2,GWO,Longitude,2.0
+california_housing_price_log_transformed,Ridge,2,WOA,Unnamed: 0,2.0
+california_housing_price_log_transformed,Ridge,2,WOA,MedInc,0.1152975165132782
+california_housing_price_log_transformed,Ridge,2,WOA,HouseAge,0.9392310084649974
+california_housing_price_log_transformed,Ridge,2,WOA,AveRooms,2.0
+california_housing_price_log_transformed,Ridge,2,WOA,AveBedrms,0.38335195036755665
+california_housing_price_log_transformed,Ridge,2,WOA,Population,1.2840886953910442
+california_housing_price_log_transformed,Ridge,2,WOA,AveOccup,2.0
+california_housing_price_log_transformed,Ridge,2,WOA,Latitude,2.0
+california_housing_price_log_transformed,Ridge,2,WOA,Longitude,2.0
+california_housing_price_log_transformed,Ridge,2,TDLAVOA,Unnamed: 0,2.0
+california_housing_price_log_transformed,Ridge,2,TDLAVOA,MedInc,0.11279617143615052
+california_housing_price_log_transformed,Ridge,2,TDLAVOA,HouseAge,1.9999999999726674
+california_housing_price_log_transformed,Ridge,2,TDLAVOA,AveRooms,2.0
+california_housing_price_log_transformed,Ridge,2,TDLAVOA,AveBedrms,2.0
+california_housing_price_log_transformed,Ridge,2,TDLAVOA,Population,2.0
+california_housing_price_log_transformed,Ridge,2,TDLAVOA,AveOccup,2.0
+california_housing_price_log_transformed,Ridge,2,TDLAVOA,Latitude,2.0
+california_housing_price_log_transformed,Ridge,2,TDLAVOA,Longitude,1.999999999996909
+california_housing_price_log_transformed,Ridge,3,PSO,Unnamed: 0,1.5833253570079866
+california_housing_price_log_transformed,Ridge,3,PSO,MedInc,0.8018465509047104
+california_housing_price_log_transformed,Ridge,3,PSO,HouseAge,0.7469597272238756
+california_housing_price_log_transformed,Ridge,3,PSO,AveRooms,0.011791978730467183
+california_housing_price_log_transformed,Ridge,3,PSO,AveBedrms,1.2494845858705894
+california_housing_price_log_transformed,Ridge,3,PSO,Population,1.3775500427796767
+california_housing_price_log_transformed,Ridge,3,PSO,AveOccup,1.1418872306348695
+california_housing_price_log_transformed,Ridge,3,PSO,Latitude,0.1008833775445927
+california_housing_price_log_transformed,Ridge,3,PSO,Longitude,0.9667923312682332
+california_housing_price_log_transformed,Ridge,3,GWO,Unnamed: 0,0.6567237897600927
+california_housing_price_log_transformed,Ridge,3,GWO,MedInc,1.4210947612612574
+california_housing_price_log_transformed,Ridge,3,GWO,HouseAge,0.5062857815116234
+california_housing_price_log_transformed,Ridge,3,GWO,AveRooms,0.0212735363350731
+california_housing_price_log_transformed,Ridge,3,GWO,AveBedrms,0.004852580616300212
+california_housing_price_log_transformed,Ridge,3,GWO,Population,0.888585145501187
+california_housing_price_log_transformed,Ridge,3,GWO,AveOccup,0.34772286191950164
+california_housing_price_log_transformed,Ridge,3,GWO,Latitude,0.12020642201894775
+california_housing_price_log_transformed,Ridge,3,GWO,Longitude,0.8072490452365098
+california_housing_price_log_transformed,Ridge,3,WOA,Unnamed: 0,1.0771269396700844
+california_housing_price_log_transformed,Ridge,3,WOA,MedInc,0.21289274834398095
+california_housing_price_log_transformed,Ridge,3,WOA,HouseAge,2.0
+california_housing_price_log_transformed,Ridge,3,WOA,AveRooms,0.011889287128349984
+california_housing_price_log_transformed,Ridge,3,WOA,AveBedrms,0.37801753581912717
+california_housing_price_log_transformed,Ridge,3,WOA,Population,0.37747755225642304
+california_housing_price_log_transformed,Ridge,3,WOA,AveOccup,1.9330237423774594
+california_housing_price_log_transformed,Ridge,3,WOA,Latitude,0.6392899387286765
+california_housing_price_log_transformed,Ridge,3,WOA,Longitude,0.11802627927079076
+california_housing_price_log_transformed,Ridge,3,TDLAVOA,Unnamed: 0,1.906225611320066
+california_housing_price_log_transformed,Ridge,3,TDLAVOA,MedInc,0.2252261410328478
+california_housing_price_log_transformed,Ridge,3,TDLAVOA,HouseAge,0.7627393506287856
+california_housing_price_log_transformed,Ridge,3,TDLAVOA,AveRooms,0.012254488699074138
+california_housing_price_log_transformed,Ridge,3,TDLAVOA,AveBedrms,1.7158593527509607
+california_housing_price_log_transformed,Ridge,3,TDLAVOA,Population,1.9374061932548199
+california_housing_price_log_transformed,Ridge,3,TDLAVOA,AveOccup,1.3327521803836078
+california_housing_price_log_transformed,Ridge,3,TDLAVOA,Latitude,0.10285108953146116
+california_housing_price_log_transformed,Ridge,3,TDLAVOA,Longitude,1.098247385167815
+california_housing_price_log_transformed,Ridge,4,PSO,Unnamed: 0,0.8699574625991698
+california_housing_price_log_transformed,Ridge,4,PSO,MedInc,0.043707902792380446
+california_housing_price_log_transformed,Ridge,4,PSO,HouseAge,1.5846530316824745
+california_housing_price_log_transformed,Ridge,4,PSO,AveRooms,0.49583540388876424
+california_housing_price_log_transformed,Ridge,4,PSO,AveBedrms,1.63821412978512
+california_housing_price_log_transformed,Ridge,4,PSO,Population,1.4848842111247142
+california_housing_price_log_transformed,Ridge,4,PSO,AveOccup,0.8318986896270979
+california_housing_price_log_transformed,Ridge,4,PSO,Latitude,1.1120166095342068
+california_housing_price_log_transformed,Ridge,4,PSO,Longitude,0.14886547526905836
+california_housing_price_log_transformed,Ridge,4,GWO,Unnamed: 0,1.0214282215542514
+california_housing_price_log_transformed,Ridge,4,GWO,MedInc,0.04379601771190502
+california_housing_price_log_transformed,Ridge,4,GWO,HouseAge,0.05294784762573276
+california_housing_price_log_transformed,Ridge,4,GWO,AveRooms,1.7872704732032831
+california_housing_price_log_transformed,Ridge,4,GWO,AveBedrms,1.0944043110309651
+california_housing_price_log_transformed,Ridge,4,GWO,Population,1.4991324762807803
+california_housing_price_log_transformed,Ridge,4,GWO,AveOccup,1.243426169457053
+california_housing_price_log_transformed,Ridge,4,GWO,Latitude,1.17638089633719
+california_housing_price_log_transformed,Ridge,4,GWO,Longitude,0.1727489007578197
+california_housing_price_log_transformed,Ridge,4,WOA,Unnamed: 0,0.25047553741127504
+california_housing_price_log_transformed,Ridge,4,WOA,MedInc,0.04085983645280336
+california_housing_price_log_transformed,Ridge,4,WOA,HouseAge,0.3983601164830314
+california_housing_price_log_transformed,Ridge,4,WOA,AveRooms,0.7848113969104156
+california_housing_price_log_transformed,Ridge,4,WOA,AveBedrms,1.4416750211205351
+california_housing_price_log_transformed,Ridge,4,WOA,Population,1.229749102134564
+california_housing_price_log_transformed,Ridge,4,WOA,AveOccup,0.10920044105800532
+california_housing_price_log_transformed,Ridge,4,WOA,Latitude,1.370455577404728
+california_housing_price_log_transformed,Ridge,4,WOA,Longitude,0.1422852191266667
+california_housing_price_log_transformed,Ridge,4,TDLAVOA,Unnamed: 0,1.6238721035581198
+california_housing_price_log_transformed,Ridge,4,TDLAVOA,MedInc,0.04473511211278941
+california_housing_price_log_transformed,Ridge,4,TDLAVOA,HouseAge,1.6042087465710322
+california_housing_price_log_transformed,Ridge,4,TDLAVOA,AveRooms,0.5230875182117276
+california_housing_price_log_transformed,Ridge,4,TDLAVOA,AveBedrms,0.5958812143784885
+california_housing_price_log_transformed,Ridge,4,TDLAVOA,Population,1.7067170820908895
+california_housing_price_log_transformed,Ridge,4,TDLAVOA,AveOccup,1.5214589045183289
+california_housing_price_log_transformed,Ridge,4,TDLAVOA,Latitude,1.7600461612681135
+california_housing_price_log_transformed,Ridge,4,TDLAVOA,Longitude,1.6607471102401414
+insurance_log_transformed,DecisionTree,0,PSO,Unnamed: 0,0.8919396045021087
+insurance_log_transformed,DecisionTree,0,PSO,age,1.305119732592337
+insurance_log_transformed,DecisionTree,0,PSO,sex,0.0
+insurance_log_transformed,DecisionTree,0,PSO,bmi,0.4474166242743959
+insurance_log_transformed,DecisionTree,0,PSO,children,0.08623233994476841
+insurance_log_transformed,DecisionTree,0,PSO,smoker,0.4669537305540038
+insurance_log_transformed,DecisionTree,0,PSO,region_northeast,1.4993905204087126
+insurance_log_transformed,DecisionTree,0,PSO,region_northwest,1.6836746040423853
+insurance_log_transformed,DecisionTree,0,PSO,region_southeast,0.22669969810102478
+insurance_log_transformed,DecisionTree,0,PSO,region_southwest,1.7455851473262565
+insurance_log_transformed,DecisionTree,0,GWO,Unnamed: 0,2.0
+insurance_log_transformed,DecisionTree,0,GWO,age,1.6934310501442378
+insurance_log_transformed,DecisionTree,0,GWO,sex,0.0
+insurance_log_transformed,DecisionTree,0,GWO,bmi,0.16987369969958213
+insurance_log_transformed,DecisionTree,0,GWO,children,1.6327274759416783
+insurance_log_transformed,DecisionTree,0,GWO,smoker,0.637893685354557
+insurance_log_transformed,DecisionTree,0,GWO,region_northeast,0.1352187507335557
+insurance_log_transformed,DecisionTree,0,GWO,region_northwest,1.6348858697809991
+insurance_log_transformed,DecisionTree,0,GWO,region_southeast,0.5546482245953536
+insurance_log_transformed,DecisionTree,0,GWO,region_southwest,0.48975463723220464
+insurance_log_transformed,DecisionTree,0,WOA,Unnamed: 0,0.042236264734907714
+insurance_log_transformed,DecisionTree,0,WOA,age,0.4497137516089871
+insurance_log_transformed,DecisionTree,0,WOA,sex,0.07405175507904083
+insurance_log_transformed,DecisionTree,0,WOA,bmi,0.05959253175138979
+insurance_log_transformed,DecisionTree,0,WOA,children,0.7126827288143643
+insurance_log_transformed,DecisionTree,0,WOA,smoker,0.009966070828868329
+insurance_log_transformed,DecisionTree,0,WOA,region_northeast,1.1756692909364674
+insurance_log_transformed,DecisionTree,0,WOA,region_northwest,1.402130261703387
+insurance_log_transformed,DecisionTree,0,WOA,region_southeast,0.12385703535473658
+insurance_log_transformed,DecisionTree,0,WOA,region_southwest,0.0
+insurance_log_transformed,DecisionTree,0,TDLAVOA,Unnamed: 0,0.46363489261999025
+insurance_log_transformed,DecisionTree,0,TDLAVOA,age,1.5283599338742297
+insurance_log_transformed,DecisionTree,0,TDLAVOA,sex,0.0
+insurance_log_transformed,DecisionTree,0,TDLAVOA,bmi,0.4406924345312091
+insurance_log_transformed,DecisionTree,0,TDLAVOA,children,1.2787304241212243
+insurance_log_transformed,DecisionTree,0,TDLAVOA,smoker,0.6899314481454113
+insurance_log_transformed,DecisionTree,0,TDLAVOA,region_northeast,2.0
+insurance_log_transformed,DecisionTree,0,TDLAVOA,region_northwest,1.1431858335132288
+insurance_log_transformed,DecisionTree,0,TDLAVOA,region_southeast,0.5683454519326531
+insurance_log_transformed,DecisionTree,0,TDLAVOA,region_southwest,1.5484249008832232
+insurance_log_transformed,DecisionTree,1,PSO,Unnamed: 0,1.1852047874470215
+insurance_log_transformed,DecisionTree,1,PSO,age,1.6066323163643692
+insurance_log_transformed,DecisionTree,1,PSO,sex,0.9959038072617237
+insurance_log_transformed,DecisionTree,1,PSO,bmi,0.7329822609720179
+insurance_log_transformed,DecisionTree,1,PSO,children,1.4138752256496836
+insurance_log_transformed,DecisionTree,1,PSO,smoker,1.7996452926167068
+insurance_log_transformed,DecisionTree,1,PSO,region_northeast,0.9597697193720008
+insurance_log_transformed,DecisionTree,1,PSO,region_northwest,1.933109957251811
+insurance_log_transformed,DecisionTree,1,PSO,region_southeast,1.4981518486015422
+insurance_log_transformed,DecisionTree,1,PSO,region_southwest,0.0
+insurance_log_transformed,DecisionTree,1,GWO,Unnamed: 0,1.740019015481625
+insurance_log_transformed,DecisionTree,1,GWO,age,2.0
+insurance_log_transformed,DecisionTree,1,GWO,sex,2.0
+insurance_log_transformed,DecisionTree,1,GWO,bmi,1.4606796098398929
+insurance_log_transformed,DecisionTree,1,GWO,children,0.0
+insurance_log_transformed,DecisionTree,1,GWO,smoker,2.0
+insurance_log_transformed,DecisionTree,1,GWO,region_northeast,2.0
+insurance_log_transformed,DecisionTree,1,GWO,region_northwest,0.0
+insurance_log_transformed,DecisionTree,1,GWO,region_southeast,0.0
+insurance_log_transformed,DecisionTree,1,GWO,region_southwest,1.5625787921439365
+insurance_log_transformed,DecisionTree,1,WOA,Unnamed: 0,0.0
+insurance_log_transformed,DecisionTree,1,WOA,age,0.1398652656495485
+insurance_log_transformed,DecisionTree,1,WOA,sex,0.0
+insurance_log_transformed,DecisionTree,1,WOA,bmi,0.01677984756652126
+insurance_log_transformed,DecisionTree,1,WOA,children,0.0
+insurance_log_transformed,DecisionTree,1,WOA,smoker,0.25218031640894295
+insurance_log_transformed,DecisionTree,1,WOA,region_northeast,0.2874413999404225
+insurance_log_transformed,DecisionTree,1,WOA,region_northwest,0.1585856004324262
+insurance_log_transformed,DecisionTree,1,WOA,region_southeast,0.0
+insurance_log_transformed,DecisionTree,1,WOA,region_southwest,0.0
+insurance_log_transformed,DecisionTree,1,TDLAVOA,Unnamed: 0,1.1226445311938633
+insurance_log_transformed,DecisionTree,1,TDLAVOA,age,1.670917080102883
+insurance_log_transformed,DecisionTree,1,TDLAVOA,sex,0.0
+insurance_log_transformed,DecisionTree,1,TDLAVOA,bmi,0.8699749507282618
+insurance_log_transformed,DecisionTree,1,TDLAVOA,children,0.0
+insurance_log_transformed,DecisionTree,1,TDLAVOA,smoker,1.0522875379027359
+insurance_log_transformed,DecisionTree,1,TDLAVOA,region_northeast,0.0
+insurance_log_transformed,DecisionTree,1,TDLAVOA,region_northwest,0.0
+insurance_log_transformed,DecisionTree,1,TDLAVOA,region_southeast,2.0
+insurance_log_transformed,DecisionTree,1,TDLAVOA,region_southwest,2.0
+insurance_log_transformed,DecisionTree,2,PSO,Unnamed: 0,1.0128401136136005
+insurance_log_transformed,DecisionTree,2,PSO,age,1.1532318418681968
+insurance_log_transformed,DecisionTree,2,PSO,sex,0.0
+insurance_log_transformed,DecisionTree,2,PSO,bmi,1.9622440010206965
+insurance_log_transformed,DecisionTree,2,PSO,children,0.45717058701991065
+insurance_log_transformed,DecisionTree,2,PSO,smoker,1.8311645623315802
+insurance_log_transformed,DecisionTree,2,PSO,region_northeast,1.0978720821453931
+insurance_log_transformed,DecisionTree,2,PSO,region_northwest,0.0
+insurance_log_transformed,DecisionTree,2,PSO,region_southeast,0.8400623191205936
+insurance_log_transformed,DecisionTree,2,PSO,region_southwest,1.0027128765709827
+insurance_log_transformed,DecisionTree,2,GWO,Unnamed: 0,1.200606214233128
+insurance_log_transformed,DecisionTree,2,GWO,age,0.5021266451251701
+insurance_log_transformed,DecisionTree,2,GWO,sex,0.0
+insurance_log_transformed,DecisionTree,2,GWO,bmi,1.5688893998012352
+insurance_log_transformed,DecisionTree,2,GWO,children,0.15669503092236614
+insurance_log_transformed,DecisionTree,2,GWO,smoker,0.7372633864662217
+insurance_log_transformed,DecisionTree,2,GWO,region_northeast,1.2540128436595055
+insurance_log_transformed,DecisionTree,2,GWO,region_northwest,1.041381454068582
+insurance_log_transformed,DecisionTree,2,GWO,region_southeast,0.0
+insurance_log_transformed,DecisionTree,2,GWO,region_southwest,1.6838296439915361
+insurance_log_transformed,DecisionTree,2,WOA,Unnamed: 0,0.8533276260621874
+insurance_log_transformed,DecisionTree,2,WOA,age,0.17434301962581666
+insurance_log_transformed,DecisionTree,2,WOA,sex,0.0
+insurance_log_transformed,DecisionTree,2,WOA,bmi,0.6329935354485494
+insurance_log_transformed,DecisionTree,2,WOA,children,0.5698773031519095
+insurance_log_transformed,DecisionTree,2,WOA,smoker,0.8357680383200475
+insurance_log_transformed,DecisionTree,2,WOA,region_northeast,0.9156366086644575
+insurance_log_transformed,DecisionTree,2,WOA,region_northwest,1.0077005786009343
+insurance_log_transformed,DecisionTree,2,WOA,region_southeast,1.0757971963983441
+insurance_log_transformed,DecisionTree,2,WOA,region_southwest,0.5978257867495748
+insurance_log_transformed,DecisionTree,2,TDLAVOA,Unnamed: 0,0.087409187250997
+insurance_log_transformed,DecisionTree,2,TDLAVOA,age,0.6908744190797789
+insurance_log_transformed,DecisionTree,2,TDLAVOA,sex,0.7088703925598132
+insurance_log_transformed,DecisionTree,2,TDLAVOA,bmi,0.5505096342249982
+insurance_log_transformed,DecisionTree,2,TDLAVOA,children,2.0
+insurance_log_transformed,DecisionTree,2,TDLAVOA,smoker,1.0512826752147277
+insurance_log_transformed,DecisionTree,2,TDLAVOA,region_northeast,0.10234370969410111
+insurance_log_transformed,DecisionTree,2,TDLAVOA,region_northwest,0.9511029613432676
+insurance_log_transformed,DecisionTree,2,TDLAVOA,region_southeast,0.10102527289861984
+insurance_log_transformed,DecisionTree,2,TDLAVOA,region_southwest,0.0
+insurance_log_transformed,DecisionTree,3,PSO,Unnamed: 0,0.6101414342609031
+insurance_log_transformed,DecisionTree,3,PSO,age,1.543001841661425
+insurance_log_transformed,DecisionTree,3,PSO,sex,0.6635288428526694
+insurance_log_transformed,DecisionTree,3,PSO,bmi,0.6618600115076152
+insurance_log_transformed,DecisionTree,3,PSO,children,0.5920968488423688
+insurance_log_transformed,DecisionTree,3,PSO,smoker,1.0356088400363874
+insurance_log_transformed,DecisionTree,3,PSO,region_northeast,1.3506348764821765
+insurance_log_transformed,DecisionTree,3,PSO,region_northwest,1.5931147112893536
+insurance_log_transformed,DecisionTree,3,PSO,region_southeast,1.5834128406495314
+insurance_log_transformed,DecisionTree,3,PSO,region_southwest,0.0
+insurance_log_transformed,DecisionTree,3,GWO,Unnamed: 0,0.5609184814256835
+insurance_log_transformed,DecisionTree,3,GWO,age,1.0260507838852462
+insurance_log_transformed,DecisionTree,3,GWO,sex,0.0814363384949709
+insurance_log_transformed,DecisionTree,3,GWO,bmi,0.5585318403382514
+insurance_log_transformed,DecisionTree,3,GWO,children,2.0
+insurance_log_transformed,DecisionTree,3,GWO,smoker,1.3390491704799843
+insurance_log_transformed,DecisionTree,3,GWO,region_northeast,0.0
+insurance_log_transformed,DecisionTree,3,GWO,region_northwest,0.0
+insurance_log_transformed,DecisionTree,3,GWO,region_southeast,0.0026779372128939486
+insurance_log_transformed,DecisionTree,3,GWO,region_southwest,0.0
+insurance_log_transformed,DecisionTree,3,WOA,Unnamed: 0,0.0
+insurance_log_transformed,DecisionTree,3,WOA,age,0.9691294433941973
+insurance_log_transformed,DecisionTree,3,WOA,sex,0.6346608005397096
+insurance_log_transformed,DecisionTree,3,WOA,bmi,0.6393546675429832
+insurance_log_transformed,DecisionTree,3,WOA,children,0.7498986949537445
+insurance_log_transformed,DecisionTree,3,WOA,smoker,0.3015508918654496
+insurance_log_transformed,DecisionTree,3,WOA,region_northeast,0.19063856022961523
+insurance_log_transformed,DecisionTree,3,WOA,region_northwest,0.7597083382387608
+insurance_log_transformed,DecisionTree,3,WOA,region_southeast,1.420632320328112
+insurance_log_transformed,DecisionTree,3,WOA,region_southwest,1.221878722179539
+insurance_log_transformed,DecisionTree,3,TDLAVOA,Unnamed: 0,2.0
+insurance_log_transformed,DecisionTree,3,TDLAVOA,age,1.7790047559235689
+insurance_log_transformed,DecisionTree,3,TDLAVOA,sex,2.0
+insurance_log_transformed,DecisionTree,3,TDLAVOA,bmi,2.0
+insurance_log_transformed,DecisionTree,3,TDLAVOA,children,2.0
+insurance_log_transformed,DecisionTree,3,TDLAVOA,smoker,1.913207628763229
+insurance_log_transformed,DecisionTree,3,TDLAVOA,region_northeast,1.742720878593411
+insurance_log_transformed,DecisionTree,3,TDLAVOA,region_northwest,0.9033017796789848
+insurance_log_transformed,DecisionTree,3,TDLAVOA,region_southeast,0.0
+insurance_log_transformed,DecisionTree,3,TDLAVOA,region_southwest,1.909945580525378
+insurance_log_transformed,DecisionTree,4,PSO,Unnamed: 0,1.4805507789962506
+insurance_log_transformed,DecisionTree,4,PSO,age,0.22609319124382665
+insurance_log_transformed,DecisionTree,4,PSO,sex,0.7322168200023393
+insurance_log_transformed,DecisionTree,4,PSO,bmi,1.5793987724087541
+insurance_log_transformed,DecisionTree,4,PSO,children,1.3383649511784197
+insurance_log_transformed,DecisionTree,4,PSO,smoker,1.3354414978921143
+insurance_log_transformed,DecisionTree,4,PSO,region_northeast,1.1065785750818609
+insurance_log_transformed,DecisionTree,4,PSO,region_northwest,0.8551831666190823
+insurance_log_transformed,DecisionTree,4,PSO,region_southeast,1.046793558706235
+insurance_log_transformed,DecisionTree,4,PSO,region_southwest,0.4573146080464012
+insurance_log_transformed,DecisionTree,4,GWO,Unnamed: 0,0.0
+insurance_log_transformed,DecisionTree,4,GWO,age,1.8349270288099762
+insurance_log_transformed,DecisionTree,4,GWO,sex,0.8473659726586806
+insurance_log_transformed,DecisionTree,4,GWO,bmi,0.9141484712152633
+insurance_log_transformed,DecisionTree,4,GWO,children,0.7829596054292507
+insurance_log_transformed,DecisionTree,4,GWO,smoker,0.3531623814843769
+insurance_log_transformed,DecisionTree,4,GWO,region_northeast,0.0
+insurance_log_transformed,DecisionTree,4,GWO,region_northwest,1.7613904739035169
+insurance_log_transformed,DecisionTree,4,GWO,region_southeast,1.0225288164139335
+insurance_log_transformed,DecisionTree,4,GWO,region_southwest,1.5487992099541164
+insurance_log_transformed,DecisionTree,4,WOA,Unnamed: 0,0.9334251848579052
+insurance_log_transformed,DecisionTree,4,WOA,age,0.8999736610522624
+insurance_log_transformed,DecisionTree,4,WOA,sex,1.646856969404563
+insurance_log_transformed,DecisionTree,4,WOA,bmi,1.372692058597655
+insurance_log_transformed,DecisionTree,4,WOA,children,0.8846422826587623
+insurance_log_transformed,DecisionTree,4,WOA,smoker,0.6241701770823909
+insurance_log_transformed,DecisionTree,4,WOA,region_northeast,0.7440027309655004
+insurance_log_transformed,DecisionTree,4,WOA,region_northwest,0.08925690076239401
+insurance_log_transformed,DecisionTree,4,WOA,region_southeast,0.5584603262524226
+insurance_log_transformed,DecisionTree,4,WOA,region_southwest,0.7880600427009625
+insurance_log_transformed,DecisionTree,4,TDLAVOA,Unnamed: 0,0.0
+insurance_log_transformed,DecisionTree,4,TDLAVOA,age,0.18939494275892854
+insurance_log_transformed,DecisionTree,4,TDLAVOA,sex,1.1348685908724296
+insurance_log_transformed,DecisionTree,4,TDLAVOA,bmi,2.0
+insurance_log_transformed,DecisionTree,4,TDLAVOA,children,0.876477661125882
+insurance_log_transformed,DecisionTree,4,TDLAVOA,smoker,0.5500238027622854
+insurance_log_transformed,DecisionTree,4,TDLAVOA,region_northeast,1.4523057331175167
+insurance_log_transformed,DecisionTree,4,TDLAVOA,region_northwest,1.5315267415168985
+insurance_log_transformed,DecisionTree,4,TDLAVOA,region_southeast,0.0
+insurance_log_transformed,DecisionTree,4,TDLAVOA,region_southwest,0.45770195050269813
+insurance_log_transformed,KNN,0,PSO,Unnamed: 0,0.3332844979325648
+insurance_log_transformed,KNN,0,PSO,age,1.7484300404490891
+insurance_log_transformed,KNN,0,PSO,sex,0.0
+insurance_log_transformed,KNN,0,PSO,bmi,0.8355769743828029
+insurance_log_transformed,KNN,0,PSO,children,0.7979480674465907
+insurance_log_transformed,KNN,0,PSO,smoker,1.8715181461539667
+insurance_log_transformed,KNN,0,PSO,region_northeast,1.7594994357530291
+insurance_log_transformed,KNN,0,PSO,region_northwest,0.0
+insurance_log_transformed,KNN,0,PSO,region_southeast,2.0
+insurance_log_transformed,KNN,0,PSO,region_southwest,0.1678246537126784
+insurance_log_transformed,KNN,0,GWO,Unnamed: 0,0.21847110033638242
+insurance_log_transformed,KNN,0,GWO,age,1.3805276184113435
+insurance_log_transformed,KNN,0,GWO,sex,0.0032885791633303386
+insurance_log_transformed,KNN,0,GWO,bmi,2.0
+insurance_log_transformed,KNN,0,GWO,children,0.39819198666899797
+insurance_log_transformed,KNN,0,GWO,smoker,1.3012772101057195
+insurance_log_transformed,KNN,0,GWO,region_northeast,0.0
+insurance_log_transformed,KNN,0,GWO,region_northwest,0.045405575721701175
+insurance_log_transformed,KNN,0,GWO,region_southeast,0.28927785238016696
+insurance_log_transformed,KNN,0,GWO,region_southwest,0.16921228529408508
+insurance_log_transformed,KNN,0,WOA,Unnamed: 0,1.2104972459601093
+insurance_log_transformed,KNN,0,WOA,age,0.9394586327063204
+insurance_log_transformed,KNN,0,WOA,sex,0.0
+insurance_log_transformed,KNN,0,WOA,bmi,1.7067235502100544
+insurance_log_transformed,KNN,0,WOA,children,0.3736264220651341
+insurance_log_transformed,KNN,0,WOA,smoker,1.6101834629348293
+insurance_log_transformed,KNN,0,WOA,region_northeast,0.0
+insurance_log_transformed,KNN,0,WOA,region_northwest,0.0
+insurance_log_transformed,KNN,0,WOA,region_southeast,0.28766709539874924
+insurance_log_transformed,KNN,0,WOA,region_southwest,0.08041063753966093
+insurance_log_transformed,KNN,0,TDLAVOA,Unnamed: 0,0.16536675923123176
+insurance_log_transformed,KNN,0,TDLAVOA,age,1.5276693068015748
+insurance_log_transformed,KNN,0,TDLAVOA,sex,1.7296153902514893e-17
+insurance_log_transformed,KNN,0,TDLAVOA,bmi,1.5873964896801185
+insurance_log_transformed,KNN,0,TDLAVOA,children,0.5091047435748471
+insurance_log_transformed,KNN,0,TDLAVOA,smoker,1.6718071818769096
+insurance_log_transformed,KNN,0,TDLAVOA,region_northeast,1.2350053212064909
+insurance_log_transformed,KNN,0,TDLAVOA,region_northwest,1.070623128253173
+insurance_log_transformed,KNN,0,TDLAVOA,region_southeast,1.6890077204622949
+insurance_log_transformed,KNN,0,TDLAVOA,region_southwest,1.1763685894577705
+insurance_log_transformed,KNN,1,PSO,Unnamed: 0,0.0
+insurance_log_transformed,KNN,1,PSO,age,2.0
+insurance_log_transformed,KNN,1,PSO,sex,0.16577791314390738
+insurance_log_transformed,KNN,1,PSO,bmi,1.167345314332431
+insurance_log_transformed,KNN,1,PSO,children,0.5560751884871495
+insurance_log_transformed,KNN,1,PSO,smoker,2.0
+insurance_log_transformed,KNN,1,PSO,region_northeast,0.0
+insurance_log_transformed,KNN,1,PSO,region_northwest,0.4280428853868601
+insurance_log_transformed,KNN,1,PSO,region_southeast,1.1037828067300186
+insurance_log_transformed,KNN,1,PSO,region_southwest,1.5300768168163241
+insurance_log_transformed,KNN,1,GWO,Unnamed: 0,0.008258171119701875
+insurance_log_transformed,KNN,1,GWO,age,2.0
+insurance_log_transformed,KNN,1,GWO,sex,0.0011988343497450404
+insurance_log_transformed,KNN,1,GWO,bmi,0.7988955835925253
+insurance_log_transformed,KNN,1,GWO,children,0.20546503207407618
+insurance_log_transformed,KNN,1,GWO,smoker,1.92850054545584
+insurance_log_transformed,KNN,1,GWO,region_northeast,0.30644021295424767
+insurance_log_transformed,KNN,1,GWO,region_northwest,0.01745082168768289
+insurance_log_transformed,KNN,1,GWO,region_southeast,0.000758173738041611
+insurance_log_transformed,KNN,1,GWO,region_southwest,0.03441490473225409
+insurance_log_transformed,KNN,1,WOA,Unnamed: 0,0.0
+insurance_log_transformed,KNN,1,WOA,age,0.07815518162330094
+insurance_log_transformed,KNN,1,WOA,sex,0.0
+insurance_log_transformed,KNN,1,WOA,bmi,0.02518117599169314
+insurance_log_transformed,KNN,1,WOA,children,0.0016812206929605847
+insurance_log_transformed,KNN,1,WOA,smoker,0.09602662003677874
+insurance_log_transformed,KNN,1,WOA,region_northeast,0.09602662003677874
+insurance_log_transformed,KNN,1,WOA,region_northwest,0.0025063398007476746
+insurance_log_transformed,KNN,1,WOA,region_southeast,0.0003275835117858436
+insurance_log_transformed,KNN,1,WOA,region_southwest,0.0
+insurance_log_transformed,KNN,1,TDLAVOA,Unnamed: 0,0.027752296030355394
+insurance_log_transformed,KNN,1,TDLAVOA,age,1.9406746489254714
+insurance_log_transformed,KNN,1,TDLAVOA,sex,1.931636023665019
+insurance_log_transformed,KNN,1,TDLAVOA,bmi,1.8301441351677714
+insurance_log_transformed,KNN,1,TDLAVOA,children,1.9261657691409073
+insurance_log_transformed,KNN,1,TDLAVOA,smoker,1.9244222064359369
+insurance_log_transformed,KNN,1,TDLAVOA,region_northeast,1.1553119965747003
+insurance_log_transformed,KNN,1,TDLAVOA,region_northwest,0.03537885220618731
+insurance_log_transformed,KNN,1,TDLAVOA,region_southeast,0.05603659421857747
+insurance_log_transformed,KNN,1,TDLAVOA,region_southwest,1.9424812035752095
+insurance_log_transformed,KNN,2,PSO,Unnamed: 0,0.0
+insurance_log_transformed,KNN,2,PSO,age,2.0
+insurance_log_transformed,KNN,2,PSO,sex,0.1496090566104376
+insurance_log_transformed,KNN,2,PSO,bmi,1.4585297343914694
+insurance_log_transformed,KNN,2,PSO,children,0.4231280082491716
+insurance_log_transformed,KNN,2,PSO,smoker,2.0
+insurance_log_transformed,KNN,2,PSO,region_northeast,0.2651781972239818
+insurance_log_transformed,KNN,2,PSO,region_northwest,1.5675326212236957
+insurance_log_transformed,KNN,2,PSO,region_southeast,0.0
+insurance_log_transformed,KNN,2,PSO,region_southwest,2.0
+insurance_log_transformed,KNN,2,GWO,Unnamed: 0,0.057138292907907784
+insurance_log_transformed,KNN,2,GWO,age,2.0
+insurance_log_transformed,KNN,2,GWO,sex,0.3368197438950395
+insurance_log_transformed,KNN,2,GWO,bmi,1.530374723109211
+insurance_log_transformed,KNN,2,GWO,children,0.5881262374293126
+insurance_log_transformed,KNN,2,GWO,smoker,2.0
+insurance_log_transformed,KNN,2,GWO,region_northeast,0.09558591990742478
+insurance_log_transformed,KNN,2,GWO,region_northwest,1.7270156898736178
+insurance_log_transformed,KNN,2,GWO,region_southeast,0.004984264499964004
+insurance_log_transformed,KNN,2,GWO,region_southwest,0.2419020130054638
+insurance_log_transformed,KNN,2,WOA,Unnamed: 0,0.0
+insurance_log_transformed,KNN,2,WOA,age,0.02102459796744383
+insurance_log_transformed,KNN,2,WOA,sex,0.0
+insurance_log_transformed,KNN,2,WOA,bmi,0.005658486007327525
+insurance_log_transformed,KNN,2,WOA,children,0.004935609411620545
+insurance_log_transformed,KNN,2,WOA,smoker,0.009567768699792758
+insurance_log_transformed,KNN,2,WOA,region_northeast,0.0
+insurance_log_transformed,KNN,2,WOA,region_northwest,0.0
+insurance_log_transformed,KNN,2,WOA,region_southeast,0.0
+insurance_log_transformed,KNN,2,WOA,region_southwest,0.02574519237744374
+insurance_log_transformed,KNN,2,TDLAVOA,Unnamed: 0,0.10925023079284565
+insurance_log_transformed,KNN,2,TDLAVOA,age,1.8833781702287393
+insurance_log_transformed,KNN,2,TDLAVOA,sex,0.12009982506033723
+insurance_log_transformed,KNN,2,TDLAVOA,bmi,1.015544807543296
+insurance_log_transformed,KNN,2,TDLAVOA,children,0.29811963200434993
+insurance_log_transformed,KNN,2,TDLAVOA,smoker,1.8770689891753367
+insurance_log_transformed,KNN,2,TDLAVOA,region_northeast,1.691644751105734
+insurance_log_transformed,KNN,2,TDLAVOA,region_northwest,1.4959453652612065
+insurance_log_transformed,KNN,2,TDLAVOA,region_southeast,1.8979581252207132
+insurance_log_transformed,KNN,2,TDLAVOA,region_southwest,1.4942329411422968
+insurance_log_transformed,KNN,3,PSO,Unnamed: 0,0.0
+insurance_log_transformed,KNN,3,PSO,age,0.6435731237452937
+insurance_log_transformed,KNN,3,PSO,sex,0.4872947068118584
+insurance_log_transformed,KNN,3,PSO,bmi,2.0
+insurance_log_transformed,KNN,3,PSO,children,0.499353303822216
+insurance_log_transformed,KNN,3,PSO,smoker,2.0
+insurance_log_transformed,KNN,3,PSO,region_northeast,1.6299602627411223
+insurance_log_transformed,KNN,3,PSO,region_northwest,0.004941252168592185
+insurance_log_transformed,KNN,3,PSO,region_southeast,2.0
+insurance_log_transformed,KNN,3,PSO,region_southwest,0.511960167893238
+insurance_log_transformed,KNN,3,GWO,Unnamed: 0,0.0
+insurance_log_transformed,KNN,3,GWO,age,1.278332520729828
+insurance_log_transformed,KNN,3,GWO,sex,0.4526020167933515
+insurance_log_transformed,KNN,3,GWO,bmi,1.9081586587618562
+insurance_log_transformed,KNN,3,GWO,children,0.31346545946432564
+insurance_log_transformed,KNN,3,GWO,smoker,2.0
+insurance_log_transformed,KNN,3,GWO,region_northeast,0.053919190910221626
+insurance_log_transformed,KNN,3,GWO,region_northwest,0.7639941230549505
+insurance_log_transformed,KNN,3,GWO,region_southeast,0.040591202844452515
+insurance_log_transformed,KNN,3,GWO,region_southwest,0.02446175954063563
+insurance_log_transformed,KNN,3,WOA,Unnamed: 0,0.13878350847963197
+insurance_log_transformed,KNN,3,WOA,age,1.0162980445187968
+insurance_log_transformed,KNN,3,WOA,sex,1.6647893744675704
+insurance_log_transformed,KNN,3,WOA,bmi,1.8679031600675116
+insurance_log_transformed,KNN,3,WOA,children,0.04632390806996447
+insurance_log_transformed,KNN,3,WOA,smoker,1.707392895121878
+insurance_log_transformed,KNN,3,WOA,region_northeast,0.7698587172953434
+insurance_log_transformed,KNN,3,WOA,region_northwest,1.9983364986458436
+insurance_log_transformed,KNN,3,WOA,region_southeast,2.0
+insurance_log_transformed,KNN,3,WOA,region_southwest,0.0611473044221987
+insurance_log_transformed,KNN,3,TDLAVOA,Unnamed: 0,0.20221226620729207
+insurance_log_transformed,KNN,3,TDLAVOA,age,0.897414394017501
+insurance_log_transformed,KNN,3,TDLAVOA,sex,0.9476848290888423
+insurance_log_transformed,KNN,3,TDLAVOA,bmi,1.4051458512864106
+insurance_log_transformed,KNN,3,TDLAVOA,children,0.19086495272931345
+insurance_log_transformed,KNN,3,TDLAVOA,smoker,1.5417872692862808
+insurance_log_transformed,KNN,3,TDLAVOA,region_northeast,0.9058362370114535
+insurance_log_transformed,KNN,3,TDLAVOA,region_northwest,1.8619824219421957
+insurance_log_transformed,KNN,3,TDLAVOA,region_southeast,1.3474510913598645
+insurance_log_transformed,KNN,3,TDLAVOA,region_southwest,1.1852119139847512
+insurance_log_transformed,KNN,4,PSO,Unnamed: 0,0.0
+insurance_log_transformed,KNN,4,PSO,age,1.4587297843601268
+insurance_log_transformed,KNN,4,PSO,sex,0.0
+insurance_log_transformed,KNN,4,PSO,bmi,1.551979531379011
+insurance_log_transformed,KNN,4,PSO,children,1.151790265043847
+insurance_log_transformed,KNN,4,PSO,smoker,1.8716851529197935
+insurance_log_transformed,KNN,4,PSO,region_northeast,0.5258860013568186
+insurance_log_transformed,KNN,4,PSO,region_northwest,0.15018583866245414
+insurance_log_transformed,KNN,4,PSO,region_southeast,0.6915240504384583
+insurance_log_transformed,KNN,4,PSO,region_southwest,0.0
+insurance_log_transformed,KNN,4,GWO,Unnamed: 0,0.0
+insurance_log_transformed,KNN,4,GWO,age,1.1730296921311398
+insurance_log_transformed,KNN,4,GWO,sex,0.0
+insurance_log_transformed,KNN,4,GWO,bmi,2.0
+insurance_log_transformed,KNN,4,GWO,children,1.257204826116281
+insurance_log_transformed,KNN,4,GWO,smoker,1.6170219871513745
+insurance_log_transformed,KNN,4,GWO,region_northeast,0.2082693303802444
+insurance_log_transformed,KNN,4,GWO,region_northwest,0.0
+insurance_log_transformed,KNN,4,GWO,region_southeast,0.2960141906352626
+insurance_log_transformed,KNN,4,GWO,region_southwest,0.009468572430094961
+insurance_log_transformed,KNN,4,WOA,Unnamed: 0,0.0
+insurance_log_transformed,KNN,4,WOA,age,1.949620303845276
+insurance_log_transformed,KNN,4,WOA,sex,0.0
+insurance_log_transformed,KNN,4,WOA,bmi,1.5619792146031548
+insurance_log_transformed,KNN,4,WOA,children,0.9078022736283375
+insurance_log_transformed,KNN,4,WOA,smoker,2.0
+insurance_log_transformed,KNN,4,WOA,region_northeast,0.000450562134398648
+insurance_log_transformed,KNN,4,WOA,region_northwest,2.0
+insurance_log_transformed,KNN,4,WOA,region_southeast,2.0
+insurance_log_transformed,KNN,4,WOA,region_southwest,0.2684569434411622
+insurance_log_transformed,KNN,4,TDLAVOA,Unnamed: 0,0.03006895836460296
+insurance_log_transformed,KNN,4,TDLAVOA,age,0.8853669655389238
+insurance_log_transformed,KNN,4,TDLAVOA,sex,0.03747769767988627
+insurance_log_transformed,KNN,4,TDLAVOA,bmi,1.73826895446648
+insurance_log_transformed,KNN,4,TDLAVOA,children,0.3237149772793127
+insurance_log_transformed,KNN,4,TDLAVOA,smoker,1.8232664536779342
+insurance_log_transformed,KNN,4,TDLAVOA,region_northeast,0.3251808501934505
+insurance_log_transformed,KNN,4,TDLAVOA,region_northwest,0.9416709547453764
+insurance_log_transformed,KNN,4,TDLAVOA,region_southeast,1.8059070720758643
+insurance_log_transformed,KNN,4,TDLAVOA,region_southwest,1.9168279153957357
+insurance_log_transformed,Lasso,0,PSO,Unnamed: 0,0.02506105545890257
+insurance_log_transformed,Lasso,0,PSO,age,0.03315844439193474
+insurance_log_transformed,Lasso,0,PSO,sex,0.0
+insurance_log_transformed,Lasso,0,PSO,bmi,1.1268182688847823
+insurance_log_transformed,Lasso,0,PSO,children,2.0
+insurance_log_transformed,Lasso,0,PSO,smoker,0.06304610802037555
+insurance_log_transformed,Lasso,0,PSO,region_northeast,0.0
+insurance_log_transformed,Lasso,0,PSO,region_northwest,1.8981496650044396
+insurance_log_transformed,Lasso,0,PSO,region_southeast,1.3056468979205318
+insurance_log_transformed,Lasso,0,PSO,region_southwest,0.11641271038857728
+insurance_log_transformed,Lasso,0,GWO,Unnamed: 0,0.02752499156627411
+insurance_log_transformed,Lasso,0,GWO,age,0.03138365021658364
+insurance_log_transformed,Lasso,0,GWO,sex,0.03855375748064417
+insurance_log_transformed,Lasso,0,GWO,bmi,2.0
+insurance_log_transformed,Lasso,0,GWO,children,2.0
+insurance_log_transformed,Lasso,0,GWO,smoker,0.06386495566678656
+insurance_log_transformed,Lasso,0,GWO,region_northeast,0.011392395387250074
+insurance_log_transformed,Lasso,0,GWO,region_northwest,0.08406032854987226
+insurance_log_transformed,Lasso,0,GWO,region_southeast,1.860597839936668
+insurance_log_transformed,Lasso,0,GWO,region_southwest,1.1413232821672172
+insurance_log_transformed,Lasso,0,WOA,Unnamed: 0,1.5236133038418593
+insurance_log_transformed,Lasso,0,WOA,age,0.03136102674682754
+insurance_log_transformed,Lasso,0,WOA,sex,0.04397559078726573
+insurance_log_transformed,Lasso,0,WOA,bmi,2.0
+insurance_log_transformed,Lasso,0,WOA,children,2.0
+insurance_log_transformed,Lasso,0,WOA,smoker,0.06917839178834458
+insurance_log_transformed,Lasso,0,WOA,region_northeast,0.0
+insurance_log_transformed,Lasso,0,WOA,region_northwest,0.034702531307152056
+insurance_log_transformed,Lasso,0,WOA,region_southeast,1.257339122026318
+insurance_log_transformed,Lasso,0,WOA,region_southwest,2.0
+insurance_log_transformed,Lasso,0,TDLAVOA,Unnamed: 0,0.15353146185113017
+insurance_log_transformed,Lasso,0,TDLAVOA,age,0.032520548168534204
+insurance_log_transformed,Lasso,0,TDLAVOA,sex,1.4226564298558395
+insurance_log_transformed,Lasso,0,TDLAVOA,bmi,0.7679048788085666
+insurance_log_transformed,Lasso,0,TDLAVOA,children,1.9265101488146863
+insurance_log_transformed,Lasso,0,TDLAVOA,smoker,1.9578297486412533
+insurance_log_transformed,Lasso,0,TDLAVOA,region_northeast,1.9834806471576936
+insurance_log_transformed,Lasso,0,TDLAVOA,region_northwest,1.9999825170705794
+insurance_log_transformed,Lasso,0,TDLAVOA,region_southeast,1.9879080165269
+insurance_log_transformed,Lasso,0,TDLAVOA,region_southwest,1.943618939142987
+insurance_log_transformed,Lasso,1,PSO,Unnamed: 0,1.2405200539796335
+insurance_log_transformed,Lasso,1,PSO,age,0.0910584793733345
+insurance_log_transformed,Lasso,1,PSO,sex,0.0
+insurance_log_transformed,Lasso,1,PSO,bmi,0.03893427303132729
+insurance_log_transformed,Lasso,1,PSO,children,0.06317103912065081
+insurance_log_transformed,Lasso,1,PSO,smoker,1.3747548592715197
+insurance_log_transformed,Lasso,1,PSO,region_northeast,0.2390715290109906
+insurance_log_transformed,Lasso,1,PSO,region_northwest,1.2138282746155478
+insurance_log_transformed,Lasso,1,PSO,region_southeast,1.5972352181629141
+insurance_log_transformed,Lasso,1,PSO,region_southwest,1.9790511829494508
+insurance_log_transformed,Lasso,1,GWO,Unnamed: 0,2.0
+insurance_log_transformed,Lasso,1,GWO,age,0.08206890633841557
+insurance_log_transformed,Lasso,1,GWO,sex,0.12796800328159308
+insurance_log_transformed,Lasso,1,GWO,bmi,0.04148414949499061
+insurance_log_transformed,Lasso,1,GWO,children,0.06246356282706391
+insurance_log_transformed,Lasso,1,GWO,smoker,2.0
+insurance_log_transformed,Lasso,1,GWO,region_northeast,0.00026646195453974435
+insurance_log_transformed,Lasso,1,GWO,region_northwest,0.002505467567106276
+insurance_log_transformed,Lasso,1,GWO,region_southeast,2.0
+insurance_log_transformed,Lasso,1,GWO,region_southwest,1.8290559328683755
+insurance_log_transformed,Lasso,1,WOA,Unnamed: 0,2.0
+insurance_log_transformed,Lasso,1,WOA,age,2.0
+insurance_log_transformed,Lasso,1,WOA,sex,0.0
+insurance_log_transformed,Lasso,1,WOA,bmi,0.039238666958248285
+insurance_log_transformed,Lasso,1,WOA,children,0.06965825565629488
+insurance_log_transformed,Lasso,1,WOA,smoker,0.4199314828771272
+insurance_log_transformed,Lasso,1,WOA,region_northeast,0.22491874104171658
+insurance_log_transformed,Lasso,1,WOA,region_northwest,0.20449287726564044
+insurance_log_transformed,Lasso,1,WOA,region_southeast,2.0
+insurance_log_transformed,Lasso,1,WOA,region_southwest,2.0
+insurance_log_transformed,Lasso,1,TDLAVOA,Unnamed: 0,1.9722755534039211
+insurance_log_transformed,Lasso,1,TDLAVOA,age,0.6457507797734628
+insurance_log_transformed,Lasso,1,TDLAVOA,sex,0.00048667894501640366
+insurance_log_transformed,Lasso,1,TDLAVOA,bmi,0.03992301269736504
+insurance_log_transformed,Lasso,1,TDLAVOA,children,0.0808844954169435
+insurance_log_transformed,Lasso,1,TDLAVOA,smoker,1.903102652413592
+insurance_log_transformed,Lasso,1,TDLAVOA,region_northeast,0.10326212191714916
+insurance_log_transformed,Lasso,1,TDLAVOA,region_northwest,0.0044238564533565965
+insurance_log_transformed,Lasso,1,TDLAVOA,region_southeast,0.9456967538778196
+insurance_log_transformed,Lasso,1,TDLAVOA,region_southwest,1.9712720745504748
+insurance_log_transformed,Lasso,2,PSO,Unnamed: 0,0.0
+insurance_log_transformed,Lasso,2,PSO,age,2.0
+insurance_log_transformed,Lasso,2,PSO,sex,0.0
+insurance_log_transformed,Lasso,2,PSO,bmi,2.0
+insurance_log_transformed,Lasso,2,PSO,children,2.0
+insurance_log_transformed,Lasso,2,PSO,smoker,2.0
+insurance_log_transformed,Lasso,2,PSO,region_northeast,0.0
+insurance_log_transformed,Lasso,2,PSO,region_northwest,0.0
+insurance_log_transformed,Lasso,2,PSO,region_southeast,2.0
+insurance_log_transformed,Lasso,2,PSO,region_southwest,0.10277506615692408
+insurance_log_transformed,Lasso,2,GWO,Unnamed: 0,0.30402053590037825
+insurance_log_transformed,Lasso,2,GWO,age,1.961016136242159
+insurance_log_transformed,Lasso,2,GWO,sex,0.0
+insurance_log_transformed,Lasso,2,GWO,bmi,1.1046941735129832
+insurance_log_transformed,Lasso,2,GWO,children,1.0040286858536456
+insurance_log_transformed,Lasso,2,GWO,smoker,2.0
+insurance_log_transformed,Lasso,2,GWO,region_northeast,0.0
+insurance_log_transformed,Lasso,2,GWO,region_northwest,0.0
+insurance_log_transformed,Lasso,2,GWO,region_southeast,0.6277364781082353
+insurance_log_transformed,Lasso,2,GWO,region_southwest,0.09710614709223285
+insurance_log_transformed,Lasso,2,WOA,Unnamed: 0,0.9452086363154545
+insurance_log_transformed,Lasso,2,WOA,age,1.2145843736834945
+insurance_log_transformed,Lasso,2,WOA,sex,0.057612844142010185
+insurance_log_transformed,Lasso,2,WOA,bmi,0.986383315750001
+insurance_log_transformed,Lasso,2,WOA,children,0.18335544766225223
+insurance_log_transformed,Lasso,2,WOA,smoker,0.4282807169811153
+insurance_log_transformed,Lasso,2,WOA,region_northeast,0.9441506328626433
+insurance_log_transformed,Lasso,2,WOA,region_northwest,1.1909451787443048
+insurance_log_transformed,Lasso,2,WOA,region_southeast,0.9441506737167852
+insurance_log_transformed,Lasso,2,WOA,region_southwest,0.3249675244632825
+insurance_log_transformed,Lasso,2,TDLAVOA,Unnamed: 0,1.9999999997825428
+insurance_log_transformed,Lasso,2,TDLAVOA,age,1.9999999998258335
+insurance_log_transformed,Lasso,2,TDLAVOA,sex,1.7566992238017614e-11
+insurance_log_transformed,Lasso,2,TDLAVOA,bmi,1.9999999999782367
+insurance_log_transformed,Lasso,2,TDLAVOA,children,1.9999999999527045
+insurance_log_transformed,Lasso,2,TDLAVOA,smoker,1.999999999606498
+insurance_log_transformed,Lasso,2,TDLAVOA,region_northeast,1.999999999818796
+insurance_log_transformed,Lasso,2,TDLAVOA,region_northwest,1.999999999929256
+insurance_log_transformed,Lasso,2,TDLAVOA,region_southeast,0.1427105870265066
+insurance_log_transformed,Lasso,2,TDLAVOA,region_southwest,0.14473506011421086
+insurance_log_transformed,Lasso,3,PSO,Unnamed: 0,0.2578490924641488
+insurance_log_transformed,Lasso,3,PSO,age,2.0
+insurance_log_transformed,Lasso,3,PSO,sex,0.0
+insurance_log_transformed,Lasso,3,PSO,bmi,2.0
+insurance_log_transformed,Lasso,3,PSO,children,0.0
+insurance_log_transformed,Lasso,3,PSO,smoker,0.035058912199455276
+insurance_log_transformed,Lasso,3,PSO,region_northeast,0.0
+insurance_log_transformed,Lasso,3,PSO,region_northwest,0.0
+insurance_log_transformed,Lasso,3,PSO,region_southeast,0.0
+insurance_log_transformed,Lasso,3,PSO,region_southwest,2.0
+insurance_log_transformed,Lasso,3,GWO,Unnamed: 0,0.2894553243984354
+insurance_log_transformed,Lasso,3,GWO,age,2.0
+insurance_log_transformed,Lasso,3,GWO,sex,0.00935732279797142
+insurance_log_transformed,Lasso,3,GWO,bmi,2.0
+insurance_log_transformed,Lasso,3,GWO,children,0.02375852182736828
+insurance_log_transformed,Lasso,3,GWO,smoker,0.03566265552793078
+insurance_log_transformed,Lasso,3,GWO,region_northeast,0.001491512385852273
+insurance_log_transformed,Lasso,3,GWO,region_northwest,0.06639750609076597
+insurance_log_transformed,Lasso,3,GWO,region_southeast,0.0151754531804085
+insurance_log_transformed,Lasso,3,GWO,region_southwest,2.0
+insurance_log_transformed,Lasso,3,WOA,Unnamed: 0,0.0628849780844943
+insurance_log_transformed,Lasso,3,WOA,age,0.48974695218879705
+insurance_log_transformed,Lasso,3,WOA,sex,0.012972194604589057
+insurance_log_transformed,Lasso,3,WOA,bmi,0.5708784229602751
+insurance_log_transformed,Lasso,3,WOA,children,0.028840464590915584
+insurance_log_transformed,Lasso,3,WOA,smoker,0.03785122502999866
+insurance_log_transformed,Lasso,3,WOA,region_northeast,0.05386180932812257
+insurance_log_transformed,Lasso,3,WOA,region_northwest,0.0
+insurance_log_transformed,Lasso,3,WOA,region_southeast,0.03402892680113868
+insurance_log_transformed,Lasso,3,WOA,region_southwest,0.44708382978389766
+insurance_log_transformed,Lasso,3,TDLAVOA,Unnamed: 0,0.34044710872297274
+insurance_log_transformed,Lasso,3,TDLAVOA,age,1.4752171547415125
+insurance_log_transformed,Lasso,3,TDLAVOA,sex,0.13366479346234283
+insurance_log_transformed,Lasso,3,TDLAVOA,bmi,0.16483506220169147
+insurance_log_transformed,Lasso,3,TDLAVOA,children,6.242728402527365e-06
+insurance_log_transformed,Lasso,3,TDLAVOA,smoker,0.031679492019276695
+insurance_log_transformed,Lasso,3,TDLAVOA,region_northeast,0.9421580597986418
+insurance_log_transformed,Lasso,3,TDLAVOA,region_northwest,1.2050321727598792
+insurance_log_transformed,Lasso,3,TDLAVOA,region_southeast,0.2446218920465861
+insurance_log_transformed,Lasso,3,TDLAVOA,region_southwest,0.10646037021504891
+insurance_log_transformed,Lasso,4,PSO,Unnamed: 0,0.0
+insurance_log_transformed,Lasso,4,PSO,age,0.07641837506920453
+insurance_log_transformed,Lasso,4,PSO,sex,0.0
+insurance_log_transformed,Lasso,4,PSO,bmi,2.0
+insurance_log_transformed,Lasso,4,PSO,children,0.10243919992265875
+insurance_log_transformed,Lasso,4,PSO,smoker,2.0
+insurance_log_transformed,Lasso,4,PSO,region_northeast,0.0
+insurance_log_transformed,Lasso,4,PSO,region_northwest,0.0
+insurance_log_transformed,Lasso,4,PSO,region_southeast,2.0
+insurance_log_transformed,Lasso,4,PSO,region_southwest,0.09686990401729992
+insurance_log_transformed,Lasso,4,GWO,Unnamed: 0,0.0004473452671912212
+insurance_log_transformed,Lasso,4,GWO,age,0.07298292851478815
+insurance_log_transformed,Lasso,4,GWO,sex,0.0
+insurance_log_transformed,Lasso,4,GWO,bmi,2.0
+insurance_log_transformed,Lasso,4,GWO,children,0.12498827643750372
+insurance_log_transformed,Lasso,4,GWO,smoker,2.0
+insurance_log_transformed,Lasso,4,GWO,region_northeast,1.7897329794471908
+insurance_log_transformed,Lasso,4,GWO,region_northwest,0.0
+insurance_log_transformed,Lasso,4,GWO,region_southeast,0.931878686267778
+insurance_log_transformed,Lasso,4,GWO,region_southwest,0.08942063520389569
+insurance_log_transformed,Lasso,4,WOA,Unnamed: 0,0.0
+insurance_log_transformed,Lasso,4,WOA,age,0.08679504939831188
+insurance_log_transformed,Lasso,4,WOA,sex,0.0
+insurance_log_transformed,Lasso,4,WOA,bmi,2.0
+insurance_log_transformed,Lasso,4,WOA,children,0.10117319816403145
+insurance_log_transformed,Lasso,4,WOA,smoker,2.0
+insurance_log_transformed,Lasso,4,WOA,region_northeast,0.10310897674503339
+insurance_log_transformed,Lasso,4,WOA,region_northwest,0.007806129206742256
+insurance_log_transformed,Lasso,4,WOA,region_southeast,0.22355531916730512
+insurance_log_transformed,Lasso,4,WOA,region_southwest,0.2260169536316714
+insurance_log_transformed,Lasso,4,TDLAVOA,Unnamed: 0,3.0203058510278897e-06
+insurance_log_transformed,Lasso,4,TDLAVOA,age,0.09797588485137305
+insurance_log_transformed,Lasso,4,TDLAVOA,sex,0.10785472236971565
+insurance_log_transformed,Lasso,4,TDLAVOA,bmi,1.9778582349292309
+insurance_log_transformed,Lasso,4,TDLAVOA,children,0.10194458523073063
+insurance_log_transformed,Lasso,4,TDLAVOA,smoker,1.9999634710826553
+insurance_log_transformed,Lasso,4,TDLAVOA,region_northeast,1.85524466860956
+insurance_log_transformed,Lasso,4,TDLAVOA,region_northwest,1.7948043603636192
+insurance_log_transformed,Lasso,4,TDLAVOA,region_southeast,0.29904488306045385
+insurance_log_transformed,Lasso,4,TDLAVOA,region_southwest,0.0005307685627219559
+insurance_log_transformed,NystroemRidge,0,PSO,Unnamed: 0,0.7101595221115478
+insurance_log_transformed,NystroemRidge,0,PSO,age,1.9609448995801628
+insurance_log_transformed,NystroemRidge,0,PSO,sex,0.057110218488867014
+insurance_log_transformed,NystroemRidge,0,PSO,bmi,2.0
+insurance_log_transformed,NystroemRidge,0,PSO,children,1.110404086225192
+insurance_log_transformed,NystroemRidge,0,PSO,smoker,0.6014213885462287
+insurance_log_transformed,NystroemRidge,0,PSO,region_northeast,0.12601456384113177
+insurance_log_transformed,NystroemRidge,0,PSO,region_northwest,2.0
+insurance_log_transformed,NystroemRidge,0,PSO,region_southeast,0.1308124796417889
+insurance_log_transformed,NystroemRidge,0,PSO,region_southwest,0.0
+insurance_log_transformed,NystroemRidge,0,GWO,Unnamed: 0,1.0408312294197561
+insurance_log_transformed,NystroemRidge,0,GWO,age,1.9652652701668163
+insurance_log_transformed,NystroemRidge,0,GWO,sex,0.013023222207417279
+insurance_log_transformed,NystroemRidge,0,GWO,bmi,2.0
+insurance_log_transformed,NystroemRidge,0,GWO,children,2.0
+insurance_log_transformed,NystroemRidge,0,GWO,smoker,1.909029303421521
+insurance_log_transformed,NystroemRidge,0,GWO,region_northeast,0.04180470646505815
+insurance_log_transformed,NystroemRidge,0,GWO,region_northwest,0.0
+insurance_log_transformed,NystroemRidge,0,GWO,region_southeast,0.010166623863413283
+insurance_log_transformed,NystroemRidge,0,GWO,region_southwest,0.11571499686539703
+insurance_log_transformed,NystroemRidge,0,WOA,Unnamed: 0,0.5285131906740933
+insurance_log_transformed,NystroemRidge,0,WOA,age,1.6513411689328095
+insurance_log_transformed,NystroemRidge,0,WOA,sex,0.06943479744656965
+insurance_log_transformed,NystroemRidge,0,WOA,bmi,2.0
+insurance_log_transformed,NystroemRidge,0,WOA,children,1.0963902029490904
+insurance_log_transformed,NystroemRidge,0,WOA,smoker,2.0
+insurance_log_transformed,NystroemRidge,0,WOA,region_northeast,0.06243054678981153
+insurance_log_transformed,NystroemRidge,0,WOA,region_northwest,0.5332248960935617
+insurance_log_transformed,NystroemRidge,0,WOA,region_southeast,2.0
+insurance_log_transformed,NystroemRidge,0,WOA,region_southwest,0.0
+insurance_log_transformed,NystroemRidge,0,TDLAVOA,Unnamed: 0,1.2935404322228097
+insurance_log_transformed,NystroemRidge,0,TDLAVOA,age,1.1585776060128012
+insurance_log_transformed,NystroemRidge,0,TDLAVOA,sex,0.03682330315391677
+insurance_log_transformed,NystroemRidge,0,TDLAVOA,bmi,1.7862845217014585
+insurance_log_transformed,NystroemRidge,0,TDLAVOA,children,0.6933648255266859
+insurance_log_transformed,NystroemRidge,0,TDLAVOA,smoker,0.6251687044934194
+insurance_log_transformed,NystroemRidge,0,TDLAVOA,region_northeast,1.173625066228543
+insurance_log_transformed,NystroemRidge,0,TDLAVOA,region_northwest,0.9012357639251081
+insurance_log_transformed,NystroemRidge,0,TDLAVOA,region_southeast,0.569508385464343
+insurance_log_transformed,NystroemRidge,0,TDLAVOA,region_southwest,1.2458640485231904
+insurance_log_transformed,NystroemRidge,1,PSO,Unnamed: 0,0.785344426681477
+insurance_log_transformed,NystroemRidge,1,PSO,age,0.7484723612282127
+insurance_log_transformed,NystroemRidge,1,PSO,sex,0.0
+insurance_log_transformed,NystroemRidge,1,PSO,bmi,2.0
+insurance_log_transformed,NystroemRidge,1,PSO,children,0.47547540307033404
+insurance_log_transformed,NystroemRidge,1,PSO,smoker,1.106079689493543
+insurance_log_transformed,NystroemRidge,1,PSO,region_northeast,1.1131591300369932
+insurance_log_transformed,NystroemRidge,1,PSO,region_northwest,0.0
+insurance_log_transformed,NystroemRidge,1,PSO,region_southeast,0.0
+insurance_log_transformed,NystroemRidge,1,PSO,region_southwest,0.0
+insurance_log_transformed,NystroemRidge,1,GWO,Unnamed: 0,1.9555525277558772
+insurance_log_transformed,NystroemRidge,1,GWO,age,0.7164338528995007
+insurance_log_transformed,NystroemRidge,1,GWO,sex,0.015646648882782884
+insurance_log_transformed,NystroemRidge,1,GWO,bmi,2.0
+insurance_log_transformed,NystroemRidge,1,GWO,children,0.09693104419042281
+insurance_log_transformed,NystroemRidge,1,GWO,smoker,0.3994238043962037
+insurance_log_transformed,NystroemRidge,1,GWO,region_northeast,0.028259429783037294
+insurance_log_transformed,NystroemRidge,1,GWO,region_northwest,0.0006199676134179521
+insurance_log_transformed,NystroemRidge,1,GWO,region_southeast,0.27257857849523265
+insurance_log_transformed,NystroemRidge,1,GWO,region_southwest,0.6855320226616272
+insurance_log_transformed,NystroemRidge,1,WOA,Unnamed: 0,0.159303866541007
+insurance_log_transformed,NystroemRidge,1,WOA,age,0.7640216080996781
+insurance_log_transformed,NystroemRidge,1,WOA,sex,0.0640476060111196
+insurance_log_transformed,NystroemRidge,1,WOA,bmi,2.0
+insurance_log_transformed,NystroemRidge,1,WOA,children,0.057797310172951415
+insurance_log_transformed,NystroemRidge,1,WOA,smoker,0.5832088899295023
+insurance_log_transformed,NystroemRidge,1,WOA,region_northeast,0.10216250402267872
+insurance_log_transformed,NystroemRidge,1,WOA,region_northwest,0.0
+insurance_log_transformed,NystroemRidge,1,WOA,region_southeast,0.0
+insurance_log_transformed,NystroemRidge,1,WOA,region_southwest,0.15080713625475536
+insurance_log_transformed,NystroemRidge,1,TDLAVOA,Unnamed: 0,0.541671946289428
+insurance_log_transformed,NystroemRidge,1,TDLAVOA,age,1.6869083599289878
+insurance_log_transformed,NystroemRidge,1,TDLAVOA,sex,0.03771755020100758
+insurance_log_transformed,NystroemRidge,1,TDLAVOA,bmi,1.958441692270412
+insurance_log_transformed,NystroemRidge,1,TDLAVOA,children,0.8622224040033902
+insurance_log_transformed,NystroemRidge,1,TDLAVOA,smoker,1.115484968885028
+insurance_log_transformed,NystroemRidge,1,TDLAVOA,region_northeast,0.43287962362015603
+insurance_log_transformed,NystroemRidge,1,TDLAVOA,region_northwest,0.02508426268550629
+insurance_log_transformed,NystroemRidge,1,TDLAVOA,region_southeast,0.08067760569833533
+insurance_log_transformed,NystroemRidge,1,TDLAVOA,region_southwest,0.1375360789301746
+insurance_log_transformed,NystroemRidge,2,PSO,Unnamed: 0,0.0
+insurance_log_transformed,NystroemRidge,2,PSO,age,2.0
+insurance_log_transformed,NystroemRidge,2,PSO,sex,0.0
+insurance_log_transformed,NystroemRidge,2,PSO,bmi,2.0
+insurance_log_transformed,NystroemRidge,2,PSO,children,1.700040266150984
+insurance_log_transformed,NystroemRidge,2,PSO,smoker,2.0
+insurance_log_transformed,NystroemRidge,2,PSO,region_northeast,0.5587337738959458
+insurance_log_transformed,NystroemRidge,2,PSO,region_northwest,0.0
+insurance_log_transformed,NystroemRidge,2,PSO,region_southeast,0.24663326202220243
+insurance_log_transformed,NystroemRidge,2,PSO,region_southwest,0.36788619854618576
+insurance_log_transformed,NystroemRidge,2,GWO,Unnamed: 0,0.057668676923165664
+insurance_log_transformed,NystroemRidge,2,GWO,age,1.476922476026746
+insurance_log_transformed,NystroemRidge,2,GWO,sex,0.0
+insurance_log_transformed,NystroemRidge,2,GWO,bmi,2.0
+insurance_log_transformed,NystroemRidge,2,GWO,children,2.0
+insurance_log_transformed,NystroemRidge,2,GWO,smoker,2.0
+insurance_log_transformed,NystroemRidge,2,GWO,region_northeast,0.6425787784557021
+insurance_log_transformed,NystroemRidge,2,GWO,region_northwest,0.09366264855068396
+insurance_log_transformed,NystroemRidge,2,GWO,region_southeast,0.5146500444721863
+insurance_log_transformed,NystroemRidge,2,GWO,region_southwest,0.3525285210451347
+insurance_log_transformed,NystroemRidge,2,WOA,Unnamed: 0,0.0
+insurance_log_transformed,NystroemRidge,2,WOA,age,2.0
+insurance_log_transformed,NystroemRidge,2,WOA,sex,0.0
+insurance_log_transformed,NystroemRidge,2,WOA,bmi,2.0
+insurance_log_transformed,NystroemRidge,2,WOA,children,1.4136592184522534
+insurance_log_transformed,NystroemRidge,2,WOA,smoker,2.0
+insurance_log_transformed,NystroemRidge,2,WOA,region_northeast,0.35146464284133455
+insurance_log_transformed,NystroemRidge,2,WOA,region_northwest,0.0
+insurance_log_transformed,NystroemRidge,2,WOA,region_southeast,0.0
+insurance_log_transformed,NystroemRidge,2,WOA,region_southwest,0.476969888199699
+insurance_log_transformed,NystroemRidge,2,TDLAVOA,Unnamed: 0,0.08361899722878473
+insurance_log_transformed,NystroemRidge,2,TDLAVOA,age,1.8078767603770254
+insurance_log_transformed,NystroemRidge,2,TDLAVOA,sex,0.0008062898836857787
+insurance_log_transformed,NystroemRidge,2,TDLAVOA,bmi,1.9934192417428998
+insurance_log_transformed,NystroemRidge,2,TDLAVOA,children,0.4993419508403151
+insurance_log_transformed,NystroemRidge,2,TDLAVOA,smoker,1.9246676312935769
+insurance_log_transformed,NystroemRidge,2,TDLAVOA,region_northeast,0.956435274980552
+insurance_log_transformed,NystroemRidge,2,TDLAVOA,region_northwest,1.5418183079302896
+insurance_log_transformed,NystroemRidge,2,TDLAVOA,region_southeast,0.7492882397917423
+insurance_log_transformed,NystroemRidge,2,TDLAVOA,region_southwest,0.2622531621715212
+insurance_log_transformed,NystroemRidge,3,PSO,Unnamed: 0,0.0
+insurance_log_transformed,NystroemRidge,3,PSO,age,0.6278655953292304
+insurance_log_transformed,NystroemRidge,3,PSO,sex,0.5184550408944695
+insurance_log_transformed,NystroemRidge,3,PSO,bmi,1.2475978741844778
+insurance_log_transformed,NystroemRidge,3,PSO,children,0.33322768164649985
+insurance_log_transformed,NystroemRidge,3,PSO,smoker,2.0
+insurance_log_transformed,NystroemRidge,3,PSO,region_northeast,0.09835077093227167
+insurance_log_transformed,NystroemRidge,3,PSO,region_northwest,2.0
+insurance_log_transformed,NystroemRidge,3,PSO,region_southeast,0.0
+insurance_log_transformed,NystroemRidge,3,PSO,region_southwest,0.0
+insurance_log_transformed,NystroemRidge,3,GWO,Unnamed: 0,0.006152542301342087
+insurance_log_transformed,NystroemRidge,3,GWO,age,0.6087344037933641
+insurance_log_transformed,NystroemRidge,3,GWO,sex,0.38963713699141184
+insurance_log_transformed,NystroemRidge,3,GWO,bmi,1.2940595768415009
+insurance_log_transformed,NystroemRidge,3,GWO,children,0.38626026858099166
+insurance_log_transformed,NystroemRidge,3,GWO,smoker,2.0
+insurance_log_transformed,NystroemRidge,3,GWO,region_northeast,0.11117536803113036
+insurance_log_transformed,NystroemRidge,3,GWO,region_northwest,1.9005583827099741
+insurance_log_transformed,NystroemRidge,3,GWO,region_southeast,0.00016954375407682838
+insurance_log_transformed,NystroemRidge,3,GWO,region_southwest,0.005603524751389233
+insurance_log_transformed,NystroemRidge,3,WOA,Unnamed: 0,1.4378592049410734
+insurance_log_transformed,NystroemRidge,3,WOA,age,0.5661555322110654
+insurance_log_transformed,NystroemRidge,3,WOA,sex,0.3528253999388544
+insurance_log_transformed,NystroemRidge,3,WOA,bmi,1.3183585412383032
+insurance_log_transformed,NystroemRidge,3,WOA,children,1.5099683731119884
+insurance_log_transformed,NystroemRidge,3,WOA,smoker,2.0
+insurance_log_transformed,NystroemRidge,3,WOA,region_northeast,0.6413539289834318
+insurance_log_transformed,NystroemRidge,3,WOA,region_northwest,2.0
+insurance_log_transformed,NystroemRidge,3,WOA,region_southeast,1.0693526952541892
+insurance_log_transformed,NystroemRidge,3,WOA,region_southwest,0.2848672358269296
+insurance_log_transformed,NystroemRidge,3,TDLAVOA,Unnamed: 0,1.9963256878374096
+insurance_log_transformed,NystroemRidge,3,TDLAVOA,age,0.6272112466465123
+insurance_log_transformed,NystroemRidge,3,TDLAVOA,sex,0.4296554375948791
+insurance_log_transformed,NystroemRidge,3,TDLAVOA,bmi,1.251108673298932
+insurance_log_transformed,NystroemRidge,3,TDLAVOA,children,0.0679618408702889
+insurance_log_transformed,NystroemRidge,3,TDLAVOA,smoker,1.9975473350464232
+insurance_log_transformed,NystroemRidge,3,TDLAVOA,region_northeast,1.99852706574244
+insurance_log_transformed,NystroemRidge,3,TDLAVOA,region_northwest,0.00014855268520738086
+insurance_log_transformed,NystroemRidge,3,TDLAVOA,region_southeast,0.015381976310169698
+insurance_log_transformed,NystroemRidge,3,TDLAVOA,region_southwest,0.007070783428102876
+insurance_log_transformed,NystroemRidge,4,PSO,Unnamed: 0,0.0
+insurance_log_transformed,NystroemRidge,4,PSO,age,0.7885325912971963
+insurance_log_transformed,NystroemRidge,4,PSO,sex,0.2557306195206157
+insurance_log_transformed,NystroemRidge,4,PSO,bmi,1.2713662271906925
+insurance_log_transformed,NystroemRidge,4,PSO,children,0.5229923282432475
+insurance_log_transformed,NystroemRidge,4,PSO,smoker,2.0
+insurance_log_transformed,NystroemRidge,4,PSO,region_northeast,0.10123348188856159
+insurance_log_transformed,NystroemRidge,4,PSO,region_northwest,0.0
+insurance_log_transformed,NystroemRidge,4,PSO,region_southeast,0.0
+insurance_log_transformed,NystroemRidge,4,PSO,region_southwest,0.09741686319541837
+insurance_log_transformed,NystroemRidge,4,GWO,Unnamed: 0,0.0001793584548248221
+insurance_log_transformed,NystroemRidge,4,GWO,age,1.8704808791772336
+insurance_log_transformed,NystroemRidge,4,GWO,sex,0.13722477018725301
+insurance_log_transformed,NystroemRidge,4,GWO,bmi,1.191913144195419
+insurance_log_transformed,NystroemRidge,4,GWO,children,0.050826965927849514
+insurance_log_transformed,NystroemRidge,4,GWO,smoker,2.0
+insurance_log_transformed,NystroemRidge,4,GWO,region_northeast,0.0
+insurance_log_transformed,NystroemRidge,4,GWO,region_northwest,0.013765973616105563
+insurance_log_transformed,NystroemRidge,4,GWO,region_southeast,0.2770649377052257
+insurance_log_transformed,NystroemRidge,4,GWO,region_southwest,0.2674771054615181
+insurance_log_transformed,NystroemRidge,4,WOA,Unnamed: 0,0.007099103163793428
+insurance_log_transformed,NystroemRidge,4,WOA,age,0.7432486427569232
+insurance_log_transformed,NystroemRidge,4,WOA,sex,0.0697753481765494
+insurance_log_transformed,NystroemRidge,4,WOA,bmi,1.2270051587441637
+insurance_log_transformed,NystroemRidge,4,WOA,children,0.06046594566520941
+insurance_log_transformed,NystroemRidge,4,WOA,smoker,2.0
+insurance_log_transformed,NystroemRidge,4,WOA,region_northeast,0.9915422540409232
+insurance_log_transformed,NystroemRidge,4,WOA,region_northwest,0.10117855004880955
+insurance_log_transformed,NystroemRidge,4,WOA,region_southeast,0.17720948207062315
+insurance_log_transformed,NystroemRidge,4,WOA,region_southwest,0.5812750191942783
+insurance_log_transformed,NystroemRidge,4,TDLAVOA,Unnamed: 0,0.004412597470796765
+insurance_log_transformed,NystroemRidge,4,TDLAVOA,age,0.8828510307847233
+insurance_log_transformed,NystroemRidge,4,TDLAVOA,sex,0.4100410356182059
+insurance_log_transformed,NystroemRidge,4,TDLAVOA,bmi,1.3259968172937278
+insurance_log_transformed,NystroemRidge,4,TDLAVOA,children,0.4787660782933316
+insurance_log_transformed,NystroemRidge,4,TDLAVOA,smoker,1.9359931845509968
+insurance_log_transformed,NystroemRidge,4,TDLAVOA,region_northeast,0.0006960469104958444
+insurance_log_transformed,NystroemRidge,4,TDLAVOA,region_northwest,0.000866204363426039
+insurance_log_transformed,NystroemRidge,4,TDLAVOA,region_southeast,0.12384740295231426
+insurance_log_transformed,NystroemRidge,4,TDLAVOA,region_southwest,0.08215882420003182
+insurance_log_transformed,Ridge,0,PSO,Unnamed: 0,1.505258883161324
+insurance_log_transformed,Ridge,0,PSO,age,0.08062561094467735
+insurance_log_transformed,Ridge,0,PSO,sex,1.682048260051833
+insurance_log_transformed,Ridge,0,PSO,bmi,1.4475479611824948
+insurance_log_transformed,Ridge,0,PSO,children,1.7832396303859361
+insurance_log_transformed,Ridge,0,PSO,smoker,0.2615058962471366
+insurance_log_transformed,Ridge,0,PSO,region_northeast,1.0106770586747194
+insurance_log_transformed,Ridge,0,PSO,region_northwest,1.939533594767378
+insurance_log_transformed,Ridge,0,PSO,region_southeast,1.3080321242106534
+insurance_log_transformed,Ridge,0,PSO,region_southwest,0.7594156502222229
+insurance_log_transformed,Ridge,0,GWO,Unnamed: 0,0.0014827956739319182
+insurance_log_transformed,Ridge,0,GWO,age,0.08321555411287947
+insurance_log_transformed,Ridge,0,GWO,sex,0.000163165737906978
+insurance_log_transformed,Ridge,0,GWO,bmi,1.6212488232510411
+insurance_log_transformed,Ridge,0,GWO,children,1.6154549449003415
+insurance_log_transformed,Ridge,0,GWO,smoker,0.2560671364919476
+insurance_log_transformed,Ridge,0,GWO,region_northeast,0.002395528530126801
+insurance_log_transformed,Ridge,0,GWO,region_northwest,0.0
+insurance_log_transformed,Ridge,0,GWO,region_southeast,1.7818655854940861
+insurance_log_transformed,Ridge,0,GWO,region_southwest,1.0684061946737389
+insurance_log_transformed,Ridge,0,WOA,Unnamed: 0,0.4947007190002879
+insurance_log_transformed,Ridge,0,WOA,age,0.08155096945653358
+insurance_log_transformed,Ridge,0,WOA,sex,0.46017436330540296
+insurance_log_transformed,Ridge,0,WOA,bmi,0.5190672637675724
+insurance_log_transformed,Ridge,0,WOA,children,0.430772447738758
+insurance_log_transformed,Ridge,0,WOA,smoker,0.2664740694614749
+insurance_log_transformed,Ridge,0,WOA,region_northeast,0.31579486997585254
+insurance_log_transformed,Ridge,0,WOA,region_northwest,0.4859035487794249
+insurance_log_transformed,Ridge,0,WOA,region_southeast,0.41973587270217627
+insurance_log_transformed,Ridge,0,WOA,region_southwest,0.3429133697814545
+insurance_log_transformed,Ridge,0,TDLAVOA,Unnamed: 0,0.8479380230828074
+insurance_log_transformed,Ridge,0,TDLAVOA,age,0.08125869098309026
+insurance_log_transformed,Ridge,0,TDLAVOA,sex,0.4221114296204288
+insurance_log_transformed,Ridge,0,TDLAVOA,bmi,0.551208244126565
+insurance_log_transformed,Ridge,0,TDLAVOA,children,0.48524178135805385
+insurance_log_transformed,Ridge,0,TDLAVOA,smoker,0.26240702152778156
+insurance_log_transformed,Ridge,0,TDLAVOA,region_northeast,0.05895554005188627
+insurance_log_transformed,Ridge,0,TDLAVOA,region_northwest,0.7841036924566018
+insurance_log_transformed,Ridge,0,TDLAVOA,region_southeast,0.32663889074098507
+insurance_log_transformed,Ridge,0,TDLAVOA,region_southwest,0.14320095303517225
+insurance_log_transformed,Ridge,1,PSO,Unnamed: 0,1.2991733483020222
+insurance_log_transformed,Ridge,1,PSO,age,0.1345039285281443
+insurance_log_transformed,Ridge,1,PSO,sex,0.0
+insurance_log_transformed,Ridge,1,PSO,bmi,0.0630289474352323
+insurance_log_transformed,Ridge,1,PSO,children,0.03211327955199112
+insurance_log_transformed,Ridge,1,PSO,smoker,2.0
+insurance_log_transformed,Ridge,1,PSO,region_northeast,0.03309392507760478
+insurance_log_transformed,Ridge,1,PSO,region_northwest,1.5783214998069006
+insurance_log_transformed,Ridge,1,PSO,region_southeast,1.642557876595069
+insurance_log_transformed,Ridge,1,PSO,region_southwest,1.4555040201120661
+insurance_log_transformed,Ridge,1,GWO,Unnamed: 0,1.1769639345417804
+insurance_log_transformed,Ridge,1,GWO,age,0.13192280145771787
+insurance_log_transformed,Ridge,1,GWO,sex,0.0
+insurance_log_transformed,Ridge,1,GWO,bmi,0.06512321537827666
+insurance_log_transformed,Ridge,1,GWO,children,0.03314773353387557
+insurance_log_transformed,Ridge,1,GWO,smoker,1.8207378369283251
+insurance_log_transformed,Ridge,1,GWO,region_northeast,1.0027452576170706
+insurance_log_transformed,Ridge,1,GWO,region_northwest,2.0
+insurance_log_transformed,Ridge,1,GWO,region_southeast,0.03087880794893601
+insurance_log_transformed,Ridge,1,GWO,region_southwest,1.291071444803679
+insurance_log_transformed,Ridge,1,WOA,Unnamed: 0,0.3742391835637783
+insurance_log_transformed,Ridge,1,WOA,age,0.1412632807092367
+insurance_log_transformed,Ridge,1,WOA,sex,2.0
+insurance_log_transformed,Ridge,1,WOA,bmi,2.0
+insurance_log_transformed,Ridge,1,WOA,children,0.03308413773609269
+insurance_log_transformed,Ridge,1,WOA,smoker,2.0
+insurance_log_transformed,Ridge,1,WOA,region_northeast,1.839395658329519
+insurance_log_transformed,Ridge,1,WOA,region_northwest,0.01482939198572519
+insurance_log_transformed,Ridge,1,WOA,region_southeast,0.9005188690040367
+insurance_log_transformed,Ridge,1,WOA,region_southwest,2.0
+insurance_log_transformed,Ridge,1,TDLAVOA,Unnamed: 0,1.1440487211026584
+insurance_log_transformed,Ridge,1,TDLAVOA,age,0.13495687440703763
+insurance_log_transformed,Ridge,1,TDLAVOA,sex,0.9336680384742545
+insurance_log_transformed,Ridge,1,TDLAVOA,bmi,0.07156464404296377
+insurance_log_transformed,Ridge,1,TDLAVOA,children,1.380409259774797
+insurance_log_transformed,Ridge,1,TDLAVOA,smoker,1.9821109805029418
+insurance_log_transformed,Ridge,1,TDLAVOA,region_northeast,0.017036412758659407
+insurance_log_transformed,Ridge,1,TDLAVOA,region_northwest,1.024861073791435
+insurance_log_transformed,Ridge,1,TDLAVOA,region_southeast,0.40228067009203783
+insurance_log_transformed,Ridge,1,TDLAVOA,region_southwest,0.5352178116851369
+insurance_log_transformed,Ridge,2,PSO,Unnamed: 0,1.51631576632015
+insurance_log_transformed,Ridge,2,PSO,age,2.0
+insurance_log_transformed,Ridge,2,PSO,sex,0.0
+insurance_log_transformed,Ridge,2,PSO,bmi,2.0
+insurance_log_transformed,Ridge,2,PSO,children,2.0
+insurance_log_transformed,Ridge,2,PSO,smoker,2.0
+insurance_log_transformed,Ridge,2,PSO,region_northeast,0.07686509712721559
+insurance_log_transformed,Ridge,2,PSO,region_northwest,2.0
+insurance_log_transformed,Ridge,2,PSO,region_southeast,0.0
+insurance_log_transformed,Ridge,2,PSO,region_southwest,0.0
+insurance_log_transformed,Ridge,2,GWO,Unnamed: 0,0.0133795558619014
+insurance_log_transformed,Ridge,2,GWO,age,2.0
+insurance_log_transformed,Ridge,2,GWO,sex,0.0
+insurance_log_transformed,Ridge,2,GWO,bmi,1.9313947940198115
+insurance_log_transformed,Ridge,2,GWO,children,2.0
+insurance_log_transformed,Ridge,2,GWO,smoker,2.0
+insurance_log_transformed,Ridge,2,GWO,region_northeast,0.00018304928380220758
+insurance_log_transformed,Ridge,2,GWO,region_northwest,0.0
+insurance_log_transformed,Ridge,2,GWO,region_southeast,2.0
+insurance_log_transformed,Ridge,2,GWO,region_southwest,0.039304950426004105
+insurance_log_transformed,Ridge,2,WOA,Unnamed: 0,2.0
+insurance_log_transformed,Ridge,2,WOA,age,2.0
+insurance_log_transformed,Ridge,2,WOA,sex,0.0
+insurance_log_transformed,Ridge,2,WOA,bmi,2.0
+insurance_log_transformed,Ridge,2,WOA,children,2.0
+insurance_log_transformed,Ridge,2,WOA,smoker,2.0
+insurance_log_transformed,Ridge,2,WOA,region_northeast,2.0
+insurance_log_transformed,Ridge,2,WOA,region_northwest,0.0
+insurance_log_transformed,Ridge,2,WOA,region_southeast,0.0
+insurance_log_transformed,Ridge,2,WOA,region_southwest,0.0
+insurance_log_transformed,Ridge,2,TDLAVOA,Unnamed: 0,2.0
+insurance_log_transformed,Ridge,2,TDLAVOA,age,2.0
+insurance_log_transformed,Ridge,2,TDLAVOA,sex,5.45142699949986e-12
+insurance_log_transformed,Ridge,2,TDLAVOA,bmi,1.9999999999980895
+insurance_log_transformed,Ridge,2,TDLAVOA,children,2.0
+insurance_log_transformed,Ridge,2,TDLAVOA,smoker,1.9999999999999698
+insurance_log_transformed,Ridge,2,TDLAVOA,region_northeast,2.0284558105395083e-11
+insurance_log_transformed,Ridge,2,TDLAVOA,region_northwest,9.425330692288359e-14
+insurance_log_transformed,Ridge,2,TDLAVOA,region_southeast,1.9999999999999865
+insurance_log_transformed,Ridge,2,TDLAVOA,region_southwest,0.03707965476393365
+insurance_log_transformed,Ridge,3,PSO,Unnamed: 0,1.7528745324284087
+insurance_log_transformed,Ridge,3,PSO,age,1.9076026178929555
+insurance_log_transformed,Ridge,3,PSO,sex,0.0
+insurance_log_transformed,Ridge,3,PSO,bmi,2.0
+insurance_log_transformed,Ridge,3,PSO,children,0.0
+insurance_log_transformed,Ridge,3,PSO,smoker,0.16537585347785527
+insurance_log_transformed,Ridge,3,PSO,region_northeast,0.06018151695960445
+insurance_log_transformed,Ridge,3,PSO,region_northwest,1.9467024805141209
+insurance_log_transformed,Ridge,3,PSO,region_southeast,1.9972316509204093
+insurance_log_transformed,Ridge,3,PSO,region_southwest,0.0
+insurance_log_transformed,Ridge,3,GWO,Unnamed: 0,0.984763130930828
+insurance_log_transformed,Ridge,3,GWO,age,1.8010288291605134
+insurance_log_transformed,Ridge,3,GWO,sex,0.003424656559011414
+insurance_log_transformed,Ridge,3,GWO,bmi,2.0
+insurance_log_transformed,Ridge,3,GWO,children,0.0
+insurance_log_transformed,Ridge,3,GWO,smoker,0.1794257732040806
+insurance_log_transformed,Ridge,3,GWO,region_northeast,0.0020791185913812443
+insurance_log_transformed,Ridge,3,GWO,region_northwest,0.004527031278403635
+insurance_log_transformed,Ridge,3,GWO,region_southeast,0.021403593400150175
+insurance_log_transformed,Ridge,3,GWO,region_southwest,1.3541114819510642
+insurance_log_transformed,Ridge,3,WOA,Unnamed: 0,1.9919121575842602
+insurance_log_transformed,Ridge,3,WOA,age,1.9997470922029277
+insurance_log_transformed,Ridge,3,WOA,sex,0.0
+insurance_log_transformed,Ridge,3,WOA,bmi,1.9915520739550918
+insurance_log_transformed,Ridge,3,WOA,children,1.9910784120947136
+insurance_log_transformed,Ridge,3,WOA,smoker,0.1644240340990916
+insurance_log_transformed,Ridge,3,WOA,region_northeast,1.99434911789687
+insurance_log_transformed,Ridge,3,WOA,region_northwest,0.151543283112455
+insurance_log_transformed,Ridge,3,WOA,region_southeast,0.16600287149621565
+insurance_log_transformed,Ridge,3,WOA,region_southwest,1.993907218646366
+insurance_log_transformed,Ridge,3,TDLAVOA,Unnamed: 0,8.310509780767144e-07
+insurance_log_transformed,Ridge,3,TDLAVOA,age,1.9999851288426191
+insurance_log_transformed,Ridge,3,TDLAVOA,sex,2.573611861355766e-06
+insurance_log_transformed,Ridge,3,TDLAVOA,bmi,1.5537073437407138
+insurance_log_transformed,Ridge,3,TDLAVOA,children,5.542845793734243e-07
+insurance_log_transformed,Ridge,3,TDLAVOA,smoker,0.16711262793484652
+insurance_log_transformed,Ridge,3,TDLAVOA,region_northeast,0.05713252776212908
+insurance_log_transformed,Ridge,3,TDLAVOA,region_northwest,1.871695701775395
+insurance_log_transformed,Ridge,3,TDLAVOA,region_southeast,0.5720894427568716
+insurance_log_transformed,Ridge,3,TDLAVOA,region_southwest,1.5022431606479902e-06
+insurance_log_transformed,Ridge,4,PSO,Unnamed: 0,0.0
+insurance_log_transformed,Ridge,4,PSO,age,0.12383438100679689
+insurance_log_transformed,Ridge,4,PSO,sex,2.0
+insurance_log_transformed,Ridge,4,PSO,bmi,1.9394956098788665
+insurance_log_transformed,Ridge,4,PSO,children,0.7427144017799355
+insurance_log_transformed,Ridge,4,PSO,smoker,2.0
+insurance_log_transformed,Ridge,4,PSO,region_northeast,0.0
+insurance_log_transformed,Ridge,4,PSO,region_northwest,0.0
+insurance_log_transformed,Ridge,4,PSO,region_southeast,0.20057757136454066
+insurance_log_transformed,Ridge,4,PSO,region_southwest,0.04958398879622994
+insurance_log_transformed,Ridge,4,GWO,Unnamed: 0,0.0
+insurance_log_transformed,Ridge,4,GWO,age,0.13864264960207964
+insurance_log_transformed,Ridge,4,GWO,sex,0.0009098486238644541
+insurance_log_transformed,Ridge,4,GWO,bmi,1.918260001280607
+insurance_log_transformed,Ridge,4,GWO,children,0.04118147630696347
+insurance_log_transformed,Ridge,4,GWO,smoker,1.9935559647187742
+insurance_log_transformed,Ridge,4,GWO,region_northeast,0.7207335982096472
+insurance_log_transformed,Ridge,4,GWO,region_northwest,0.0
+insurance_log_transformed,Ridge,4,GWO,region_southeast,2.0
+insurance_log_transformed,Ridge,4,GWO,region_southwest,0.03461473078533713
+insurance_log_transformed,Ridge,4,WOA,Unnamed: 0,0.0
+insurance_log_transformed,Ridge,4,WOA,age,0.15792487664744978
+insurance_log_transformed,Ridge,4,WOA,sex,0.0
+insurance_log_transformed,Ridge,4,WOA,bmi,2.0
+insurance_log_transformed,Ridge,4,WOA,children,0.0
+insurance_log_transformed,Ridge,4,WOA,smoker,2.0
+insurance_log_transformed,Ridge,4,WOA,region_northeast,0.0
+insurance_log_transformed,Ridge,4,WOA,region_northwest,2.0
+insurance_log_transformed,Ridge,4,WOA,region_southeast,0.0
+insurance_log_transformed,Ridge,4,WOA,region_southwest,2.0
+insurance_log_transformed,Ridge,4,TDLAVOA,Unnamed: 0,2.0979068510960235e-05
+insurance_log_transformed,Ridge,4,TDLAVOA,age,1.9999965201210914
+insurance_log_transformed,Ridge,4,TDLAVOA,sex,0.0
+insurance_log_transformed,Ridge,4,TDLAVOA,bmi,1.9999923256137964
+insurance_log_transformed,Ridge,4,TDLAVOA,children,1.9999967320064862
+insurance_log_transformed,Ridge,4,TDLAVOA,smoker,1.9999892988266628
+insurance_log_transformed,Ridge,4,TDLAVOA,region_northeast,1.9999960234633392
+insurance_log_transformed,Ridge,4,TDLAVOA,region_northwest,0.034093267922686916
+insurance_log_transformed,Ridge,4,TDLAVOA,region_southeast,1.9999971823412137
+insurance_log_transformed,Ridge,4,TDLAVOA,region_southwest,0.01979775097421733

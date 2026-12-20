@@ -1,0 +1,317 @@
+{
+  "dataset": "USA_Housing_log_transformed",
+  "model": "DecisionTree",
+  "seed": 234067940,
+  "n_trials": 30,
+  "cv_folds": 3,
+  "objective": "mean CV RMSE",
+  "best_cv_rmse": 165665.9923324817,
+  "best_params": {
+    "max_depth": 15,
+    "min_samples_split": 10,
+    "min_samples_leaf": 5,
+    "max_features": 0.9655029263312185
+  },
+  "trials": [
+    {
+      "number": 0,
+      "value": 176011.46666276676,
+      "params": {
+        "max_depth": 15,
+        "min_samples_split": 14,
+        "min_samples_leaf": 6,
+        "max_features": 0.6510272062939304
+      }
+    },
+    {
+      "number": 1,
+      "value": 175230.61215522108,
+      "params": {
+        "max_depth": 18,
+        "min_samples_split": 9,
+        "min_samples_leaf": 1,
+        "max_features": 0.9193188712889302
+      }
+    },
+    {
+      "number": 2,
+      "value": 192511.17083232696,
+      "params": {
+        "max_depth": 16,
+        "min_samples_split": 20,
+        "min_samples_leaf": 6,
+        "max_features": 0.34165297730259997
+      }
+    },
+    {
+      "number": 3,
+      "value": 197210.03409219315,
+      "params": {
+        "max_depth": 9,
+        "min_samples_split": 13,
+        "min_samples_leaf": 8,
+        "max_features": 0.3945071852945325
+      }
+    },
+    {
+      "number": 4,
+      "value": 207040.99232701198,
+      "params": {
+        "max_depth": 5,
+        "min_samples_split": 11,
+        "min_samples_leaf": 8,
+        "max_features": 0.9702658259919259
+      }
+    },
+    {
+      "number": 5,
+      "value": 178816.82232880246,
+      "params": {
+        "max_depth": 8,
+        "min_samples_split": 15,
+        "min_samples_leaf": 3,
+        "max_features": 0.7040280865510945
+      }
+    },
+    {
+      "number": 6,
+      "value": 187409.8632174605,
+      "params": {
+        "max_depth": 12,
+        "min_samples_split": 8,
+        "min_samples_leaf": 1,
+        "max_features": 0.6605156807133097
+      }
+    },
+    {
+      "number": 7,
+      "value": 171710.9745973246,
+      "params": {
+        "max_depth": 14,
+        "min_samples_split": 6,
+        "min_samples_leaf": 7,
+        "max_features": 0.7352762031362654
+      }
+    },
+    {
+      "number": 8,
+      "value": 176548.60543181514,
+      "params": {
+        "max_depth": 19,
+        "min_samples_split": 7,
+        "min_samples_leaf": 4,
+        "max_features": 0.5978045510689877
+      }
+    },
+    {
+      "number": 9,
+      "value": 165665.9923324817,
+      "params": {
+        "max_depth": 15,
+        "min_samples_split": 10,
+        "min_samples_leaf": 5,
+        "max_features": 0.9655029263312185
+      }
+    },
+    {
+      "number": 10,
+      "value": 172088.41674351145,
+      "params": {
+        "max_depth": 19,
+        "min_samples_split": 17,
+        "min_samples_leaf": 2,
+        "max_features": 0.8052642702831059
+      }
+    },
+    {
+      "number": 11,
+      "value": 172558.23420852632,
+      "params": {
+        "max_depth": 14,
+        "min_samples_split": 5,
+        "min_samples_leaf": 6,
+        "max_features": 0.6599078801331248
+      }
+    },
+    {
+      "number": 12,
+      "value": 166679.56821160522,
+      "params": {
+        "max_depth": 15,
+        "min_samples_split": 12,
+        "min_samples_leaf": 5,
+        "max_features": 0.969662573766207
+      }
+    },
+    {
+      "number": 13,
+      "value": 166887.36159423142,
+      "params": {
+        "max_depth": 18,
+        "min_samples_split": 11,
+        "min_samples_leaf": 6,
+        "max_features": 0.8429467455036715
+      }
+    },
+    {
+      "number": 14,
+      "value": 168748.98295343292,
+      "params": {
+        "max_depth": 14,
+        "min_samples_split": 9,
+        "min_samples_leaf": 4,
+        "max_features": 0.8364006895531841
+      }
+    },
+    {
+      "number": 15,
+      "value": 172239.09144928973,
+      "params": {
+        "max_depth": 9,
+        "min_samples_split": 11,
+        "min_samples_leaf": 2,
+        "max_features": 0.9532038324525794
+      }
+    },
+    {
+      "number": 16,
+      "value": 166343.56362677107,
+      "params": {
+        "max_depth": 15,
+        "min_samples_split": 16,
+        "min_samples_leaf": 5,
+        "max_features": 0.9862780248076112
+      }
+    },
+    {
+      "number": 17,
+      "value": 168062.41668760602,
+      "params": {
+        "max_depth": 14,
+        "min_samples_split": 18,
+        "min_samples_leaf": 6,
+        "max_features": 0.8920726973012826
+      }
+    },
+    {
+      "number": 18,
+      "value": 171838.96678564057,
+      "params": {
+        "max_depth": 8,
+        "min_samples_split": 15,
+        "min_samples_leaf": 4,
+        "max_features": 0.9664986899832918
+      }
+    },
+    {
+      "number": 19,
+      "value": 167177.09837649247,
+      "params": {
+        "max_depth": 13,
+        "min_samples_split": 19,
+        "min_samples_leaf": 3,
+        "max_features": 0.8517965008139288
+      }
+    },
+    {
+      "number": 20,
+      "value": 166124.1408214456,
+      "params": {
+        "max_depth": 20,
+        "min_samples_split": 10,
+        "min_samples_leaf": 5,
+        "max_features": 0.9927030729674577
+      }
+    },
+    {
+      "number": 21,
+      "value": 168046.3548459986,
+      "params": {
+        "max_depth": 17,
+        "min_samples_split": 15,
+        "min_samples_leaf": 7,
+        "max_features": 0.9656811393860478
+      }
+    },
+    {
+      "number": 22,
+      "value": 166904.39333494948,
+      "params": {
+        "max_depth": 20,
+        "min_samples_split": 14,
+        "min_samples_leaf": 5,
+        "max_features": 0.9393500543408023
+      }
+    },
+    {
+      "number": 23,
+      "value": 169498.44053339248,
+      "params": {
+        "max_depth": 20,
+        "min_samples_split": 19,
+        "min_samples_leaf": 5,
+        "max_features": 0.9436702542797609
+      }
+    },
+    {
+      "number": 24,
+      "value": 169451.30242809796,
+      "params": {
+        "max_depth": 13,
+        "min_samples_split": 15,
+        "min_samples_leaf": 7,
+        "max_features": 0.9792353074505548
+      }
+    },
+    {
+      "number": 25,
+      "value": 166887.36159423142,
+      "params": {
+        "max_depth": 14,
+        "min_samples_split": 7,
+        "min_samples_leaf": 6,
+        "max_features": 0.9933800659438399
+      }
+    },
+    {
+      "number": 26,
+      "value": 166052.84816100236,
+      "params": {
+        "max_depth": 19,
+        "min_samples_split": 10,
+        "min_samples_leaf": 4,
+        "max_features": 0.9620815113191077
+      }
+    },
+    {
+      "number": 27,
+      "value": 171901.84493260746,
+      "params": {
+        "max_depth": 17,
+        "min_samples_split": 12,
+        "min_samples_leaf": 2,
+        "max_features": 0.8209220222586878
+      }
+    },
+    {
+      "number": 28,
+      "value": 166887.36159423142,
+      "params": {
+        "max_depth": 19,
+        "min_samples_split": 10,
+        "min_samples_leaf": 6,
+        "max_features": 0.9624304239484675
+      }
+    },
+    {
+      "number": 29,
+      "value": 166124.1408214456,
+      "params": {
+        "max_depth": 20,
+        "min_samples_split": 3,
+        "min_samples_leaf": 5,
+        "max_features": 0.9903843616495632
+      }
+    }
+  ]
+}

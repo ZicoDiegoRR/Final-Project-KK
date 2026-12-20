@@ -1,0 +1,126 @@
+dataset,run,feature,mi_score
+california_housing_price_log_transformed,0,Unnamed: 0,0.704289082642723
+california_housing_price_log_transformed,0,MedInc,0.3783489866781249
+california_housing_price_log_transformed,0,HouseAge,0.03518583578690215
+california_housing_price_log_transformed,0,AveRooms,0.10483211966698924
+california_housing_price_log_transformed,0,AveBedrms,0.024165942434593468
+california_housing_price_log_transformed,0,Population,0.016634503957768665
+california_housing_price_log_transformed,0,AveOccup,0.06492119712645383
+california_housing_price_log_transformed,0,Latitude,0.3579055234591868
+california_housing_price_log_transformed,0,Longitude,0.3981667960575841
+california_housing_price_log_transformed,1,Unnamed: 0,0.711143948095116
+california_housing_price_log_transformed,1,MedInc,0.3804670940026629
+california_housing_price_log_transformed,1,HouseAge,0.03333618763566726
+california_housing_price_log_transformed,1,AveRooms,0.09666053924643414
+california_housing_price_log_transformed,1,AveBedrms,0.026191128199905656
+california_housing_price_log_transformed,1,Population,0.014499082628825377
+california_housing_price_log_transformed,1,AveOccup,0.0682285566591947
+california_housing_price_log_transformed,1,Latitude,0.3591011940062101
+california_housing_price_log_transformed,1,Longitude,0.40319749217960954
+california_housing_price_log_transformed,2,Unnamed: 0,0.7165833613325425
+california_housing_price_log_transformed,2,MedInc,0.3904544778399579
+california_housing_price_log_transformed,2,HouseAge,0.025449878723991404
+california_housing_price_log_transformed,2,AveRooms,0.10723931133453402
+california_housing_price_log_transformed,2,AveBedrms,0.021297347172493097
+california_housing_price_log_transformed,2,Population,0.017520646751780333
+california_housing_price_log_transformed,2,AveOccup,0.06940679206154421
+california_housing_price_log_transformed,2,Latitude,0.36405517388241027
+california_housing_price_log_transformed,2,Longitude,0.4016801030849422
+california_housing_price_log_transformed,3,Unnamed: 0,0.7048188738747561
+california_housing_price_log_transformed,3,MedInc,0.3778562019937821
+california_housing_price_log_transformed,3,HouseAge,0.03873689996952745
+california_housing_price_log_transformed,3,AveRooms,0.094809646956036
+california_housing_price_log_transformed,3,AveBedrms,0.022979739366441265
+california_housing_price_log_transformed,3,Population,0.015226116671485102
+california_housing_price_log_transformed,3,AveOccup,0.06886371384055767
+california_housing_price_log_transformed,3,Latitude,0.35695711303956923
+california_housing_price_log_transformed,3,Longitude,0.3973118660362349
+california_housing_price_log_transformed,4,Unnamed: 0,0.7115891198097115
+california_housing_price_log_transformed,4,MedInc,0.38178157054140005
+california_housing_price_log_transformed,4,HouseAge,0.03520449163178707
+california_housing_price_log_transformed,4,AveRooms,0.0984609557091769
+california_housing_price_log_transformed,4,AveBedrms,0.03190159072146326
+california_housing_price_log_transformed,4,Population,0.006566093708299192
+california_housing_price_log_transformed,4,AveOccup,0.06075369348702875
+california_housing_price_log_transformed,4,Latitude,0.3675402808534729
+california_housing_price_log_transformed,4,Longitude,0.40528260475289457
+insurance_log_transformed,0,Unnamed: 0,0.0
+insurance_log_transformed,0,age,1.4124103993522312
+insurance_log_transformed,0,sex,0.14713677070698372
+insurance_log_transformed,0,bmi,0.0604050141359993
+insurance_log_transformed,0,children,0.16117919051821028
+insurance_log_transformed,0,smoker,0.36227366047474163
+insurance_log_transformed,0,region_northeast,0.04704910011039143
+insurance_log_transformed,0,region_northwest,0.041837078487001245
+insurance_log_transformed,0,region_southeast,0.04116153141560153
+insurance_log_transformed,0,region_southwest,0.011738631217323547
+insurance_log_transformed,1,Unnamed: 0,0.0
+insurance_log_transformed,1,age,1.4165324222114832
+insurance_log_transformed,1,sex,0.14471317202865164
+insurance_log_transformed,1,bmi,0.05053745875871485
+insurance_log_transformed,1,children,0.14171602934740646
+insurance_log_transformed,1,smoker,0.36340295194189887
+insurance_log_transformed,1,region_northeast,0.048861000340101324
+insurance_log_transformed,1,region_northwest,0.04740071666177781
+insurance_log_transformed,1,region_southeast,0.017831419042935392
+insurance_log_transformed,1,region_southwest,0.0
+insurance_log_transformed,2,Unnamed: 0,0.0
+insurance_log_transformed,2,age,1.4114756296118496
+insurance_log_transformed,2,sex,0.13692991367915464
+insurance_log_transformed,2,bmi,0.09596280012734848
+insurance_log_transformed,2,children,0.13969590071533222
+insurance_log_transformed,2,smoker,0.3646592430561031
+insurance_log_transformed,2,region_northeast,0.03968810103635345
+insurance_log_transformed,2,region_northwest,0.0368568754396883
+insurance_log_transformed,2,region_southeast,0.016152969770969028
+insurance_log_transformed,2,region_southwest,0.0
+insurance_log_transformed,3,Unnamed: 0,0.0
+insurance_log_transformed,3,age,1.4674482543269884
+insurance_log_transformed,3,sex,0.13956304279535137
+insurance_log_transformed,3,bmi,0.0899646273172463
+insurance_log_transformed,3,children,0.16927233188067348
+insurance_log_transformed,3,smoker,0.35667191905372553
+insurance_log_transformed,3,region_northeast,0.05579496779544568
+insurance_log_transformed,3,region_northwest,0.04615663316867158
+insurance_log_transformed,3,region_southeast,0.04718914686033404
+insurance_log_transformed,3,region_southwest,0.008605275079533792
+insurance_log_transformed,4,Unnamed: 0,0.0
+insurance_log_transformed,4,age,1.4182071811788939
+insurance_log_transformed,4,sex,0.12556846735850713
+insurance_log_transformed,4,bmi,0.0856094602995272
+insurance_log_transformed,4,children,0.1385285722088465
+insurance_log_transformed,4,smoker,0.3716461024310993
+insurance_log_transformed,4,region_northeast,0.0327410637351182
+insurance_log_transformed,4,region_northwest,0.04985228675119657
+insurance_log_transformed,4,region_southeast,0.036842614882378166
+insurance_log_transformed,4,region_southwest,0.0
+USA_Housing_log_transformed,0,Unnamed: 0,0.006263886288298437
+USA_Housing_log_transformed,0,Avg. Area Income,0.2653550333984729
+USA_Housing_log_transformed,0,Avg. Area House Age,0.11956385738719
+USA_Housing_log_transformed,0,Avg. Area Number of Rooms,0.08102662586951048
+USA_Housing_log_transformed,0,Avg. Area Number of Bedrooms,0.01904567997039308
+USA_Housing_log_transformed,0,Area Population,0.07917668861910254
+USA_Housing_log_transformed,1,Unnamed: 0,0.0
+USA_Housing_log_transformed,1,Avg. Area Income,0.26458573009959263
+USA_Housing_log_transformed,1,Avg. Area House Age,0.12262114544859237
+USA_Housing_log_transformed,1,Avg. Area Number of Rooms,0.07588678837510887
+USA_Housing_log_transformed,1,Avg. Area Number of Bedrooms,0.017625552544297207
+USA_Housing_log_transformed,1,Area Population,0.08854825872415528
+USA_Housing_log_transformed,2,Unnamed: 0,0.0
+USA_Housing_log_transformed,2,Avg. Area Income,0.25508316212786575
+USA_Housing_log_transformed,2,Avg. Area House Age,0.12984134882180243
+USA_Housing_log_transformed,2,Avg. Area Number of Rooms,0.08498126974270725
+USA_Housing_log_transformed,2,Avg. Area Number of Bedrooms,0.011456856116732972
+USA_Housing_log_transformed,2,Area Population,0.08896542996615064
+USA_Housing_log_transformed,3,Unnamed: 0,0.007383680306315199
+USA_Housing_log_transformed,3,Avg. Area Income,0.2625004261495203
+USA_Housing_log_transformed,3,Avg. Area House Age,0.11718592236155079
+USA_Housing_log_transformed,3,Avg. Area Number of Rooms,0.061556479214586624
+USA_Housing_log_transformed,3,Avg. Area Number of Bedrooms,0.020764546095554337
+USA_Housing_log_transformed,3,Area Population,0.08304154001325337
+USA_Housing_log_transformed,4,Unnamed: 0,0.0
+USA_Housing_log_transformed,4,Avg. Area Income,0.26179961754221104
+USA_Housing_log_transformed,4,Avg. Area House Age,0.12176530897186044
+USA_Housing_log_transformed,4,Avg. Area Number of Rooms,0.059049982367239906
+USA_Housing_log_transformed,4,Avg. Area Number of Bedrooms,0.008090199784193786
+USA_Housing_log_transformed,4,Area Population,0.08542533430374544

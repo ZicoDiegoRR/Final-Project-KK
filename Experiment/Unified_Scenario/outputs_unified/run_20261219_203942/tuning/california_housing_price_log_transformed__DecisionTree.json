@@ -1,0 +1,317 @@
+{
+  "dataset": "california_housing_price_log_transformed",
+  "model": "DecisionTree",
+  "seed": 712126204,
+  "n_trials": 30,
+  "cv_folds": 3,
+  "objective": "mean CV RMSE",
+  "best_cv_rmse": 0.597272788972175,
+  "best_params": {
+    "max_depth": 15,
+    "min_samples_split": 2,
+    "min_samples_leaf": 8,
+    "max_features": 0.5181102215659457
+  },
+  "trials": [
+    {
+      "number": 0,
+      "value": 0.6419139152023039,
+      "params": {
+        "max_depth": 20,
+        "min_samples_split": 15,
+        "min_samples_leaf": 1,
+        "max_features": 0.48397495448927563
+      }
+    },
+    {
+      "number": 1,
+      "value": 0.6414105715758488,
+      "params": {
+        "max_depth": 10,
+        "min_samples_split": 9,
+        "min_samples_leaf": 1,
+        "max_features": 0.6040261552525203
+      }
+    },
+    {
+      "number": 2,
+      "value": 0.8994068291868498,
+      "params": {
+        "max_depth": 2,
+        "min_samples_split": 10,
+        "min_samples_leaf": 2,
+        "max_features": 0.7393895399035226
+      }
+    },
+    {
+      "number": 3,
+      "value": 0.6914205675230743,
+      "params": {
+        "max_depth": 6,
+        "min_samples_split": 12,
+        "min_samples_leaf": 6,
+        "max_features": 0.9942488944859236
+      }
+    },
+    {
+      "number": 4,
+      "value": 0.7284617423964467,
+      "params": {
+        "max_depth": 7,
+        "min_samples_split": 14,
+        "min_samples_leaf": 10,
+        "max_features": 0.37593239047267013
+      }
+    },
+    {
+      "number": 5,
+      "value": 0.611717839561674,
+      "params": {
+        "max_depth": 13,
+        "min_samples_split": 11,
+        "min_samples_leaf": 6,
+        "max_features": 0.3515824046139753
+      }
+    },
+    {
+      "number": 6,
+      "value": 0.6410495394752459,
+      "params": {
+        "max_depth": 19,
+        "min_samples_split": 16,
+        "min_samples_leaf": 7,
+        "max_features": 0.3242893484762008
+      }
+    },
+    {
+      "number": 7,
+      "value": 0.609920316724046,
+      "params": {
+        "max_depth": 13,
+        "min_samples_split": 19,
+        "min_samples_leaf": 7,
+        "max_features": 0.5472005533990172
+      }
+    },
+    {
+      "number": 8,
+      "value": 0.6174991978643917,
+      "params": {
+        "max_depth": 11,
+        "min_samples_split": 15,
+        "min_samples_leaf": 9,
+        "max_features": 0.7263221446178434
+      }
+    },
+    {
+      "number": 9,
+      "value": 0.6182306446536961,
+      "params": {
+        "max_depth": 12,
+        "min_samples_split": 5,
+        "min_samples_leaf": 4,
+        "max_features": 0.33366271111104145
+      }
+    },
+    {
+      "number": 10,
+      "value": 0.6259807689327775,
+      "params": {
+        "max_depth": 20,
+        "min_samples_split": 17,
+        "min_samples_leaf": 8,
+        "max_features": 0.9041417733414303
+      }
+    },
+    {
+      "number": 11,
+      "value": 0.64166086079718,
+      "params": {
+        "max_depth": 9,
+        "min_samples_split": 18,
+        "min_samples_leaf": 6,
+        "max_features": 0.4802341066556618
+      }
+    },
+    {
+      "number": 12,
+      "value": 0.6110625606380117,
+      "params": {
+        "max_depth": 16,
+        "min_samples_split": 11,
+        "min_samples_leaf": 7,
+        "max_features": 0.6067450016146729
+      }
+    },
+    {
+      "number": 13,
+      "value": 0.6096701000903577,
+      "params": {
+        "max_depth": 18,
+        "min_samples_split": 11,
+        "min_samples_leaf": 8,
+        "max_features": 0.6537385059446433
+      }
+    },
+    {
+      "number": 14,
+      "value": 0.6172496253750546,
+      "params": {
+        "max_depth": 18,
+        "min_samples_split": 20,
+        "min_samples_leaf": 6,
+        "max_features": 0.5681167986346044
+      }
+    },
+    {
+      "number": 15,
+      "value": 0.6039515141188468,
+      "params": {
+        "max_depth": 16,
+        "min_samples_split": 20,
+        "min_samples_leaf": 9,
+        "max_features": 0.6448689970092266
+      }
+    },
+    {
+      "number": 16,
+      "value": 0.5986857733251243,
+      "params": {
+        "max_depth": 19,
+        "min_samples_split": 4,
+        "min_samples_leaf": 10,
+        "max_features": 0.640133394304495
+      }
+    },
+    {
+      "number": 17,
+      "value": 0.6096579159995968,
+      "params": {
+        "max_depth": 18,
+        "min_samples_split": 6,
+        "min_samples_leaf": 9,
+        "max_features": 0.6504838967198445
+      }
+    },
+    {
+      "number": 18,
+      "value": 0.6069400928128689,
+      "params": {
+        "max_depth": 17,
+        "min_samples_split": 3,
+        "min_samples_leaf": 10,
+        "max_features": 0.46117922591942584
+      }
+    },
+    {
+      "number": 19,
+      "value": 0.6064427376479561,
+      "params": {
+        "max_depth": 15,
+        "min_samples_split": 18,
+        "min_samples_leaf": 9,
+        "max_features": 0.7230714190574437
+      }
+    },
+    {
+      "number": 20,
+      "value": 0.6010886023226875,
+      "params": {
+        "max_depth": 12,
+        "min_samples_split": 4,
+        "min_samples_leaf": 10,
+        "max_features": 0.747877361461386
+      }
+    },
+    {
+      "number": 21,
+      "value": 0.6143072211944852,
+      "params": {
+        "max_depth": 13,
+        "min_samples_split": 5,
+        "min_samples_leaf": 9,
+        "max_features": 0.7401445120038139
+      }
+    },
+    {
+      "number": 22,
+      "value": 0.6001999520643503,
+      "params": {
+        "max_depth": 19,
+        "min_samples_split": 4,
+        "min_samples_leaf": 7,
+        "max_features": 0.5744840615008977
+      }
+    },
+    {
+      "number": 23,
+      "value": 0.6253816484512016,
+      "params": {
+        "max_depth": 20,
+        "min_samples_split": 2,
+        "min_samples_leaf": 9,
+        "max_features": 0.7918349864111754
+      }
+    },
+    {
+      "number": 24,
+      "value": 0.6035819370842797,
+      "params": {
+        "max_depth": 18,
+        "min_samples_split": 5,
+        "min_samples_leaf": 7,
+        "max_features": 0.5906307331791039
+      }
+    },
+    {
+      "number": 25,
+      "value": 0.597272788972175,
+      "params": {
+        "max_depth": 15,
+        "min_samples_split": 2,
+        "min_samples_leaf": 8,
+        "max_features": 0.5181102215659457
+      }
+    },
+    {
+      "number": 26,
+      "value": 0.6171040413507938,
+      "params": {
+        "max_depth": 17,
+        "min_samples_split": 3,
+        "min_samples_leaf": 7,
+        "max_features": 0.4643599710684889
+      }
+    },
+    {
+      "number": 27,
+      "value": 0.6226324998706058,
+      "params": {
+        "max_depth": 11,
+        "min_samples_split": 3,
+        "min_samples_leaf": 8,
+        "max_features": 0.5460242781957633
+      }
+    },
+    {
+      "number": 28,
+      "value": 0.6151827219285555,
+      "params": {
+        "max_depth": 20,
+        "min_samples_split": 8,
+        "min_samples_leaf": 9,
+        "max_features": 0.4895896400278792
+      }
+    },
+    {
+      "number": 29,
+      "value": 0.6126475190405154,
+      "params": {
+        "max_depth": 19,
+        "min_samples_split": 7,
+        "min_samples_leaf": 7,
+        "max_features": 0.4727192702674182
+      }
+    }
+  ]
+}

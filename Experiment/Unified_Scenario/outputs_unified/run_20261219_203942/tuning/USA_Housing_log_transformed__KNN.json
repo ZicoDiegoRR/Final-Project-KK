@@ -1,0 +1,286 @@
+{
+  "dataset": "USA_Housing_log_transformed",
+  "model": "KNN",
+  "seed": 626932358,
+  "n_trials": 30,
+  "cv_folds": 3,
+  "objective": "mean CV RMSE",
+  "best_cv_rmse": 136582.63043155163,
+  "best_params": {
+    "n_neighbors": 10,
+    "weights": "distance",
+    "p": 2
+  },
+  "trials": [
+    {
+      "number": 0,
+      "value": 149122.5547204333,
+      "params": {
+        "n_neighbors": 31,
+        "weights": "distance",
+        "p": 1
+      }
+    },
+    {
+      "number": 1,
+      "value": 149122.5547204333,
+      "params": {
+        "n_neighbors": 31,
+        "weights": "distance",
+        "p": 1
+      }
+    },
+    {
+      "number": 2,
+      "value": 149122.5547204333,
+      "params": {
+        "n_neighbors": 31,
+        "weights": "distance",
+        "p": 1
+      }
+    },
+    {
+      "number": 3,
+      "value": 147019.7125723647,
+      "params": {
+        "n_neighbors": 34,
+        "weights": "uniform",
+        "p": 2
+      }
+    },
+    {
+      "number": 4,
+      "value": 145400.15832454828,
+      "params": {
+        "n_neighbors": 18,
+        "weights": "uniform",
+        "p": 1
+      }
+    },
+    {
+      "number": 5,
+      "value": 146188.9912168784,
+      "params": {
+        "n_neighbors": 24,
+        "weights": "distance",
+        "p": 1
+      }
+    },
+    {
+      "number": 6,
+      "value": 147327.9816586882,
+      "params": {
+        "n_neighbors": 42,
+        "weights": "distance",
+        "p": 2
+      }
+    },
+    {
+      "number": 7,
+      "value": 152889.54896775613,
+      "params": {
+        "n_neighbors": 33,
+        "weights": "uniform",
+        "p": 1
+      }
+    },
+    {
+      "number": 8,
+      "value": 150801.72269816228,
+      "params": {
+        "n_neighbors": 28,
+        "weights": "uniform",
+        "p": 1
+      }
+    },
+    {
+      "number": 9,
+      "value": 156771.3573980789,
+      "params": {
+        "n_neighbors": 42,
+        "weights": "uniform",
+        "p": 1
+      }
+    },
+    {
+      "number": 10,
+      "value": 161101.1496827672,
+      "params": {
+        "n_neighbors": 2,
+        "weights": "uniform",
+        "p": 1
+      }
+    },
+    {
+      "number": 11,
+      "value": 142456.80256085304,
+      "params": {
+        "n_neighbors": 16,
+        "weights": "distance",
+        "p": 1
+      }
+    },
+    {
+      "number": 12,
+      "value": 138810.42579036413,
+      "params": {
+        "n_neighbors": 11,
+        "weights": "uniform",
+        "p": 2
+      }
+    },
+    {
+      "number": 13,
+      "value": 136582.63043155163,
+      "params": {
+        "n_neighbors": 10,
+        "weights": "distance",
+        "p": 2
+      }
+    },
+    {
+      "number": 14,
+      "value": 138714.10094332873,
+      "params": {
+        "n_neighbors": 8,
+        "weights": "uniform",
+        "p": 2
+      }
+    },
+    {
+      "number": 15,
+      "value": 156847.56692361605,
+      "params": {
+        "n_neighbors": 2,
+        "weights": "distance",
+        "p": 2
+      }
+    },
+    {
+      "number": 16,
+      "value": 136839.14204480845,
+      "params": {
+        "n_neighbors": 11,
+        "weights": "distance",
+        "p": 2
+      }
+    },
+    {
+      "number": 17,
+      "value": 141534.87962540265,
+      "params": {
+        "n_neighbors": 26,
+        "weights": "distance",
+        "p": 2
+      }
+    },
+    {
+      "number": 18,
+      "value": 136839.14204480845,
+      "params": {
+        "n_neighbors": 11,
+        "weights": "distance",
+        "p": 2
+      }
+    },
+    {
+      "number": 19,
+      "value": 150158.5462779239,
+      "params": {
+        "n_neighbors": 3,
+        "weights": "distance",
+        "p": 1
+      }
+    },
+    {
+      "number": 20,
+      "value": 138869.33899096563,
+      "params": {
+        "n_neighbors": 20,
+        "weights": "distance",
+        "p": 2
+      }
+    },
+    {
+      "number": 21,
+      "value": 136839.14204480845,
+      "params": {
+        "n_neighbors": 11,
+        "weights": "distance",
+        "p": 2
+      }
+    },
+    {
+      "number": 22,
+      "value": 137698.72141467675,
+      "params": {
+        "n_neighbors": 16,
+        "weights": "distance",
+        "p": 2
+      }
+    },
+    {
+      "number": 23,
+      "value": 136972.45210941244,
+      "params": {
+        "n_neighbors": 8,
+        "weights": "distance",
+        "p": 2
+      }
+    },
+    {
+      "number": 24,
+      "value": 143949.42337157615,
+      "params": {
+        "n_neighbors": 32,
+        "weights": "distance",
+        "p": 2
+      }
+    },
+    {
+      "number": 25,
+      "value": 139273.3639425018,
+      "params": {
+        "n_neighbors": 21,
+        "weights": "distance",
+        "p": 2
+      }
+    },
+    {
+      "number": 26,
+      "value": 137002.04868798648,
+      "params": {
+        "n_neighbors": 12,
+        "weights": "distance",
+        "p": 2
+      }
+    },
+    {
+      "number": 27,
+      "value": 140786.54889599103,
+      "params": {
+        "n_neighbors": 19,
+        "weights": "uniform",
+        "p": 2
+      }
+    },
+    {
+      "number": 28,
+      "value": 137282.6087658993,
+      "params": {
+        "n_neighbors": 7,
+        "weights": "distance",
+        "p": 2
+      }
+    },
+    {
+      "number": 29,
+      "value": 179917.42637236035,
+      "params": {
+        "n_neighbors": 1,
+        "weights": "uniform",
+        "p": 2
+      }
+    }
+  ]
+}

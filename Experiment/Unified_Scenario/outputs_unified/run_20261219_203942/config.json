@@ -1,0 +1,92 @@
+{
+  "master_seed": 42,
+  "dataset_paths": [
+    "/home/zico/Documents/py/kk/Final-Project-KK/data/preprocessed/california_housing_price_log_transformed.csv",
+    "/home/zico/Documents/py/kk/Final-Project-KK/data/preprocessed/insurance_log_transformed.csv",
+    "/home/zico/Documents/py/kk/Final-Project-KK/data/preprocessed/USA_Housing_log_transformed.csv"
+  ],
+  "label_names": [
+    "MedHouseVal (Target)",
+    "charges",
+    "Price"
+  ],
+  "drop_columns": [],
+  "max_onehot_cardinality": 20,
+  "create_demo_if_missing": false,
+  "test_size": 0.2,
+  "val_size": 0.15,
+  "n_eval_seeds": 5,
+  "model_names": [
+    "KNN",
+    "Ridge",
+    "Lasso",
+    "NystroemRidge",
+    "DecisionTree"
+  ],
+  "n_threads": 5,
+  "blas_threads": 1,
+  "model_n_jobs": 1,
+  "metric_names": [
+    "MAE",
+    "MSE",
+    "RMSE",
+    "MAPE",
+    "Adj_R2"
+  ],
+  "fitness_metric": "RMSE",
+  "mape_eps": 1e-08,
+  "optuna_trials": 30,
+  "optuna_cv_folds": 3,
+  "optuna_timeout": null,
+  "reuse_tuning_json": false,
+  "algorithms": [
+    "PSO",
+    "GWO",
+    "WOA",
+    "TDLAVOA"
+  ],
+  "max_fe": 25000,
+  "pop_size": 50,
+  "es_patience": 25,
+  "es_rel_tol": 0.0001,
+  "weight_bounds": [
+    0.0,
+    2.0
+  ],
+  "latent_dim": 3,
+  "latent_bounds": [
+    -2.0,
+    2.0
+  ],
+  "pso": {
+    "w_max": 0.9,
+    "w_min": 0.4,
+    "c1": 2.0,
+    "c2": 2.0,
+    "vmax_frac": 0.2
+  },
+  "woa": {
+    "b": 1.0
+  },
+  "tdlavoa": {
+    "c_max": 2.0,
+    "alpha": 0.5,
+    "elite_frac": 0.1,
+    "nbl_k": 3,
+    "rel_stochastic": true
+  },
+  "mi": {
+    "k_min": 3,
+    "n_neighbors": 3
+  },
+  "output_dir": "outputs_unified",
+  "use_timestamp_subdir": true,
+  "bar_metrics": [
+    "MAE",
+    "MSE",
+    "RMSE",
+    "MAPE",
+    "Adj_R2"
+  ],
+  "show_plots": true
+}
